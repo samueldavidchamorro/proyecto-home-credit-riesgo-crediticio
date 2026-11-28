@@ -1,0 +1,32 @@
+2026-11-25 21:37:52   trial 0: AUC 0.76603 it=None 277s {'C': 0.05547119471592124, 'penalizacion': 'l1'}
+2026-11-25 21:37:56   trial 1: AUC 0.76120 it=None 4s {'C': 0.05301709347576828, 'penalizacion': 'l2'}
+2026-11-25 21:37:59   trial 2: AUC 0.76250 it=None 3s {'C': 0.015414734761917091, 'penalizacion': 'l2'}
+2026-11-25 21:41:42   trial 3: AUC 0.76081 it=None 224s {'C': 0.008264328927007725, 'penalizacion': 'l1'}
+2026-11-25 21:46:10   trial 4: AUC 0.76648 it=None 267s {'C': 0.0692185991020861, 'penalizacion': 'l1'}
+2026-11-25 21:46:10   trial 5: AUC 0.76436 it=None 1s {'C': 0.00027267573880087313, 'penalizacion': 'l2'}
+2026-11-25 21:46:14   trial 6: AUC 0.76009 it=None 4s {'C': 0.7776492451078378, 'penalizacion': 'l2'}
+2026-11-25 21:46:19   trial 7: AUC 0.76006 it=None 4s {'C': 0.9903593841281118, 'penalizacion': 'l2'}
+2026-11-25 21:47:12   trial 8: AUC 0.71589 it=None 53s {'C': 0.00039027625535532966, 'penalizacion': 'l1'}
+2026-11-25 21:51:58   trial 9: AUC 0.76422 it=None 286s {'C': 5.2886470609710825, 'penalizacion': 'l1'}
+2026-11-25 21:57:41   trial 10: AUC 0.76454 it=None 343s {'C': 0.1727709216012231, 'penalizacion': 'l1'}
+2026-11-25 22:01:18   trial 11: AUC 0.76473 it=None 217s {'C': 0.014812272823180221, 'penalizacion': 'l1'}
+2026-11-25 22:06:08   trial 12: AUC 0.76445 it=None 290s {'C': 0.21740380757592645, 'penalizacion': 'l1'}
+2026-11-25 22:08:16   trial 13: AUC 0.73102 it=None 127s {'C': 0.0015768693976004825, 'penalizacion': 'l1'}
+2026-11-25 22:13:06   trial 14: AUC 0.76587 it=None 290s {'C': 0.06579319602508572, 'penalizacion': 'l1'}
+2026-11-25 22:14:55   trial 15: AUC 0.74881 it=None 109s {'C': 0.0035165186704231334, 'penalizacion': 'l1'}
+2026-11-25 22:19:26   trial 16: AUC 0.76422 it=None 271s {'C': 1.5307162104732914, 'penalizacion': 'l1'}
+2026-11-25 22:22:55   trial 17: AUC 0.76629 it=None 209s {'C': 0.05230087902577012, 'penalizacion': 'l1'}
+2026-11-25 22:22:57   trial 18: AUC 0.76442 it=None 2s {'C': 0.002440430384013308, 'penalizacion': 'l2'}
+2026-11-25 22:30:08   trial 19: AUC 0.76418 it=None 431s {'C': 0.3926458143138559, 'penalizacion': 'l1'}
+2026-11-25 22:30:08 ajuste logistica: AUC diseño 0.76648 it=None (56.9 min)
+2026-11-25 22:39:49 logistica rep 0 pliegue 0: AUC 0.76397 (581s + 0s)
+2026-11-25 23:05:56 logistica rep 0 pliegue 1: AUC 0.77327 (1183s + 0s)
+2026-11-25 23:18:26 logistica rep 0 pliegue 2: AUC 0.77652 (717s + 0s)
+2026-11-25 23:28:27 logistica rep 0 pliegue 3: AUC 0.76951 (601s + 0s)
+2026-11-25 23:41:09 logistica rep 0 pliegue 4: AUC 0.78241 (761s + 0s)
+2026-11-25 23:51:48 logistica rep 1 pliegue 0: AUC 0.77277 (639s + 0s)
+2026-11-26 00:03:21 logistica rep 1 pliegue 1: AUC 0.77296 (693s + 0s)
+2026-11-26 00:18:36 logistica rep 1 pliegue 2: AUC 0.77321 (915s + 0s)
+2026-11-26 00:30:57 logistica rep 1 pliegue 3: AUC 0.77390 (741s + 0s)
+2026-11-26 00:43:18 logistica rep 1 pliegue 4: AUC 0.77425 (740s + 0s)
+2026-11-26 00:43:18 logistica: AUC media pliegues 0.77328; prueba 0.77571

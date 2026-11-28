@@ -1,0 +1,33 @@
+# Configuración del Jupyter Book del Entregable 4
+title: "Riesgo crediticio Home Credit: modelo original y evaluación rigurosa"
+author: "Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés"
+copyright: "2026"
+only_build_toc_files: true
+
+# Los cuadernos ya tienen sus salidas y los cómputos son costosos (sección 9.2 de la guía)
+execute:
+  execute_notebooks: "off"
+
+bibtex_bibfiles:
+  - references.bib
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+    - deflist
+
+repository:
+  url: https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio
+  path_to_book: book
+  branch: main
+
+html:
+  use_repository_button: true
+  home_page_in_navbar: true
+
+sphinx:
+  config:
+    language: es
+    bibtex_reference_style: author_year

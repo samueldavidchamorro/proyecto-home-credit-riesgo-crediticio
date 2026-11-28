@@ -1,0 +1,45 @@
+2026-11-25 20:17:44  fase 0 terminada (reproducción OK, X reconstruida); protocolo fijado (sha256 en resultados/protocolo_sha256.txt); siguiente: fase A
+2026-11-25 20:22:41  fase E german_credit: inicio
+2026-11-25 20:25:47  fase E german_credit: pliegue externo 0 terminado
+2026-11-25 20:30:07  fase E german_credit: pliegue externo 1 terminado
+2026-11-25 20:34:19  fase E german_credit: pliegue externo 2 terminado
+2026-11-25 20:38:45  fase E german_credit: pliegue externo 3 terminado
+2026-11-25 20:42:58  fase E german_credit: pliegue externo 4 terminado
+2026-11-25 20:46:58  fase E german_credit: pliegue externo 5 terminado
+2026-11-25 20:51:18  fase E german_credit: pliegue externo 6 terminado
+2026-11-25 20:55:26  fase E german_credit: pliegue externo 7 terminado
+2026-11-25 20:59:01  fase E german_credit: pliegue externo 8 terminado
+2026-11-25 21:01:51  fase E german_credit: pliegue externo 9 terminado
+2026-11-25 21:01:51  fase E german_credit: TERMINADO
+2026-11-25 21:01:53  fase E taiwan_default: inicio
+2026-11-25 21:07:53  fase E taiwan_default: pliegue externo 0 terminado
+2026-11-25 21:14:39  fase E taiwan_default: pliegue externo 1 terminado
+2026-11-25 21:23:50  fase E taiwan_default: pliegue externo 2 terminado
+2026-11-25 21:29:40  fase E taiwan_default: pliegue externo 3 terminado
+2026-11-25 21:36:06  fase E taiwan_default: pliegue externo 4 terminado
+2026-11-25 21:42:16  fase E taiwan_default: pliegue externo 5 terminado
+2026-11-25 21:48:32  fase E taiwan_default: pliegue externo 6 terminado
+2026-11-25 21:53:28  fase E taiwan_default: pliegue externo 7 terminado
+2026-11-25 21:59:03  fase E taiwan_default: pliegue externo 8 terminado
+2026-11-25 22:04:13  fase E taiwan_default: pliegue externo 9 terminado
+2026-11-25 22:04:13  fase E taiwan_default: TERMINADO
+2026-11-25 22:04:15  fase E bank_marketing: inicio
+2026-11-25 22:19:28  fase E bank_marketing: pliegue externo 0 terminado
+2026-11-25 22:38:45  fase E bank_marketing: pliegue externo 1 terminado
+2026-11-25 23:01:52  fase E bank_marketing: pliegue externo 2 terminado
+2026-11-25 23:29:45  fase E bank_marketing: pliegue externo 3 terminado
+2026-11-25 23:57:34  fase E bank_marketing: pliegue externo 4 terminado
+2026-11-26 00:27:12  fase E bank_marketing: pliegue externo 5 terminado
+2026-11-26 00:57:28  fase E bank_marketing: pliegue externo 6 terminado
+2026-11-26 01:27:15  fase E bank_marketing: pliegue externo 7 terminado
+2026-11-26 02:01:03  fase E bank_marketing: pliegue externo 8 terminado
+2026-11-26 02:27:23  fase E bank_marketing: pliegue externo 9 terminado
+2026-11-26 02:27:23  fase E bank_marketing: TERMINADO
+2026-11-26 03:20:05  entrega parcial lista (RESUMEN, libro, análisis); siguen corriendo CatBoost y RF→SVM→KNN de HC
+2026-11-26 07:12:23  HC CatBoost TERMINADO: AUC media 0,78819; prueba 0,79028 (desde el pliegue 1 con 2 hilos, D19)
+2026-11-26 07:24:50  HC KNN TERMINADO (reanudado tras oom-kill, D19): AUC media 0,72286; prueba 0,72473
+2026-11-26 07:47:55  d_analisis_hc.py con 9 modelos: Friedman p = 2,8e-77; CD = 1,70 > 0,84 (Nemenyi no separa al #2 de XGBoost-20)
+2026-11-26 08:00:00  libro reconstruido; RESUMEN, MODEL_CARD y DESVIACIONES actualizados; pendientes: RF y SVM de HC (D18)
+2026-11-26 11:15:44  HC random forest TERMINADO (max_cached_hist_node=64, D20): AUC media 0,76218; prueba 0,76175
+2026-11-26 11:49:30  d_analisis_hc.py con 10 modelos: Friedman p = 7e-88; CD = 1,92 > 0,84; SVM documentado sin ejecutar (D21)
+2026-11-26 12:00:00  libro reconstruido; RESUMEN, MODEL_CARD y DESVIACIONES actualizados; tarea cerrada

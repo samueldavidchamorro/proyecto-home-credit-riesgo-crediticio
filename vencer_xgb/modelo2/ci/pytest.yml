@@ -1,0 +1,23 @@
+# Integración continua: ejecuta las pruebas unitarias del modelo original #2 en cada push y pull request.
+name: pytest
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias mínimas
+        run: |
+          python -m pip install --upgrade pip
+          pip install "numpy>=2" "scipy>=1.13" "scikit-learn>=1.6" pytest
+      - name: Pruebas del modelo #2
+        env:
+          PYTHONIOENCODING: utf-8
+        run: pytest vencer_xgb/modelo2/tests -v

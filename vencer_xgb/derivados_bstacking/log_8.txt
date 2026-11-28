@@ -1,0 +1,25 @@
+11:43:47 === candidato #8: Mezcla de expertos lineal con encogimiento ===
+11:44:02 humo #8: auc 0.8980 repro 0.8980 clone 0.8980 proba_ok=(2000, 2) t=14.5s -> OK
+11:45:03   optuna: mejor AUC interna 0.79165 con {'G': 2, 'lam_e': 160.4308267411397, 'lam_w': 43.948378838671175}
+11:45:05 [#8] rep 0 pliegue 0 auc 0.78377 hp={'G': 2, 'lam_e': 160.4308267411397, 'lam_w': 43.948378838671175}
+11:45:39   optuna: mejor AUC interna 0.80018 con {'G': 2, 'lam_e': 0.1014272287241216, 'lam_w': 97.60875908152907}
+11:45:40 [#8] rep 0 pliegue 1 auc 0.79138 hp={'G': 2, 'lam_e': 0.1014272287241216, 'lam_w': 97.60875908152907}
+11:46:18   optuna: mejor AUC interna 0.78917 con {'G': 3, 'lam_e': 552.1254730610768, 'lam_w': 68.25466590334722}
+11:46:20 [#8] rep 0 pliegue 2 auc 0.79477 hp={'G': 3, 'lam_e': 552.1254730610768, 'lam_w': 68.25466590334722}
+11:47:28   optuna: mejor AUC interna 0.78879 con {'G': 3, 'lam_e': 1.6839062152422335, 'lam_w': 0.049206030648625436}
+11:47:36 [#8] rep 0 pliegue 3 auc 0.78784 hp={'G': 3, 'lam_e': 1.6839062152422335, 'lam_w': 0.049206030648625436}
+11:48:15   optuna: mejor AUC interna 0.78266 con {'G': 3, 'lam_e': 27.25728710470126, 'lam_w': 67.18462070061844}
+11:48:17 [#8] rep 0 pliegue 4 auc 0.79990 hp={'G': 3, 'lam_e': 27.25728710470126, 'lam_w': 67.18462070061844}
+11:49:40   optuna: mejor AUC interna 0.79007 con {'G': 4, 'lam_e': 161.53798028969834, 'lam_w': 11.652867245006048}
+11:49:43 [#8] rep 1 pliegue 0 auc 0.79112 hp={'G': 4, 'lam_e': 161.53798028969834, 'lam_w': 11.652867245006048}
+11:51:16   optuna: mejor AUC interna 0.78774 con {'G': 2, 'lam_e': 732.9847729826448, 'lam_w': 10.84384651655433}
+11:51:17 [#8] rep 1 pliegue 1 auc 0.78992 hp={'G': 2, 'lam_e': 732.9847729826448, 'lam_w': 10.84384651655433}
+11:53:45   optuna: mejor AUC interna 0.78843 con {'G': 4, 'lam_e': 1.8326015785301477, 'lam_w': 0.0665793204496275}
+11:54:05 [#8] rep 1 pliegue 2 auc 0.79189 hp={'G': 4, 'lam_e': 1.8326015785301477, 'lam_w': 0.0665793204496275}
+11:54:43   optuna: mejor AUC interna 0.79491 con {'G': 2, 'lam_e': 7347.00233745436, 'lam_w': 84.86034436925988}
+11:54:44 [#8] rep 1 pliegue 3 auc 0.79221 hp={'G': 2, 'lam_e': 7347.00233745436, 'lam_w': 84.86034436925988}
+11:55:20   optuna: mejor AUC interna 0.79492 con {'G': 3, 'lam_e': 76.10782082531664, 'lam_w': 63.43139295127311}
+11:55:22 [#8] rep 1 pliegue 4 auc 0.79298 hp={'G': 3, 'lam_e': 76.10782082531664, 'lam_w': 63.43139295127311}
+12:00:57   optuna: mejor AUC interna 0.78985 con {'G': 4, 'lam_e': 0.9552615122130955, 'lam_w': 0.08668951830737869}
+12:02:48 #8: OOF 0.79158±0.00421 prueba 0.79469 p_holm=[0.0, 0.0001, 0.0043, 0.0039] cliff=0.280 BCa=[+0.00096,+0.00256] -> VENCE (18.8 min)
+12:02:48 #8 frente a bstacking: Δ OOF -0.00003 Δ prueba +0.00014 p_holm=[1.0, 1.0, 1.0, 1.0] cliff=0.020 -> no supera a bstacking

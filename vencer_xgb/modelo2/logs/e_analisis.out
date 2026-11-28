@@ -1,0 +1,5 @@
+german_credit: #2 0.7819 | mejor svm 0.7862 | Δ -0.0043 | p_holm NB 1.000 W 1.000 | DeLong reps favor/contra 1/0 | A4−A2 -0.0014 aporte Γ False
+taiwan_default: #2 0.7844 | mejor random_forest 0.7829 | Δ +0.0015 | p_holm NB 0.662 W 0.029 | DeLong reps favor/contra 2/0 | A4−A2 +0.0000 aporte Γ False
+bank_marketing: #2 0.9350 | mejor catboost 0.9343 | Δ +0.0007 | p_holm NB 1.000 W 0.480 | DeLong reps favor/contra 1/0 | A4−A2 +0.0012 aporte Γ True
+H2: {'conjuntos_evaluados': 3, 'm2_mejor_en': 2, 'm2_significativamente_peor_en': 0, 'cumple': True}
+entre conjuntos: {'N': 3, 'k': 10, 'chi2': 17.690909090909088, 'p': 0.03893367106340141, 'F_iman_davenport': 3.8007812499999982, 'p_F': 0.007672215584898992, 'CD': 7.820835119264205}

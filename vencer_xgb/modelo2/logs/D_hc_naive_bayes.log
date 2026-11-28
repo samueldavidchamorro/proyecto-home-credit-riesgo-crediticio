@@ -1,0 +1,32 @@
+2026-11-25 22:44:34   trial 0: AUC 0.51132 it=None 1s {'var_smoothing': 1.0888010805543612e-06}
+2026-11-25 22:44:35   trial 1: AUC 0.51934 it=None 1s {'var_smoothing': 7.363478618669168e-05}
+2026-11-25 22:44:36   trial 2: AUC 0.51206 it=None 1s {'var_smoothing': 4.2696977911705764e-06}
+2026-11-25 22:44:37   trial 3: AUC 0.51111 it=None 1s {'var_smoothing': 9.856324945340952e-07}
+2026-11-25 22:44:38   trial 4: AUC 0.50868 it=None 1s {'var_smoothing': 4.57301675647447e-08}
+2026-11-25 22:44:39   trial 5: AUC 0.51488 it=None 1s {'var_smoothing': 1.2730200497363314e-05}
+2026-11-25 22:44:40   trial 6: AUC 0.50914 it=None 1s {'var_smoothing': 6.508176522707641e-08}
+2026-11-25 22:44:41   trial 7: AUC 0.54271 it=None 1s {'var_smoothing': 0.006449157875481099}
+2026-11-25 22:44:42   trial 8: AUC 0.55890 it=None 1s {'var_smoothing': 0.03983734305429933}
+2026-11-25 22:44:43   trial 9: AUC 0.50714 it=None 1s {'var_smoothing': 1.651416833034167e-08}
+2026-11-25 22:44:44   trial 10: AUC 0.50273 it=None 1s {'var_smoothing': 1.6737060572564113e-12}
+2026-11-25 22:44:45   trial 11: AUC 0.57340 it=None 1s {'var_smoothing': 0.0764969780136555}
+2026-11-25 22:44:46   trial 12: AUC 0.55498 it=None 1s {'var_smoothing': 0.030238543555124522}
+2026-11-25 22:44:47   trial 13: AUC 0.53026 it=None 1s {'var_smoothing': 0.0012126173354129431}
+2026-11-25 22:44:48   trial 14: AUC 0.56698 it=None 1s {'var_smoothing': 0.0625789594728098}
+2026-11-25 22:44:49   trial 15: AUC 0.52916 it=None 1s {'var_smoothing': 0.0005056069086963595}
+2026-11-25 22:44:50   trial 16: AUC 0.55496 it=None 1s {'var_smoothing': 0.030919757769600723}
+2026-11-25 22:44:51   trial 17: AUC 0.53103 it=None 1s {'var_smoothing': 0.000753562105500014}
+2026-11-25 22:44:52   trial 18: AUC 0.57792 it=None 1s {'var_smoothing': 0.09218946055729742}
+2026-11-25 22:44:53   trial 19: AUC 0.50360 it=None 1s {'var_smoothing': 9.461125477365175e-11}
+2026-11-25 22:44:53 ajuste naive_bayes: AUC diseño 0.57792 it=None (0.3 min)
+2026-11-25 22:45:41 naive_bayes rep 0 pliegue 0: AUC 0.57976 (46s + 2s)
+2026-11-26 00:50:41 naive_bayes rep 0 pliegue 1: AUC 0.58628 (21s + 2s)
+2026-11-26 00:51:06 naive_bayes rep 0 pliegue 2: AUC 0.59374 (23s + 2s)
+2026-11-26 00:51:33 naive_bayes rep 0 pliegue 3: AUC 0.58281 (25s + 2s)
+2026-11-26 00:52:02 naive_bayes rep 0 pliegue 4: AUC 0.57690 (28s + 2s)
+2026-11-26 00:52:27 naive_bayes rep 1 pliegue 0: AUC 0.56782 (24s + 1s)
+2026-11-26 00:52:55 naive_bayes rep 1 pliegue 1: AUC 0.59205 (27s + 1s)
+2026-11-26 00:53:21 naive_bayes rep 1 pliegue 2: AUC 0.57899 (25s + 1s)
+2026-11-26 00:53:46 naive_bayes rep 1 pliegue 3: AUC 0.59858 (24s + 1s)
+2026-11-26 00:54:10 naive_bayes rep 1 pliegue 4: AUC 0.58664 (24s + 1s)
+2026-11-26 00:54:10 naive_bayes: AUC media pliegues 0.58436; prueba 0.59634

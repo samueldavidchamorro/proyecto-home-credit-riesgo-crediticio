@@ -1,0 +1,1435 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>6. Protocolo y validación estadística del #2 en Home Credit &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '06_validacion';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="7. Evaluación ampliada y robustez del #2" href="07_evaluacion_ampliada.html" />
+    <link rel="prev" title="5. Modelo original: stacking ponderado por desacuerdo (#2)" href="05_modelo_original.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/06_validacion.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>6. Protocolo y validación estadística del #2 en Home Credit</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-resumen-seccion-6-7">6.1 Tabla resumen (sección 6.7)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-pruebas-2-frente-a-cada-benchmark">6.2 Tabla de pruebas (#2 frente a cada benchmark)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-global-friedman-imandavenport-nemenyi-50-sub-bloques">6.3 Prueba global: Friedman + Iman–Davenport + Nemenyi (50 sub-bloques)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#veredicto-de-h1-r3-en-home-credit-y-significancia-practica">6.4 Veredicto de H1 (R3 en Home Credit) y significancia práctica</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="protocolo-y-validacion-estadistica-del-2-en-home-credit">
+<h1>6. Protocolo y validación estadística del #2 en Home Credit<a class="headerlink" href="#protocolo-y-validacion-estadistica-del-2-en-home-credit" title="Link to this heading">#</a></h1>
+<p>Protocolo preregistrado: <code class="docutils literal notranslate"><span class="pre">experiments/protocolo.md</span></code> (fijado el 2026-11-25 20:20, sha256 en <code class="docutils literal notranslate"><span class="pre">resultados/protocolo_sha256.txt</span></code>). Desviaciones: <code class="docutils literal notranslate"><span class="pre">DESVIACIONES.md</span></code> (en particular D1: no existen las particiones del E2/E4, se usa 5×2 + prueba).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">Image</span><span class="p">,</span> <span class="n">display</span>
+<span class="n">M2</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span>                      <span class="c1"># vencer_xgb/modelo2 (sin rutas absolutas)</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;src&quot;</span> <span class="o">/</span> <span class="s2">&quot;original_model.py&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">(),</span> <span class="s2">&quot;Ejecute este cuaderno desde vencer_xgb/modelo2/book&quot;</span>
+<span class="n">R</span><span class="p">,</span> <span class="n">F</span> <span class="o">=</span> <span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;resultados&quot;</span><span class="p">,</span> <span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;figuras&quot;</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="mi">120</span><span class="p">);</span> <span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.width&quot;</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leer</span><span class="p">(</span><span class="n">p</span><span class="p">):</span> <span class="k">return</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">((</span><span class="n">R</span> <span class="o">/</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span> <span class="k">if</span> <span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">()</span> <span class="k">else</span> <span class="kc">None</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">f4</span><span class="p">(</span><span class="n">x</span><span class="p">):</span> <span class="k">return</span> <span class="s2">&quot;–&quot;</span> <span class="k">if</span> <span class="n">x</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="nb">float</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">x</span><span class="p">))</span> <span class="k">else</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">img</span><span class="p">(</span><span class="n">nombre</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">850</span><span class="p">):</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">F</span> <span class="o">/</span> <span class="n">nombre</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">Image</span><span class="p">(</span><span class="n">filename</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">),</span> <span class="n">width</span><span class="o">=</span><span class="n">width</span><span class="p">))</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">is_file</span><span class="p">()</span> <span class="k">else</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;(figura pendiente: </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="tabla-resumen-seccion-6-7">
+<h2>6.1 Tabla resumen (sección 6.7)<a class="headerlink" href="#tabla-resumen-seccion-6-7" title="Link to this heading">#</a></h2>
+<p>Media ± desviación de la AUC en los 10 pliegues externos (5×2), AUC de prueba (20 %), IC BCa al 95 % de ΔAUC de prueba frente al mejor benchmark (2000 réplicas), impagos detectados en el 10 % de mayor riesgo, trials de ajuste y tiempos (s).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">T</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="s2">&quot;hc&quot;</span> <span class="o">/</span> <span class="s2">&quot;tabla_resumen_hc.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;clave&quot;</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">leer</span><span class="p">(</span><span class="s2">&quot;hc/analisis_hc.json&quot;</span><span class="p">)</span>
+<span class="n">cols</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;modelo&quot;</span><span class="p">,</span><span class="s2">&quot;auc_media&quot;</span><span class="p">,</span><span class="s2">&quot;auc_desv&quot;</span><span class="p">,</span><span class="s2">&quot;auc_oof0&quot;</span><span class="p">,</span><span class="s2">&quot;auc_prueba&quot;</span><span class="p">,</span><span class="s2">&quot;dif_prueba_vs_mejor&quot;</span><span class="p">,</span><span class="s2">&quot;bca_lo&quot;</span><span class="p">,</span><span class="s2">&quot;bca_hi&quot;</span><span class="p">,</span><span class="s2">&quot;recall_top10_prueba&quot;</span><span class="p">,</span><span class="s2">&quot;trials&quot;</span><span class="p">,</span><span class="s2">&quot;t_entrenamiento_s&quot;</span><span class="p">,</span><span class="s2">&quot;t_inferencia_s&quot;</span><span class="p">]</span>
+<span class="n">display</span><span class="p">(</span><span class="n">T</span><span class="p">[[</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">cols</span> <span class="k">if</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">T</span><span class="o">.</span><span class="n">columns</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mejor benchmark:&quot;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;mejor_benchmark&quot;</span><span class="p">],</span> <span class="s2">&quot;| benchmarks pendientes:&quot;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;benchmarks_pendientes&quot;</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>modelo</th>
+      <th>auc_media</th>
+      <th>auc_desv</th>
+      <th>auc_oof0</th>
+      <th>auc_prueba</th>
+      <th>dif_prueba_vs_mejor</th>
+      <th>bca_lo</th>
+      <th>bca_hi</th>
+      <th>recall_top10_prueba</th>
+      <th>trials</th>
+      <th>t_entrenamiento_s</th>
+      <th>t_inferencia_s</th>
+    </tr>
+    <tr>
+      <th>clave</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>m2</th>
+      <td>#2 StackingDesacuerdo (A4)</td>
+      <td>0.79159</td>
+      <td>0.00442</td>
+      <td>0.79136</td>
+      <td>0.79459</td>
+      <td>0.00162</td>
+      <td>0.00089</td>
+      <td>0.00239</td>
+      <td>0.38630</td>
+      <td>620</td>
+      <td>441.01757</td>
+      <td>1.23942</td>
+    </tr>
+    <tr>
+      <th>xgboost</th>
+      <td>XGBoost-20</td>
+      <td>0.79004</td>
+      <td>0.00398</td>
+      <td>0.78973</td>
+      <td>0.79296</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>0.38308</td>
+      <td>20</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>xgb500</th>
+      <td>XGBoost-500/620</td>
+      <td>0.78894</td>
+      <td>0.00405</td>
+      <td>0.78877</td>
+      <td>0.79129</td>
+      <td>-0.00167</td>
+      <td>-0.00211</td>
+      <td>-0.00125</td>
+      <td>0.38248</td>
+      <td>500</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>lightgbm</th>
+      <td>LightGBM</td>
+      <td>0.78566</td>
+      <td>0.00428</td>
+      <td>0.78560</td>
+      <td>0.78883</td>
+      <td>-0.00413</td>
+      <td>-0.00513</td>
+      <td>-0.00310</td>
+      <td>0.38006</td>
+      <td>20</td>
+      <td>1896.15597</td>
+      <td>42.26781</td>
+    </tr>
+    <tr>
+      <th>catboost</th>
+      <td>CatBoost</td>
+      <td>0.78819</td>
+      <td>0.00457</td>
+      <td>0.78803</td>
+      <td>0.79028</td>
+      <td>-0.00268</td>
+      <td>-0.00381</td>
+      <td>-0.00161</td>
+      <td>0.38630</td>
+      <td>20</td>
+      <td>12357.11871</td>
+      <td>9.12039</td>
+    </tr>
+    <tr>
+      <th>logistica</th>
+      <td>Regresión logística</td>
+      <td>0.77328</td>
+      <td>0.00467</td>
+      <td>0.77308</td>
+      <td>0.77571</td>
+      <td>-0.01725</td>
+      <td>-0.01999</td>
+      <td>-0.01454</td>
+      <td>0.35408</td>
+      <td>20</td>
+      <td>7571.17960</td>
+      <td>1.96939</td>
+    </tr>
+    <tr>
+      <th>random_forest</th>
+      <td>Random forest</td>
+      <td>0.76218</td>
+      <td>0.00424</td>
+      <td>0.76213</td>
+      <td>0.76175</td>
+      <td>-0.03121</td>
+      <td>-0.03441</td>
+      <td>-0.02832</td>
+      <td>0.34864</td>
+      <td>20</td>
+      <td>9362.59441</td>
+      <td>50.88797</td>
+    </tr>
+    <tr>
+      <th>arbol</th>
+      <td>Árbol de decisión</td>
+      <td>0.72155</td>
+      <td>0.00427</td>
+      <td>0.72172</td>
+      <td>0.73569</td>
+      <td>-0.05727</td>
+      <td>-0.06198</td>
+      <td>-0.05305</td>
+      <td>0.31178</td>
+      <td>20</td>
+      <td>465.53288</td>
+      <td>1.77919</td>
+    </tr>
+    <tr>
+      <th>knn</th>
+      <td>KNN</td>
+      <td>0.72286</td>
+      <td>0.00359</td>
+      <td>0.72270</td>
+      <td>0.72473</td>
+      <td>-0.06823</td>
+      <td>-0.07379</td>
+      <td>-0.06315</td>
+      <td>0.29184</td>
+      <td>20</td>
+      <td>126.90218</td>
+      <td>858.99895</td>
+    </tr>
+    <tr>
+      <th>naive_bayes</th>
+      <td>Naive Bayes</td>
+      <td>0.58436</td>
+      <td>0.00907</td>
+      <td>0.58385</td>
+      <td>0.59634</td>
+      <td>-0.19662</td>
+      <td>-0.20447</td>
+      <td>-0.18933</td>
+      <td>0.12649</td>
+      <td>20</td>
+      <td>266.42158</td>
+      <td>12.89242</td>
+    </tr>
+    <tr>
+      <th>A0</th>
+      <td>A0 promedio simple</td>
+      <td>0.78921</td>
+      <td>0.00432</td>
+      <td>0.78900</td>
+      <td>0.79100</td>
+      <td>-0.00196</td>
+      <td>-0.00257</td>
+      <td>-0.00143</td>
+      <td>0.38127</td>
+      <td>400</td>
+      <td>1.06374</td>
+      <td>0.14402</td>
+    </tr>
+    <tr>
+      <th>A1</th>
+      <td>A1 pesos por AUC global</td>
+      <td>0.78918</td>
+      <td>0.00432</td>
+      <td>0.78897</td>
+      <td>0.79094</td>
+      <td>-0.00202</td>
+      <td>-0.00263</td>
+      <td>-0.00148</td>
+      <td>0.38107</td>
+      <td>400</td>
+      <td>18.00490</td>
+      <td>0.13352</td>
+    </tr>
+    <tr>
+      <th>A2</th>
+      <td>A2 stacking lineal</td>
+      <td>0.79154</td>
+      <td>0.00423</td>
+      <td>0.79137</td>
+      <td>0.79450</td>
+      <td>0.00154</td>
+      <td>0.00085</td>
+      <td>0.00223</td>
+      <td>0.38469</td>
+      <td>620</td>
+      <td>164.08901</td>
+      <td>0.18602</td>
+    </tr>
+    <tr>
+      <th>A3</th>
+      <td>A3 #2 sin cᵀu</td>
+      <td>0.79149</td>
+      <td>0.00428</td>
+      <td>0.79137</td>
+      <td>0.79458</td>
+      <td>0.00162</td>
+      <td>0.00090</td>
+      <td>0.00233</td>
+      <td>0.38610</td>
+      <td>620</td>
+      <td>387.70277</td>
+      <td>1.18697</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Mejor benchmark: xgboost | benchmarks pendientes: [&#39;svm&#39;]
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="tabla-de-pruebas-2-frente-a-cada-benchmark">
+<h2>6.2 Tabla de pruebas (#2 frente a cada benchmark)<a class="headerlink" href="#tabla-de-pruebas-2-frente-a-cada-benchmark" title="Link to this heading">#</a></h2>
+<p>Holm sobre la familia completa (#2 frente a cada benchmark × 4 pruebas). Supuestos verificados en la columna correspondiente.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">P</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="s2">&quot;hc&quot;</span> <span class="o">/</span> <span class="s2">&quot;tabla_pruebas_hc.csv&quot;</span><span class="p">)</span>
+<span class="k">with</span> <span class="n">pd</span><span class="o">.</span><span class="n">option_context</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="mi">70</span><span class="p">):</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">P</span><span class="p">[[</span><span class="s2">&quot;comparacion&quot;</span><span class="p">,</span><span class="s2">&quot;prueba&quot;</span><span class="p">,</span><span class="s2">&quot;hipotesis_nula&quot;</span><span class="p">,</span><span class="s2">&quot;supuestos&quot;</span><span class="p">,</span><span class="s2">&quot;estadistico&quot;</span><span class="p">,</span><span class="s2">&quot;p_crudo&quot;</span><span class="p">,</span><span class="s2">&quot;p_holm&quot;</span><span class="p">,</span><span class="s2">&quot;efecto&quot;</span><span class="p">,</span><span class="s2">&quot;conclusion&quot;</span><span class="p">]])</span>
+<span class="n">mb</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;mejor_benchmark&quot;</span><span class="p">];</span> <span class="n">cm</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;comparaciones&quot;</span><span class="p">][</span><span class="n">mb</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Shapiro–Wilk de ΔAUC por pliegue vs </span><span class="si">{</span><span class="n">mb</span><span class="si">}</span><span class="s2">: W = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;shapiro_W&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, p = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;shapiro_p&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">; asimetría = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;asimetria&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>comparacion</th>
+      <th>prueba</th>
+      <th>hipotesis_nula</th>
+      <th>supuestos</th>
+      <th>estadistico</th>
+      <th>p_crudo</th>
+      <th>p_holm</th>
+      <th>efecto</th>
+      <th>conclusion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>#2 vs XGBoost-20</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>5.873552</td>
+      <td>4.265564e-09</td>
+      <td>6.398346e-08</td>
+      <td>δ Cliff = +0.300; d Cohen = +2.05</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>#2 vs XGBoost-20</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>4.227558</td>
+      <td>2.362414e-05</td>
+      <td>3.071138e-04</td>
+      <td>δ Cliff = +0.300; d Cohen = +2.05</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>#2 vs XGBoost-20</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>3.471443</td>
+      <td>7.032750e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +0.300; d Cohen = +2.05</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>#2 vs XGBoost-20</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +0.300; d Cohen = +2.05</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>#2 vs XGBoost-500/620</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>8.884426</td>
+      <td>6.425177e-19</td>
+      <td>1.606294e-17</td>
+      <td>δ Cliff = +0.420; d Cohen = +4.42</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>#2 vs XGBoost-500/620</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>7.448569</td>
+      <td>9.435775e-14</td>
+      <td>2.075871e-12</td>
+      <td>δ Cliff = +0.420; d Cohen = +4.42</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>#2 vs XGBoost-500/620</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>7.477974</td>
+      <td>3.779170e-05</td>
+      <td>4.535004e-04</td>
+      <td>δ Cliff = +0.420; d Cohen = +4.42</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>#2 vs XGBoost-500/620</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +0.420; d Cohen = +4.42</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>#2 vs LightGBM</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>13.528069</td>
+      <td>1.067914e-41</td>
+      <td>2.776577e-40</td>
+      <td>δ Cliff = +0.640; d Cohen = +4.91</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>#2 vs LightGBM</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>8.778921</td>
+      <td>1.650506e-18</td>
+      <td>3.961214e-17</td>
+      <td>δ Cliff = +0.640; d Cohen = +4.91</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>#2 vs LightGBM</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>8.303458</td>
+      <td>1.641993e-05</td>
+      <td>2.298790e-04</td>
+      <td>δ Cliff = +0.640; d Cohen = +4.91</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>#2 vs LightGBM</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +0.640; d Cohen = +4.91</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>#2 vs CatBoost</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>8.257993</td>
+      <td>1.481420e-16</td>
+      <td>3.407265e-15</td>
+      <td>δ Cliff = +0.500; d Cohen = +4.09</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>#2 vs CatBoost</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>6.505443</td>
+      <td>7.746471e-11</td>
+      <td>1.394365e-09</td>
+      <td>δ Cliff = +0.500; d Cohen = +4.09</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>#2 vs CatBoost</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>6.907883</td>
+      <td>7.005121e-05</td>
+      <td>7.705633e-04</td>
+      <td>δ Cliff = +0.500; d Cohen = +4.09</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>#2 vs CatBoost</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +0.500; d Cohen = +4.09</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>#2 vs Regresión logística</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>26.842559</td>
+      <td>1.030236e-158</td>
+      <td>3.193730e-157</td>
+      <td>δ Cliff = +1.000; d Cohen = +22.11</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>#2 vs Regresión logística</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>14.865778</td>
+      <td>5.497252e-50</td>
+      <td>1.484258e-48</td>
+      <td>δ Cliff = +1.000; d Cohen = +22.11</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>18</th>
+      <td>#2 vs Regresión logística</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>37.373016</td>
+      <td>3.486870e-11</td>
+      <td>6.973739e-10</td>
+      <td>δ Cliff = +1.000; d Cohen = +22.11</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>#2 vs Regresión logística</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +1.000; d Cohen = +22.11</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>20</th>
+      <td>#2 vs Random forest</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>33.698209</td>
+      <td>6.140689e-249</td>
+      <td>1.965020e-247</td>
+      <td>δ Cliff = +1.000; d Cohen = +16.08</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>21</th>
+      <td>#2 vs Random forest</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>19.651709</td>
+      <td>5.589878e-86</td>
+      <td>1.565166e-84</td>
+      <td>δ Cliff = +1.000; d Cohen = +16.08</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>22</th>
+      <td>#2 vs Random forest</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>27.177334</td>
+      <td>5.990864e-10</td>
+      <td>9.585382e-09</td>
+      <td>δ Cliff = +1.000; d Cohen = +16.08</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>#2 vs Random forest</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +1.000; d Cohen = +16.08</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>24</th>
+      <td>#2 vs Árbol de decisión</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>50.394748</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>δ Cliff = +1.000; d Cohen = +19.10</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>25</th>
+      <td>#2 vs Árbol de decisión</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>24.671887</td>
+      <td>2.143194e-134</td>
+      <td>6.215264e-133</td>
+      <td>δ Cliff = +1.000; d Cohen = +19.10</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>26</th>
+      <td>#2 vs Árbol de decisión</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>32.287004</td>
+      <td>1.289280e-10</td>
+      <td>2.191776e-09</td>
+      <td>δ Cliff = +1.000; d Cohen = +19.10</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>27</th>
+      <td>#2 vs Árbol de decisión</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +1.000; d Cohen = +19.10</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>28</th>
+      <td>#2 vs KNN</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>50.200075</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>δ Cliff = +1.000; d Cohen = +26.84</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>29</th>
+      <td>#2 vs KNN</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>26.663571</td>
+      <td>1.245795e-156</td>
+      <td>3.737386e-155</td>
+      <td>δ Cliff = +1.000; d Cohen = +26.84</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>30</th>
+      <td>#2 vs KNN</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>45.374844</td>
+      <td>6.134580e-12</td>
+      <td>1.288262e-10</td>
+      <td>δ Cliff = +1.000; d Cohen = +26.84</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>31</th>
+      <td>#2 vs KNN</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +1.000; d Cohen = +26.84</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>32</th>
+      <td>#2 vs Naive Bayes</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>AUC_#2 = AUC_ref sobre las mismas filas OOF (rep. 0)</td>
+      <td>Normalidad asintótica de la AUC (n = 246 005, 19 860 positivos); p...</td>
+      <td>111.726625</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>δ Cliff = +1.000; d Cohen = +20.79</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>33</th>
+      <td>#2 vs Naive Bayes</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>AUC_#2 = AUC_ref sobre el mismo conjunto de prueba (20 %)</td>
+      <td>Normalidad asintótica (n = 61 502); filas i.i.d. y pareadas; la pr...</td>
+      <td>52.652588</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>δ Cliff = +1.000; d Cohen = +20.79</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>34</th>
+      <td>#2 vs Naive Bayes</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>E[ΔAUC por pliegue] = 0 (varianza corregida de Nadeau–Bengio)</td>
+      <td>Normalidad de ΔAUC por pliegue (Shapiro–Wilk en la tabla); corrige...</td>
+      <td>35.148389</td>
+      <td>6.037057e-11</td>
+      <td>1.147041e-09</td>
+      <td>δ Cliff = +1.000; d Cohen = +20.79</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+    <tr>
+      <th>35</th>
+      <td>#2 vs Naive Bayes</td>
+      <td>Wilcoxon pareado</td>
+      <td>ΔAUC por pliegue simétrica alrededor de 0</td>
+      <td>Simetría de ΔAUC (asimetría en la tabla); 10 pares; no corrige la ...</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.953125e-02</td>
+      <td>δ Cliff = +1.000; d Cohen = +20.79</td>
+      <td>Rechaza H0 a favor de #2</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Shapiro–Wilk de ΔAUC por pliegue vs xgboost: W = 0.945, p = 0.605; asimetría = +0.53
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="prueba-global-friedman-imandavenport-nemenyi-50-sub-bloques">
+<h2>6.3 Prueba global: Friedman + Iman–Davenport + Nemenyi (50 sub-bloques)<a class="headerlink" href="#prueba-global-friedman-imandavenport-nemenyi-50-sub-bloques" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="n">leer</span><span class="p">(</span><span class="s2">&quot;hc/friedman_hc.json&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Friedman: χ² = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;chi2&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">, p = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;p&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">; Iman–Davenport F = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;F_iman_davenport&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">, p = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;p_F&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">; CD = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;CD&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">; rango(mejor) − rango(#2) = </span><span class="si">{</span><span class="n">f</span><span class="p">[</span><span class="s1">&#39;dif_rango_mejor_menos_m2&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">f</span><span class="p">[</span><span class="s2">&quot;rangos_medios&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">sort_values</span><span class="p">()</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s2">&quot;rango medio&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">to_frame</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">img</span><span class="p">(</span><span class="s2">&quot;hc_diagrama_cd.png&quot;</span><span class="p">,</span> <span class="mi">900</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Friedman: χ² = 434.1, p = 7.3e-88; Iman–Davenport F = 1333.5, p = 0.0e+00; CD = 1.916; rango(mejor) − rango(#2) = 0.84
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>rango medio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>#2 StackingDesacuerdo (A4)</th>
+      <td>1.26</td>
+    </tr>
+    <tr>
+      <th>XGBoost-20</th>
+      <td>2.10</td>
+    </tr>
+    <tr>
+      <th>XGBoost-500/620</th>
+      <td>3.30</td>
+    </tr>
+    <tr>
+      <th>CatBoost</th>
+      <td>3.50</td>
+    </tr>
+    <tr>
+      <th>LightGBM</th>
+      <td>4.84</td>
+    </tr>
+    <tr>
+      <th>Regresión logística</th>
+      <td>6.00</td>
+    </tr>
+    <tr>
+      <th>Random forest</th>
+      <td>7.00</td>
+    </tr>
+    <tr>
+      <th>KNN</th>
+      <td>8.42</td>
+    </tr>
+    <tr>
+      <th>Árbol de decisión</th>
+      <td>8.58</td>
+    </tr>
+    <tr>
+      <th>Naive Bayes</th>
+      <td>10.00</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><a class="reference internal image-reference" href="_images/92fd8cbda9cf2d7355fac9ccff0890610a86f004887692fc8f3d4c556667e14a.png"><img alt="_images/92fd8cbda9cf2d7355fac9ccff0890610a86f004887692fc8f3d4c556667e14a.png" src="_images/92fd8cbda9cf2d7355fac9ccff0890610a86f004887692fc8f3d4c556667e14a.png" style="width: 900px;" />
+</a>
+</div>
+</div>
+</section>
+<section id="veredicto-de-h1-r3-en-home-credit-y-significancia-practica">
+<h2>6.4 Veredicto de H1 (R3 en Home Credit) y significancia práctica<a class="headerlink" href="#veredicto-de-h1-r3-en-home-credit-y-significancia-practica" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">h</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;H1&quot;</span><span class="p">];</span> <span class="n">cm</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;comparaciones&quot;</span><span class="p">][</span><span class="n">a</span><span class="p">[</span><span class="s2">&quot;mejor_benchmark&quot;</span><span class="p">]]</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;&quot;&quot;- Condición 1 (media mejor que el mejor benchmark y que cada modelo base disponible): **</span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">&#39;condicion1_media&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">**</span>
+<span class="s2">- Condición 2 (≥ 3 pruebas con Holm &lt; 0,05 a favor + Friedman/Nemenyi): **</span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">&#39;condicion2_pruebas&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">** — pruebas a favor: </span><span class="si">{</span><span class="s1">&#39;, &#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">h</span><span class="p">[</span><span class="s1">&#39;pruebas_significativas_a_favor&#39;</span><span class="p">])</span><span class="si">}</span>
+<span class="s2">- Condición 3 (efecto): δ de Cliff = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;cliff&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.3f</span><span class="si">}</span><span class="s2">, d de Cohen = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;cohen_d&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.2f</span><span class="si">}</span><span class="s2"> → **</span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">&#39;condicion3_efecto&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">**</span>
+<span class="s2">- Pliegues ganados: </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;pliegues_ganados&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> de 10; ΔAUC de prueba = </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;dif_test&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">, IC BCa [</span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;bca&#39;</span><span class="p">][</span><span class="s1">&#39;lo&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">; </span><span class="si">{</span><span class="n">cm</span><span class="p">[</span><span class="s1">&#39;bca&#39;</span><span class="p">][</span><span class="s1">&#39;hi&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">]</span>
+<span class="s2">- **H1 sin la condición de consistencia (H2): </span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">&#39;cumple_sin_H2&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">**. La condición 4 (H2) se evalúa en el capítulo 7.&quot;&quot;&quot;</span><span class="p">))</span>
+<span class="n">r</span> <span class="o">=</span> <span class="n">T</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">&quot;m2&quot;</span><span class="p">];</span> <span class="n">rb</span> <span class="o">=</span> <span class="n">T</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">a</span><span class="p">[</span><span class="s2">&quot;mejor_benchmark&quot;</span><span class="p">]]</span>
+<span class="n">yv</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">M2</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">&quot;cache&quot;</span> <span class="o">/</span> <span class="s2">&quot;y.npy&quot;</span><span class="p">);</span> <span class="n">n_pos</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">yv</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">M2</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">&quot;cache&quot;</span> <span class="o">/</span> <span class="s2">&quot;particiones.npz&quot;</span><span class="p">)[</span><span class="s2">&quot;te&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;**Significancia práctica.** En la prueba (61 502 solicitudes, ≈ </span><span class="si">{</span><span class="n">n_pos</span><span class="si">}</span><span class="s2"> impagos), el 10 % de mayor riesgo según el #2 contiene el </span><span class="si">{</span><span class="mi">100</span><span class="o">*</span><span class="n">r</span><span class="o">.</span><span class="n">recall_top10_prueba</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> % de los impagos, frente al </span><span class="si">{</span><span class="mi">100</span><span class="o">*</span><span class="n">rb</span><span class="o">.</span><span class="n">recall_top10_prueba</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> % del mejor benchmark: ≈ </span><span class="si">{</span><span class="nb">round</span><span class="p">((</span><span class="n">r</span><span class="o">.</span><span class="n">recall_top10_prueba</span><span class="o">-</span><span class="n">rb</span><span class="o">.</span><span class="n">recall_top10_prueba</span><span class="p">)</span><span class="o">*</span><span class="n">n_pos</span><span class="p">)</span><span class="si">}</span><span class="s2"> impagos más detectados con la misma tasa de rechazo. La mejora es real pero pequeña (≈ 0,0016 de AUC): relevante a escala de cartera, marginal por cliente.&quot;</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<ul class="simple">
+<li><p>Condición 1 (media mejor que el mejor benchmark y que cada modelo base disponible): <strong>True</strong></p></li>
+<li><p>Condición 2 (≥ 3 pruebas con Holm &lt; 0,05 a favor + Friedman/Nemenyi): <strong>False</strong> — pruebas a favor: delong_oof, delong_test, nadeau_bengio, wilcoxon</p></li>
+<li><p>Condición 3 (efecto): δ de Cliff = +0.300, d de Cohen = +2.05 → <strong>True</strong></p></li>
+<li><p>Pliegues ganados: 10 de 10; ΔAUC de prueba = +0.00162, IC BCa [+0.00089; +0.00239]</p></li>
+<li><p><strong>H1 sin la condición de consistencia (H2): False</strong>. La condición 4 (H2) se evalúa en el capítulo 7.</p></li>
+</ul>
+<p><strong>Significancia práctica.</strong> En la prueba (61 502 solicitudes, ≈ 4965 impagos), el 10 % de mayor riesgo según el #2 contiene el 38.63 % de los impagos, frente al 38.31 % del mejor benchmark: ≈ 16 impagos más detectados con la misma tasa de rechazo. La mejora es real pero pequeña (≈ 0,0016 de AUC): relevante a escala de cartera, marginal por cliente.</p>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="05_modelo_original.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">5. Modelo original: stacking ponderado por desacuerdo (#2)</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="07_evaluacion_ampliada.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">7. Evaluación ampliada y robustez del #2</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-resumen-seccion-6-7">6.1 Tabla resumen (sección 6.7)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-pruebas-2-frente-a-cada-benchmark">6.2 Tabla de pruebas (#2 frente a cada benchmark)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-global-friedman-imandavenport-nemenyi-50-sub-bloques">6.3 Prueba global: Friedman + Iman–Davenport + Nemenyi (50 sub-bloques)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#veredicto-de-h1-r3-en-home-credit-y-significancia-practica">6.4 Veredicto de H1 (R3 en Home Credit) y significancia práctica</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

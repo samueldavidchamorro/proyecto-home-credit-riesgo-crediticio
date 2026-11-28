@@ -1,0 +1,32 @@
+2026-11-26 03:40:28   trial 0: AUC 0.69717 it=None 5s {'n_vecinos': 45, 'ponderacion': 'uniform', 'n_componentes': 48}
+2026-11-26 03:40:35   trial 1: AUC 0.68002 it=None 7s {'n_vecinos': 27, 'ponderacion': 'uniform', 'n_componentes': 73}
+2026-11-26 03:40:42   trial 2: AUC 0.71605 it=None 8s {'n_vecinos': 258, 'ponderacion': 'distance', 'n_componentes': 47}
+2026-11-26 03:40:46   trial 3: AUC 0.68015 it=None 4s {'n_vecinos': 49, 'ponderacion': 'uniform', 'n_componentes': 16}
+2026-11-26 03:40:53   trial 4: AUC 0.59134 it=None 6s {'n_vecinos': 5, 'ponderacion': 'uniform', 'n_componentes': 71}
+2026-11-26 03:41:01   trial 5: AUC 0.71295 it=None 9s {'n_vecinos': 275, 'ponderacion': 'uniform', 'n_componentes': 65}
+2026-11-26 03:41:08   trial 6: AUC 0.61586 it=None 6s {'n_vecinos': 7, 'ponderacion': 'uniform', 'n_componentes': 77}
+2026-11-26 03:41:14   trial 7: AUC 0.70364 it=None 6s {'n_vecinos': 40, 'ponderacion': 'uniform', 'n_componentes': 64}
+2026-11-26 03:41:20   trial 8: AUC 0.69112 it=None 6s {'n_vecinos': 31, 'ponderacion': 'uniform', 'n_componentes': 53}
+2026-11-26 03:41:26   trial 9: AUC 0.70830 it=None 6s {'n_vecinos': 59, 'ponderacion': 'distance', 'n_componentes': 58}
+2026-11-26 03:41:31   trial 10: AUC 0.62221 it=None 5s {'n_vecinos': 8, 'ponderacion': 'distance', 'n_componentes': 22}
+2026-11-26 03:41:39   trial 11: AUC 0.71633 it=None 8s {'n_vecinos': 224, 'ponderacion': 'distance', 'n_componentes': 59}
+2026-11-26 03:41:46   trial 12: AUC 0.71819 it=None 7s {'n_vecinos': 246, 'ponderacion': 'distance', 'n_componentes': 42}
+2026-11-26 03:41:53   trial 13: AUC 0.71123 it=None 7s {'n_vecinos': 260, 'ponderacion': 'uniform', 'n_componentes': 37}
+2026-11-26 03:42:02   trial 14: AUC 0.71448 it=None 9s {'n_vecinos': 298, 'ponderacion': 'distance', 'n_componentes': 77}
+2026-11-26 03:42:08   trial 15: AUC 0.69783 it=None 6s {'n_vecinos': 183, 'ponderacion': 'distance', 'n_componentes': 24}
+2026-11-26 03:42:15   trial 16: AUC 0.71300 it=None 7s {'n_vecinos': 121, 'ponderacion': 'distance', 'n_componentes': 68}
+2026-11-26 03:42:21   trial 17: AUC 0.70894 it=None 6s {'n_vecinos': 94, 'ponderacion': 'uniform', 'n_componentes': 40}
+2026-11-26 03:42:26   trial 18: AUC 0.64192 it=None 5s {'n_vecinos': 10, 'ponderacion': 'uniform', 'n_componentes': 38}
+2026-11-26 03:42:31   trial 19: AUC 0.70034 it=None 5s {'n_vecinos': 76, 'ponderacion': 'distance', 'n_componentes': 36}
+2026-11-26 03:42:31 ajuste knn: AUC diseño 0.71819 it=None (2.1 min)
+2026-11-26 03:44:36 knn rep 0 pliegue 0: AUC 0.71672 (16s + 108s)
+2026-11-26 03:46:32 knn rep 0 pliegue 1: AUC 0.72061 (12s + 104s)
+2026-11-26 07:14:41 knn rep 0 pliegue 2: AUC 0.72562 (10s + 125s)
+2026-11-26 07:16:55 knn rep 0 pliegue 3: AUC 0.72210 (12s + 121s)
+2026-11-26 07:19:09 knn rep 0 pliegue 4: AUC 0.72865 (12s + 122s)
+2026-11-26 07:20:16 knn rep 1 pliegue 0: AUC 0.72549 (12s + 54s)
+2026-11-26 07:21:26 knn rep 1 pliegue 1: AUC 0.72137 (14s + 55s)
+2026-11-26 07:22:33 knn rep 1 pliegue 2: AUC 0.71899 (12s + 55s)
+2026-11-26 07:23:41 knn rep 1 pliegue 3: AUC 0.72556 (12s + 56s)
+2026-11-26 07:24:50 knn rep 1 pliegue 4: AUC 0.72350 (12s + 57s)
+2026-11-26 07:24:50 knn: AUC media pliegues 0.72286; prueba 0.72473

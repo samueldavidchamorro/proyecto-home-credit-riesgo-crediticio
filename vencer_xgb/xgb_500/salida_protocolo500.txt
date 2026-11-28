@@ -1,0 +1,12 @@
+2026-11-23 17:00:17 [xgb500] mejor trial 249 de 500: diseño 0.78073, disjunta 0.77447, it 2302, params {'eta': 0.011101531099572704, 'max_depth': 4, 'min_child_weight': 17.63506233900233, 'subsample': 0.7779084423179903, 'colsample_bytree': 0.28568891741360136, 'reg_lambda': 11.157560752145086, 'reg_alpha': 0.012201194142733431, 'gamma': 0.07231575581799402, 'scale_pos_weight': 4.540185339722317}
+2026-11-23 17:01:18 [xgb500] rep 0 pliegue 0 auc 0.78076 (61s, entrenamiento + inferencia)
+2026-11-23 17:02:19 [xgb500] rep 0 pliegue 1 auc 0.78917 (61s, entrenamiento + inferencia)
+2026-11-23 17:03:20 [xgb500] rep 0 pliegue 2 auc 0.79211 (61s, entrenamiento + inferencia)
+2026-11-23 17:04:27 [xgb500] rep 0 pliegue 3 auc 0.78560 (66s, entrenamiento + inferencia)
+2026-11-23 17:05:29 [xgb500] rep 0 pliegue 4 auc 0.79641 (62s, entrenamiento + inferencia)
+2026-11-23 17:06:27 [xgb500] rep 1 pliegue 0 auc 0.78900 (58s, entrenamiento + inferencia)
+2026-11-23 17:07:25 [xgb500] rep 1 pliegue 1 auc 0.78769 (58s, entrenamiento + inferencia)
+2026-11-23 17:08:24 [xgb500] rep 1 pliegue 2 auc 0.78936 (58s, entrenamiento + inferencia)
+2026-11-23 17:09:31 [xgb500] rep 1 pliegue 3 auc 0.78903 (67s, entrenamiento + inferencia)
+2026-11-23 17:10:30 [xgb500] rep 1 pliegue 4 auc 0.79029 (60s, entrenamiento + inferencia)
+2026-11-23 17:10:30 [xgb500] OOF0 agregada 0.78877  media pliegues 0.78894  prueba 0.79129  tiempo total protocolo 613s

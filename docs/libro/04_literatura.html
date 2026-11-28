@@ -1,0 +1,839 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>4. Revisión de literatura y declaración de novedad (modelo #2) &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '04_literatura';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="5. Modelo original: stacking ponderado por desacuerdo (#2)" href="05_modelo_original.html" />
+    <link rel="prev" title="3. Modelos benchmark" href="03_benchmarks.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/04_literatura.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>4. Revisión de literatura y declaración de novedad (modelo #2)</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matriz-de-novedad">1. Matriz de novedad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#busqueda-por-citacion-snowballing">2. Búsqueda por citación (<em>snowballing</em>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-diferenciacion-9-metodos-afines-por-familia-algoritmica">3. Tabla de diferenciación (9 métodos afines, por familia algorítmica)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitacion-identificada-y-evidencia">4. Limitación identificada y evidencia</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-novedad-formato-del-pdf">5. Declaración de novedad (formato del PDF)</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="revision-de-literatura-y-declaracion-de-novedad-modelo-2">
+<h1>4. Revisión de literatura y declaración de novedad (modelo #2)<a class="headerlink" href="#revision-de-literatura-y-declaracion-de-novedad-modelo-2" title="Link to this heading">#</a></h1>
+<p>Este capítulo documenta la búsqueda de la sección 5.2 de la guía para el modelo original #2 (stacking ponderado por desacuerdo). Su fuente es <code class="docutils literal notranslate"><span class="pre">vencer_xgb/modelo2/NOVEDAD.md</span></code>, que se reproduce abajo por secciones.</p>
+<section id="matriz-de-novedad">
+<h2>1. Matriz de novedad<a class="headerlink" href="#matriz-de-novedad" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Base</p></th>
+<th class="head"><p>Cadena de búsqueda</p></th>
+<th class="head"><p>Fecha</p></th>
+<th class="head"><p>Result.</p></th>
+<th class="head"><p>Revis.</p></th>
+<th class="head"><p>Relev.</p></th>
+<th class="head"><p>Observación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Scopus</p></td>
+<td><p>pesos locales o incertidumbre en el ensamble × crédito (sesión del 23-11-2026)</p></td>
+<td><p>2026-11-23</p></td>
+<td><p>16</p></td>
+<td><p>16</p></td>
+<td><p>0</p></td>
+<td><p>Ninguno pondera miembros por su desacuerdo mutuo; hay selección dinámica por vecindario y pesos globales</p></td>
+</tr>
+<tr class="row-odd"><td><p>Web of Science</p></td>
+<td><p>ídem</p></td>
+<td><p>2026-11-23</p></td>
+<td><p>7</p></td>
+<td><p>7</p></td>
+<td><p>0</p></td>
+<td><p>Subconjunto de lo hallado en Scopus</p></td>
+</tr>
+<tr class="row-even"><td><p>Scopus</p></td>
+<td><p>AUC o <em>stagewise</em> en el espacio de modelos × crédito</p></td>
+<td><p>2026-11-23</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>0</p></td>
+<td><p>No aplica al #2 (era para el #5/#7)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Web of Science</p></td>
+<td><p>ídem</p></td>
+<td><p>2026-11-23</p></td>
+<td><p>1</p></td>
+<td><p>1</p></td>
+<td><p>0</p></td>
+<td><p>ídem</p></td>
+</tr>
+<tr class="row-even"><td><p>Scopus</p></td>
+<td><p>encogimiento jerárquico de pesos de stacking (general)</p></td>
+<td><p>2026-11-23</p></td>
+<td><p>4</p></td>
+<td><p>4</p></td>
+<td><p>1</p></td>
+<td><p>Yao et al. (2022), Bayesian hierarchical stacking</p></td>
+</tr>
+<tr class="row-odd"><td><p>arXiv (1)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">stacking</span> <span class="pre">ensemble</span> <span class="pre">weights</span> <span class="pre">depend</span> <span class="pre">on</span> <span class="pre">model</span> <span class="pre">disagreement</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>2</p></td>
+<td><p>Ray y Reich (pesos según la incertidumbre de cada componente, influenza); arXiv 2602.11379, <em>Regularized Ensemble Forecasting for Learning Weights from Historical and Current Forecasts</em> (pesos según la desviación del consenso, pronósticos de expertos)</p></td>
+</tr>
+<tr class="row-even"><td><p>arXiv (2)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">credit</span> <span class="pre">scoring</span> <span class="pre">stacking</span> <span class="pre">uncertainty-aware</span> <span class="pre">ensemble</span> <span class="pre">weighting</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>1</p></td>
+<td><p>STRIKE (2604.17622), stacking por grupos de variables; ninguno usa el desacuerdo entre miembros como modulador de pesos</p></td>
+</tr>
+<tr class="row-odd"><td><p>arXiv (3)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">feature-weighted</span> <span class="pre">linear</span> <span class="pre">stacking</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>3</p></td>
+<td><p>FWLS (0911.0460), NN-Stacking (1906.09735), Yao et al. (2101.08954)</p></td>
+</tr>
+<tr class="row-even"><td><p>arXiv (4)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">dynamic</span> <span class="pre">ensemble</span> <span class="pre">selection</span> <span class="pre">credit</span> <span class="pre">scoring</span> <span class="pre">classifier</span> <span class="pre">competence</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>2</p></td>
+<td><p>Abdoli et al. (2010.08930), 14 técnicas de selección dinámica en crédito; META-DES (1810.01270)</p></td>
+</tr>
+<tr class="row-odd"><td><p>arXiv (5)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">stacking</span> <span class="pre">meta-features</span> <span class="pre">prediction</span> <span class="pre">dispersion</span> <span class="pre">ensemble</span> <span class="pre">variance</span> <span class="pre">weights</span> <span class="pre">default</span> <span class="pre">prediction</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>1</p></td>
+<td><p>Mohammad y Meherab (2602.12469): media, desviación, rango e interacciones de los miembros como columnas extra de un meta-aprendiz ridge, con pesos globales</p></td>
+</tr>
+<tr class="row-even"><td><p>arXiv (6, español)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">apilamiento</span> <span class="pre">ensamble</span> <span class="pre">ponderación</span> <span class="pre">desacuerdo</span> <span class="pre">riesgo</span> <span class="pre">de</span> <span class="pre">crédito</span> <span class="pre">impago</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>0</p></td>
+<td><p>Solo trabajos de ensambles genéricos en crédito (2603.18927, 2509.22381)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Google Scholar / web</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">&quot;hierarchical</span> <span class="pre">stacking&quot;</span> <span class="pre">OR</span> <span class="pre">&quot;feature-weighted</span> <span class="pre">linear</span> <span class="pre">stacking&quot;</span> <span class="pre">credit</span> <span class="pre">scoring</span> <span class="pre">default</span> <span class="pre">prediction</span></code></p></td>
+<td><p>2026-11-25</p></td>
+<td><p>10*</p></td>
+<td><p>10</p></td>
+<td><p>0</p></td>
+<td><p>Stacking estándar en crédito (Raimundo y Bravo 2024; MDPI Mathematics 2025, 13(21):3451); ninguno con pesos dependientes del cliente</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>* <strong>Limitación de la búsqueda en arXiv.</strong> El buscador nativo de arXiv (<code class="docutils literal notranslate"><span class="pre">arxiv.org/search</span></code>) y su API (<code class="docutils literal notranslate"><span class="pre">export.arxiv.org</span></code>) rechazaron la consulta automatizada por <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code>. Por eso las cadenas (1) a (6) se lanzaron con un buscador web restringido al dominio <code class="docutils literal notranslate"><span class="pre">arxiv.org</span></code>. Se revisaron los 10 primeros resultados de cada una (título y resumen; texto completo en los 4 más cercanos), pero no se dispone del total de coincidencias que reportaría arXiv. Antes de la entrega conviene repetir las seis cadenas en <code class="docutils literal notranslate"><span class="pre">arxiv.org/search</span></code> a mano y registrar los totales.</p>
+</section>
+<section id="busqueda-por-citacion-snowballing">
+<h2>2. Búsqueda por citación (<em>snowballing</em>)<a class="headerlink" href="#busqueda-por-citacion-snowballing" title="Link to this heading">#</a></h2>
+<p><strong>Hacia atrás desde Sill et al. (2009, FWLS) y Yao et al. (2022, Bayesian Analysis 17(4):1043–1071):</strong></p>
+<ul class="simple">
+<li><p>Wolpert (1992), <em>Stacked generalization</em>.</p></li>
+<li><p>Breiman (1996), <em>Stacked regressions</em>: pesos globales no negativos.</p></li>
+<li><p>LeBlanc y Tibshirani (1996).</p></li>
+<li><p>Ting y Witten (1999), MLR sobre probabilidades de clase.</p></li>
+<li><p>Todorovski y Džeroski (2003), <em>meta decision trees</em>: el árbol meta usa propiedades de la distribución predicha por cada miembro (por ejemplo, su entropía y su probabilidad máxima) para <strong>elegir</strong> un miembro.</p></li>
+<li><p>Džeroski y Ženko (2004), stacking con árboles de modelo multirespuesta.</p></li>
+<li><p>Yao et al. (2018), stacking de distribuciones predictivas bayesianas.</p></li>
+<li><p>STREAM (<em>Stacking Recommendation Engines with Additional Meta-Features</em>, la referencia [2] de Sill et al.) y las soluciones del premio Netflix: meta-rasgos exógenos como el número de calificaciones del usuario.</p></li>
+</ul>
+<p><strong>Hacia adelante:</strong> se buscaron trabajos que citan a FWLS y a Yao et al. y que mencionan crédito, impago o <em>credit scoring</em>.</p>
+<ul class="simple">
+<li><p>Lo encontrado aplica FWLS o el stacking jerárquico a recomendación, epidemiología, series de tiempo y combinación de LLM: 2108.08723, 2201.07849, 2203.06158, 2509.04203, 1405.0546.</p></li>
+<li><p><strong>No se halló ninguno en riesgo de crédito.</strong></p></li>
+<li><p>Los trabajos de crédito con pesos dinámicos que aparecieron usan otro mecanismo:</p>
+<ul>
+<li><p>selección dinámica por vecindario: Melo Junior et al. 2020; Abdoli et al. 2020;</p></li>
+<li><p>enrutamiento disperso de expertos: CAKE-CS, Khalili et al. 2026;</p></li>
+<li><p>pesos globales por entropía (Li y Chen 2021) o por desempeño (2603.18927).</p></li>
+</ul>
+</li>
+</ul>
+<p><strong>Repositorios y benchmarks afines:</strong></p>
+<ul class="simple">
+<li><p>DESlib (implementaciones de KNORA y META-DES);</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sklearn.ensemble.StackingClassifier</span></code> (stacking lineal);</p></li>
+<li><p>AutoGluon (stacking multinivel con pesos globales).</p></li>
+</ul>
+<p>Ninguno implementa pesos modulados por el desacuerdo de los miembros.</p>
+</section>
+<section id="tabla-de-diferenciacion-9-metodos-afines-por-familia-algoritmica">
+<h2>3. Tabla de diferenciación (9 métodos afines, por familia algorítmica)<a class="headerlink" href="#tabla-de-diferenciacion-9-metodos-afines-por-familia-algoritmica" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Método</p></th>
+<th class="head"><p>Familia</p></th>
+<th class="head"><p>Qué hace</p></th>
+<th class="head"><p>Qué conserva el #2</p></th>
+<th class="head"><p>Qué es nuevo en el #2</p></th>
+<th class="head"><p>Por qué no resuelve la limitación</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>FWLS</strong> (Sill, Takács, Mackey y Lin, 2009; arXiv 0911.0460)</p></td>
+<td><p>Stacking con pesos dependientes de meta-rasgos</p></td>
+<td><p>w_k(x) = Σ_m α_km f_m(x) con meta-rasgos <strong>exógenos</strong> del ejemplo (p. ej., número de calificaciones); regresión lineal con pérdida cuadrática</p></td>
+<td><p>La forma bilineal: pesos lineales en meta-rasgos, ajuste convexo en un paso</p></td>
+<td><p>Meta-rasgos <strong>endógenos</strong>: el desacuerdo entre los propios miembros (sd, |media|, IQR de los márgenes). Pérdida logística con penalizaciones L2 separadas para w y Γ, y término cᵀu. Convexidad estricta demostrada e IRLS</p></td>
+<td><p>Necesita elegir a mano meta-rasgos del dominio; no usa la información de qué tan de acuerdo están los miembros en cada cliente. Pérdida cuadrática, no logística. <strong>El #2 es un caso particular de la familia FWLS</strong>: la contribución está en la elección de los meta-rasgos y en la formulación logística, no en la forma bilineal</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Džeroski y Ženko (2004)</strong>, <em>Is combining classifiers with stacking better than selecting the best one?</em> (Machine Learning 54)</p></td>
+<td><p>Stacking con meta-aprendiz no lineal</p></td>
+<td><p>Árboles de modelo multirespuesta sobre las probabilidades de clase de los miembros</p></td>
+<td><p>Meta-aprendiz sobre las salidas de los miembros</p></td>
+<td><p>Combinación lineal en los márgenes con pesos suaves por cliente, y Hessiano y unicidad garantizados</p></td>
+<td><p>El árbol parte el espacio de meta-rasgos de forma discreta y no pondera explícitamente por desacuerdo</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Bayesian hierarchical stacking</strong> (Yao, Pirš, Vehtari y Gelman, 2022)</p></td>
+<td><p>Stacking bayesiano con pesos dependientes de x</p></td>
+<td><p>Pesos en el símplex = softmax de funciones lineales de las <strong>variables de entrada</strong>, con encogimiento jerárquico; puntuación logarítmica de densidades predictivas</p></td>
+<td><p>Pesos que varían con el ejemplo y encogimiento hacia pesos comunes (en el #2, λ_Γ → ∞ ⇒ stacking lineal)</p></td>
+<td><p>Los pesos dependen del desacuerdo y no de x. Estimación penalizada (MAP gaussiano) en vez de MCMC, y escala de 246 mil filas</p></td>
+<td><p>Exige elegir qué variables de entrada modulan los pesos y es costoso (MCMC); no se ha aplicado a crédito</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>NN-Stacking</strong> (Coscrato, Inácio e Izbicki, 2020; arXiv 1906.09735)</p></td>
+<td><p>FWLS con red neuronal</p></td>
+<td><p>Coeficientes de stacking = salida de una red neuronal de las variables</p></td>
+<td><p>Pesos dependientes del ejemplo</p></td>
+<td><p>Mecanismo convexo, sin red y con solución única</p></td>
+<td><p>Usa una red neuronal (prohibida por el Cuadro 1), no es convexo y no usa el desacuerdo</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Li y Chen (2021)</strong>, <em>Entropy method of constructing a combined model…</em>, JORS 72(5):1099–1109</p></td>
+<td><p>Ponderación global por entropía</p></td>
+<td><p>Pesos de LR y ANN fijados por el método de la entropía; lo comparan contra stacking</p></td>
+<td><p>Combinación de varios modelos de crédito</p></td>
+<td><p>Pesos por cliente</p></td>
+<td><p>Los pesos son globales, iguales para todos los clientes: es la limitación que ataca el #2</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>CAKE-CS</strong> (Khalili, Saleh Sedghpour, Jahanbakht y Hosseini, 2026; MAKE 8(10):308)</p></td>
+<td><p>Mezcla de expertos con enrutamiento + stacking con cross-fitting</p></td>
+<td><p>Expertos heterogéneos, enrutamiento disperso, stacking con cross-fitting, calibración e incertidumbre, en 11 carteras de crédito</p></td>
+<td><p>Cross-fitting y calibración</p></td>
+<td><p>El desacuerdo se usa como <strong>modulador de pesos</strong> dentro de una logística convexa, no como salida de incertidumbre ni como compuerta</p></td>
+<td><p>El enrutamiento depende de las variables y de una compuerta aprendida (no convexa); la incertidumbre se reporta, no se usa para ponderar</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>KNORA</strong> (Ko, Sabourin y Britto, 2008; Pattern Recognition 41(5))</p></td>
+<td><p>Selección dinámica de ensambles</p></td>
+<td><p>Para cada consulta elige los miembros que aciertan en sus k vecinos de validación</p></td>
+<td><p>Que la combinación cambie de un cliente a otro</p></td>
+<td><p>Sin vecinos ni particiones del espacio: pesos suaves y paramétricos que se ajustan una sola vez</p></td>
+<td><p>La competencia local depende de la distancia en 787 dimensiones, con coste O(n) por consulta. En HC la variante propia <code class="docutils literal notranslate"><span class="pre">des</span></code> quedó por debajo (OOF 0,7859)</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Melo Junior et al. (2020)</strong>, ESWA 152:113351 (RMkNN)</p></td>
+<td><p>Selección dinámica para crédito desbalanceado</p></td>
+<td><p>Redefine la región local (reduce la clase mayoritaria) para la selección dinámica en crédito</p></td>
+<td><p>Aplicación a crédito y atención al desbalance</p></td>
+<td><p>Ídem a KNORA</p></td>
+<td><p>Sigue siendo vecindario + selección discreta y no pondera por acuerdo entre miembros</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Ding et al. (2025)</strong></p></td>
+<td><p>(Referencia heredada de la búsqueda del 23-11-2026)</p></td>
+<td><p><strong>No se pudo verificar</strong> qué trabajo exacto es: las búsquedas de esta sesión no devolvieron un «Ding et al. 2025» sobre pesos de ensamble en crédito</p></td>
+<td><p>–</p></td>
+<td><p>–</p></td>
+<td><p>Queda pendiente de confirmar con el registro de Scopus del 23-11-2026 antes de citarlo</p></td>
+</tr>
+<tr class="row-odd"><td><p><em>Trabajos cercanos hallados en esta revisión</em></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Ray y Reich (2018; arXiv 1703.10936), densidades de influenza</p></td>
+<td><p>Stacking de densidades con pesos dependientes de covariables</p></td>
+<td><p>Pesos = softmax de árboles impulsados sobre covariables, <strong>incluida una medida de incertidumbre de cada componente</strong></p></td>
+<td><p>Que la incertidumbre de los componentes module los pesos</p></td>
+<td><p>Desacuerdo <strong>entre</strong> miembros en vez de incertidumbre propia de cada uno; modelo logístico convexo para clasificación binaria</p></td>
+<td><p>Otro problema (densidades, temporadas); no convexo (boosting)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mohammad y Meherab (2025; arXiv 2602.12469)</p></td>
+<td><p>Stacking regularizado con meta-rasgos de ensamble</p></td>
+<td><p>Agrega media, mediana, desviación, rango y los productos μσ y rσ como columnas de un ridge/lasso</p></td>
+<td><p>Usar estadísticas del ensamble como información</p></td>
+<td><p>En el #2 esas estadísticas <strong>multiplican</strong> a cada margen (Γ_k, un efecto por miembro), es decir, los pesos dependen del cliente</p></td>
+<td><p>Con columnas extra los pesos siguen siendo globales; es regresión, no clasificación</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="limitacion-identificada-y-evidencia">
+<h2>4. Limitación identificada y evidencia<a class="headerlink" href="#limitacion-identificada-y-evidencia" title="Link to this heading">#</a></h2>
+<p><strong>La limitación.</strong> El stacking lineal (bstacking) asigna los mismos pesos w_k a todos los clientes. Cuando los miembros discrepan mucho en un cliente, la información de <strong>quién</strong> discrepa y <strong>cuánto</strong> se pierde.</p>
+<p><strong>La hipótesis de diseño.</strong> El peso relativo de un miembro debería cambiar con el grado de acuerdo:</p>
+<ul class="simple">
+<li><p>en zonas de consenso, los miembros son intercambiables;</p></li>
+<li><p>en zonas de desacuerdo, conviene apoyarse en los que históricamente aciertan cuando hay desacuerdo.</p></li>
+</ul>
+<p><strong>Evidencia en Home Credit (piloto, <code class="docutils literal notranslate"><span class="pre">derivados_bstacking</span></code>).</strong></p>
+<ul class="simple">
+<li><p>El #2 iguala al stacking lineal: ΔAUC de prueba = +0,00003, IC BCa [−0,00018; +0,00022].</p></li>
+<li><p>En HC, la limitación existe pero es <strong>pequeña</strong>: los 24 márgenes están muy correlacionados.</p></li>
+<li><p>Se reporta así. Los conjuntos adicionales (fase E) verifican si cambia con bibliotecas menos correlacionadas.</p></li>
+</ul>
+</section>
+<section id="declaracion-de-novedad-formato-del-pdf">
+<h2>5. Declaración de novedad (formato del PDF)<a class="headerlink" href="#declaracion-de-novedad-formato-del-pdf" title="Link to this heading">#</a></h2>
+<blockquote>
+<div><p>Al mejor de nuestro conocimiento y según la búsqueda descrita (Scopus y Web of Science el 23-11-2026; arXiv, por un buscador web restringido al dominio, y Google Scholar el 25-11-2026; búsqueda por citación desde FWLS y Bayesian hierarchical stacking), <strong>no se encontraron estudios que apliquen a la predicción de impago de crédito un stacking logístico cuyos pesos por miembro sean funciones lineales del desacuerdo entre los propios miembros</strong> (desviación estándar, |media| y rango intercuartílico de sus márgenes estandarizados).</p>
+<p>Los trabajos más cercanos son:</p>
+<ul class="simple">
+<li><p><strong>FWLS</strong> (Sill et al., 2009): misma forma bilineal, pero con meta-rasgos exógenos y pérdida cuadrática. El #2 es un caso particular de esa familia.</p></li>
+<li><p><strong>Ray y Reich (2018):</strong> pesos según la incertidumbre de cada componente, en densidades de influenza.</p></li>
+<li><p><strong>Yao et al. (2022):</strong> pesos dependientes de las variables de entrada, con encogimiento bayesiano.</p></li>
+<li><p><strong>Mohammad y Meherab (2025):</strong> estadísticas del ensamble como columnas, con pesos globales.</p></li>
+<li><p><strong>En crédito:</strong> selección dinámica por vecindario (KNORA, Melo Junior et al., 2020) y pesos globales (Li y Chen, 2021).</p></li>
+</ul>
+<p>El #2 se diferencia de cada uno en que:</p>
+<ol class="arabic simple">
+<li><p>el modulador de los pesos es el desacuerdo endógeno de la biblioteca;</p></li>
+<li><p>la pérdida es logística penalizada y estrictamente convexa, con solución única e IRLS con descenso monótono demostrado;</p></li>
+<li><p>contiene al stacking lineal como caso límite (λ_Γ, λ_c → ∞), lo que permite contrastar el aporte de Γ con una ablación exacta.</p></li>
+</ol>
+</div></blockquote>
+<p><strong>Riesgo para R1 (dicho con honestidad).</strong></p>
+<ul class="simple">
+<li><p>Como la forma bilineal ya existe (FWLS), un evaluador puede considerar al #2 una <strong>instancia</strong> de FWLS. Su novedad estaría entonces en la aplicación y en la elección de los meta-rasgos.</p></li>
+<li><p>El Cuadro 1 no acepta la novedad que es solo de aplicación.</p></li>
+<li><p>El argumento a favor es el mecanismo, aceptado expresamente por el Cuadro 1 («pesos según … la incertidumbre»):</p>
+<ul>
+<li><p>meta-rasgos endógenos de desacuerdo;</p></li>
+<li><p>formulación logística con prueba de convexidad;</p></li>
+<li><p>ablación exacta.</p></li>
+</ul>
+</li>
+<li><p>Su fuerza depende de que la ablación Γ muestre un aporte medible (ver RESUMEN.md, fase E).</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="03_benchmarks.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">3. Modelos benchmark</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="05_modelo_original.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">5. Modelo original: stacking ponderado por desacuerdo (#2)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matriz-de-novedad">1. Matriz de novedad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#busqueda-por-citacion-snowballing">2. Búsqueda por citación (<em>snowballing</em>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-diferenciacion-9-metodos-afines-por-familia-algoritmica">3. Tabla de diferenciación (9 métodos afines, por familia algorítmica)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitacion-identificada-y-evidencia">4. Limitación identificada y evidencia</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-novedad-formato-del-pdf">5. Declaración de novedad (formato del PDF)</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
