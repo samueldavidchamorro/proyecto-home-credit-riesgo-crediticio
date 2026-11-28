@@ -1,0 +1,25 @@
+12:02:48 === candidato #9: Árbol de modelo logístico sobre márgenes ===
+12:02:48 humo #9: auc 0.7952 repro 0.7952 clone 0.7952 proba_ok=(2000, 2) t=0.3s -> OK
+12:02:57   optuna: mejor AUC interna 0.79160 con {'prof': 1, 'hoja_min': 0.05303275961604886, 'lam_w': 21.40323314098607}
+12:02:58 [#9] rep 0 pliegue 0 auc 0.78360 hp={'prof': 1, 'hoja_min': 0.05303275961604886, 'lam_w': 21.40323314098607}
+12:03:08   optuna: mejor AUC interna 0.80041 con {'prof': 3, 'hoja_min': 0.06135814697282076, 'lam_w': 0.04279387100750025}
+12:03:09 [#9] rep 0 pliegue 1 auc 0.79032 hp={'prof': 3, 'hoja_min': 0.06135814697282076, 'lam_w': 0.04279387100750025}
+12:03:18   optuna: mejor AUC interna 0.78895 con {'prof': 2, 'hoja_min': 0.11354821990083572, 'lam_w': 3.833332156156665}
+12:03:18 [#9] rep 0 pliegue 2 auc 0.79449 hp={'prof': 2, 'hoja_min': 0.11354821990083572, 'lam_w': 3.833332156156665}
+12:03:27   optuna: mejor AUC interna 0.78821 con {'prof': 3, 'hoja_min': 0.1923414043723826, 'lam_w': 0.7314908092743295}
+12:03:27 [#9] rep 0 pliegue 3 auc 0.78714 hp={'prof': 3, 'hoja_min': 0.1923414043723826, 'lam_w': 0.7314908092743295}
+12:03:36   optuna: mejor AUC interna 0.78289 con {'prof': 1, 'hoja_min': 0.061129246526047884, 'lam_w': 11.271928189944655}
+12:03:37 [#9] rep 0 pliegue 4 auc 0.79969 hp={'prof': 1, 'hoja_min': 0.061129246526047884, 'lam_w': 11.271928189944655}
+12:03:47   optuna: mejor AUC interna 0.78991 con {'prof': 1, 'hoja_min': 0.13667822157568693, 'lam_w': 0.9347459806275346}
+12:03:48 [#9] rep 1 pliegue 0 auc 0.79081 hp={'prof': 1, 'hoja_min': 0.13667822157568693, 'lam_w': 0.9347459806275346}
+12:03:56   optuna: mejor AUC interna 0.78780 con {'prof': 1, 'hoja_min': 0.07961128957935143, 'lam_w': 11.309671000234319}
+12:03:56 [#9] rep 1 pliegue 1 auc 0.78979 hp={'prof': 1, 'hoja_min': 0.07961128957935143, 'lam_w': 11.309671000234319}
+12:04:05   optuna: mejor AUC interna 0.78745 con {'prof': 1, 'hoja_min': 0.05303275961604886, 'lam_w': 21.40323314098607}
+12:04:06 [#9] rep 1 pliegue 2 auc 0.79192 hp={'prof': 1, 'hoja_min': 0.05303275961604886, 'lam_w': 21.40323314098607}
+12:04:15   optuna: mejor AUC interna 0.79471 con {'prof': 2, 'hoja_min': 0.13750948437716698, 'lam_w': 49.986963309575685}
+12:04:16 [#9] rep 1 pliegue 3 auc 0.79211 hp={'prof': 2, 'hoja_min': 0.13750948437716698, 'lam_w': 49.986963309575685}
+12:04:24   optuna: mejor AUC interna 0.79486 con {'prof': 1, 'hoja_min': 0.08440800259712154, 'lam_w': 9.318842512882641}
+12:04:25 [#9] rep 1 pliegue 4 auc 0.79258 hp={'prof': 1, 'hoja_min': 0.08440800259712154, 'lam_w': 9.318842512882641}
+12:04:35   optuna: mejor AUC interna 0.78988 con {'prof': 1, 'hoja_min': 0.05303275961604886, 'lam_w': 21.40323314098607}
+12:06:04 #9: OOF 0.79124±0.00426 prueba 0.79453 p_holm=[0.0001, 0.0001, 0.0408, 0.0039] cliff=0.220 BCa=[+0.00088,+0.00231] -> VENCE (3.3 min)
+12:06:04 #9 frente a bstacking: Δ OOF -0.00037 Δ prueba -0.00003 p_holm=[0.0001, 0.8217, 0.1414, 0.0117] cliff=-0.120 -> no supera a bstacking

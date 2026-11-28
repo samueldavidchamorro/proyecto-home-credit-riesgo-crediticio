@@ -1,0 +1,32 @@
+2026-11-25 22:40:37   trial 0: AUC 0.67535 it=None 1s {'max_depth': 12, 'min_samples_leaf': 436, 'max_features': 'sqrt'}
+2026-11-25 22:40:44   trial 1: AUC 0.67969 it=None 7s {'max_depth': 14, 'min_samples_leaf': 99, 'max_features': 0.3}
+2026-11-25 22:40:51   trial 2: AUC 0.68654 it=None 7s {'max_depth': 17, 'min_samples_leaf': 161, 'max_features': 0.3}
+2026-11-25 22:40:59   trial 3: AUC 0.71533 it=None 8s {'max_depth': 4, 'min_samples_leaf': 11, 'max_features': 1.0}
+2026-11-25 22:41:03   trial 4: AUC 0.71806 it=None 4s {'max_depth': 20, 'min_samples_leaf': 683, 'max_features': 0.3}
+2026-11-25 22:41:04   trial 5: AUC 0.63059 it=None 1s {'max_depth': 14, 'min_samples_leaf': 20, 'max_features': 'sqrt'}
+2026-11-25 22:41:08   trial 6: AUC 0.72246 it=None 4s {'max_depth': 7, 'min_samples_leaf': 598, 'max_features': 0.3}
+2026-11-25 22:41:15   trial 7: AUC 0.70911 it=None 6s {'max_depth': 14, 'min_samples_leaf': 251, 'max_features': 0.3}
+2026-11-25 22:41:16   trial 8: AUC 0.68374 it=None 1s {'max_depth': 9, 'min_samples_leaf': 98, 'max_features': 'sqrt'}
+2026-11-25 22:41:43   trial 9: AUC 0.63276 it=None 28s {'max_depth': 15, 'min_samples_leaf': 29, 'max_features': 1.0}
+2026-11-25 22:41:48   trial 10: AUC 0.71570 it=None 4s {'max_depth': 9, 'min_samples_leaf': 1336, 'max_features': 0.3}
+2026-11-25 22:42:06   trial 11: AUC 0.71275 it=None 18s {'max_depth': 20, 'min_samples_leaf': 454, 'max_features': 1.0}
+2026-11-25 22:42:10   trial 12: AUC 0.71593 it=None 4s {'max_depth': 20, 'min_samples_leaf': 1678, 'max_features': 0.3}
+2026-11-25 22:42:12   trial 13: AUC 0.70451 it=None 3s {'max_depth': 4, 'min_samples_leaf': 149, 'max_features': 0.3}
+2026-11-25 22:42:24   trial 14: AUC 0.71530 it=None 11s {'max_depth': 6, 'min_samples_leaf': 1141, 'max_features': 1.0}
+2026-11-25 22:42:27   trial 15: AUC 0.71136 it=None 3s {'max_depth': 16, 'min_samples_leaf': 1866, 'max_features': 0.3}
+2026-11-25 22:42:30   trial 16: AUC 0.71311 it=None 3s {'max_depth': 5, 'min_samples_leaf': 645, 'max_features': 0.3}
+2026-11-25 22:42:37   trial 17: AUC 0.71170 it=None 6s {'max_depth': 18, 'min_samples_leaf': 449, 'max_features': 0.3}
+2026-11-25 22:42:47   trial 18: AUC 0.60182 it=None 10s {'max_depth': 18, 'min_samples_leaf': 21, 'max_features': 0.3}
+2026-11-25 22:42:52   trial 19: AUC 0.70134 it=None 5s {'max_depth': 8, 'min_samples_leaf': 182, 'max_features': 0.3}
+2026-11-25 22:42:52 ajuste arbol: AUC diseño 0.72246 it=None (2.3 min)
+2026-11-25 22:43:51 arbol rep 0 pliegue 0: AUC 0.71371 (59s + 0s)
+2026-11-26 00:44:05 arbol rep 0 pliegue 1: AUC 0.72305 (41s + 0s)
+2026-11-26 00:44:48 arbol rep 0 pliegue 2: AUC 0.71977 (42s + 0s)
+2026-11-26 00:45:29 arbol rep 0 pliegue 3: AUC 0.72153 (42s + 0s)
+2026-11-26 00:46:15 arbol rep 0 pliegue 4: AUC 0.72893 (45s + 0s)
+2026-11-26 00:47:02 arbol rep 1 pliegue 0: AUC 0.72271 (47s + 0s)
+2026-11-26 00:47:54 arbol rep 1 pliegue 1: AUC 0.72596 (51s + 0s)
+2026-11-26 00:48:34 arbol rep 1 pliegue 2: AUC 0.71684 (40s + 0s)
+2026-11-26 00:49:25 arbol rep 1 pliegue 3: AUC 0.72165 (50s + 0s)
+2026-11-26 00:50:12 arbol rep 1 pliegue 4: AUC 0.72137 (47s + 0s)
+2026-11-26 00:50:12 arbol: AUC media pliegues 0.72155; prueba 0.73569

@@ -1,0 +1,26 @@
+taiwan_default (15000, 23)
+newton               auc 0.7729 it 90 t 1.0s
+hojas_lineales       auc 0.7749 it 180 t 2.0s
+heterogeneo          auc 0.7716 it 40 t 1.2s
+mvs                  auc 0.7742 it 100 t 1.1s
+olvidadizo           auc 0.7744 it 100 t 2.2s
+dart                 auc 0.7699 it 70 t 1.5s
+goss                 auc 0.7750 it 170 t 1.1s
+newton_s1            auc 0.7691 it 60 t 0.8s
+newton_s2            auc 0.7729 it 80 t 0.9s
+hojas_lineales_s1    auc 0.7757 it 200 t 2.1s
+hojas_lineales_s2    auc 0.7741 it 200 t 2.3s
+ktboost              auc 0.7688 it 20 t 2.5s
+rotaciones           auc 0.7764 it 60 t 4.1s
+oblicuos             auc 0.7748 it 110 t 13.0s
+rgf                  auc 0.7661 it 40 t 1.6s
+lce                  auc 0.7720 it None t 2.4s
+rankboost            auc 0.7691 it 20 t 1.1s
+trboost              auc 0.7747 it 60 t 1.2s
+focal                auc 0.7740 it 240 t 1.9s
+spe                  auc 0.7599 it None t 30.1s
+des                  auc 0.7657 it None t 2.8s
+lmt                  auc 0.7303 it None t 0.1s
+psplines             auc 0.7482 it 200 t 0.7s
+ngboost              auc 0.7539 it 10 t 0.5s
+total 78.34438991546631

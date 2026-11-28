@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/w/ENTREGABLE_FINAL_ML/vencer_xgb/modelo2
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 11 items
+
+tests/test_original_model.py::test_aprende_mejor_que_azar PASSED         [  9%]
+tests/test_original_model.py::test_reproducible_con_misma_semilla PASSED [ 18%]
+tests/test_original_model.py::test_clone PASSED                          [ 27%]
+tests/test_original_model.py::test_entradas_invalidas PASSED             [ 36%]
+tests/test_original_model.py::test_lambda_gamma_infinito_es_stacking_lineal PASSED [ 45%]
+tests/test_original_model.py::test_stacking_lineal_coincide_con_optimizador_independiente PASSED [ 54%]
+tests/test_original_model.py::test_perdida_desciende_monotonamente PASSED [ 63%]
+tests/test_original_model.py::test_hessiano_definido_positivo_y_optimo PASSED [ 72%]
+tests/test_original_model.py::test_contribuciones_suman_el_logit PASSED  [ 81%]
+tests/test_original_model.py::test_irls_numpy_y_cupy_coinciden SKIPPED   [ 90%]
+tests/test_original_model.py::test_irls_motor_numpy_explicito PASSED     [100%]
+
+======================== 10 passed, 1 skipped in 1.40s =========================

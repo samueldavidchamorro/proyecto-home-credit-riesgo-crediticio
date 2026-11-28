@@ -1,0 +1,25 @@
+11:25:09 === candidato #7: Boosting en el espacio de modelos ===
+11:25:11 humo #7: auc 0.8058 repro 0.8058 clone 0.8058 proba_ok=(2000, 2) t=1.9s -> OK
+11:26:19   optuna: mejor AUC interna 0.79151 con {'nu': 0.9864506639173122, 'T_max': 2327}
+11:26:24 [#7] rep 0 pliegue 0 auc 0.78382 hp={'nu': 0.9864506639173122, 'T_max': 2327}
+11:28:08   optuna: mejor AUC interna 0.80015 con {'nu': 0.9480138129686216, 'T_max': 2906}
+11:28:13 [#7] rep 0 pliegue 1 auc 0.79140 hp={'nu': 0.9480138129686216, 'T_max': 2906}
+11:29:44   optuna: mejor AUC interna 0.78910 con {'nu': 0.5827980433175479, 'T_max': 2888}
+11:29:44 [#7] rep 0 pliegue 2 auc 0.79336 hp={'nu': 0.5827980433175479, 'T_max': 2888}
+11:31:26   optuna: mejor AUC interna 0.78824 con {'nu': 0.89700014108682, 'T_max': 2520}
+11:31:29 [#7] rep 0 pliegue 3 auc 0.78774 hp={'nu': 0.89700014108682, 'T_max': 2520}
+11:33:01   optuna: mejor AUC interna 0.78279 con {'nu': 0.38162022501315074, 'T_max': 2923}
+11:33:09 [#7] rep 0 pliegue 4 auc 0.79991 hp={'nu': 0.38162022501315074, 'T_max': 2923}
+11:34:47   optuna: mejor AUC interna 0.79007 con {'nu': 0.6774492723900584, 'T_max': 2962}
+11:34:54 [#7] rep 1 pliegue 0 auc 0.79114 hp={'nu': 0.6774492723900584, 'T_max': 2962}
+11:36:10   optuna: mejor AUC interna 0.78783 con {'nu': 0.5358312362730345, 'T_max': 1728}
+11:36:15 [#7] rep 1 pliegue 1 auc 0.78979 hp={'nu': 0.5358312362730345, 'T_max': 1728}
+11:36:55   optuna: mejor AUC interna 0.78772 con {'nu': 0.3042168302140919, 'T_max': 1771}
+11:37:00 [#7] rep 1 pliegue 2 auc 0.79175 hp={'nu': 0.3042168302140919, 'T_max': 1771}
+11:38:24   optuna: mejor AUC interna 0.79496 con {'nu': 0.5935543579507429, 'T_max': 2728}
+11:38:32 [#7] rep 1 pliegue 3 auc 0.79247 hp={'nu': 0.5935543579507429, 'T_max': 2728}
+11:39:47   optuna: mejor AUC interna 0.79499 con {'nu': 0.44983273215960534, 'T_max': 2283}
+11:39:54 [#7] rep 1 pliegue 4 auc 0.79307 hp={'nu': 0.44983273215960534, 'T_max': 2283}
+11:42:11   optuna: mejor AUC interna 0.78980 con {'nu': 0.5168275643755944, 'T_max': 2950}
+11:43:47 #7: OOF 0.79144±0.00413 prueba 0.79438 p_holm=[0.0, 0.0001, 0.0162, 0.0039] cliff=0.280 BCa=[+0.00076,+0.00209] -> VENCE (18.6 min)
+11:43:47 #7 frente a bstacking: Δ OOF -0.00017 Δ prueba -0.00018 p_holm=[0.0, 0.0274, 0.8633, 0.8633] cliff=0.000 -> no supera a bstacking

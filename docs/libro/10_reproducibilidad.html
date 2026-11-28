@@ -1,0 +1,1719 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>10. Reproducibilidad y bibliografía &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '10_reproducibilidad';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="11. Intento de superar a XGBoost con algoritmos originales (Top 30)" href="anexo_busqueda_xgboost.html" />
+    <link rel="prev" title="9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA" href="09_conclusiones.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/10_reproducibilidad.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>10. Reproducibilidad y bibliografía</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#entorno-de-software-y-hardware">10.1 Entorno de software y hardware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#semillas">10.2 Semillas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rangos-de-hiperparametros">10.3 Rangos de hiperparámetros</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-maestra-de-experimentos">10.4 Tabla maestra de experimentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#numero-de-ejecuciones-dispersion-y-tiempo-de-computo">10.5 Número de ejecuciones, dispersión y tiempo de cómputo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lista-de-verificacion-de-reproducibilidad">10.6 Lista de verificación de reproducibilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#codigo-datos-e-identificador-persistente">10.7 Código, datos e identificador persistente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bibliografia">10.8 Bibliografía</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="reproducibilidad-y-bibliografia">
+<h1>10. Reproducibilidad y bibliografía<a class="headerlink" href="#reproducibilidad-y-bibliografia" title="Link to this heading">#</a></h1>
+<p>Este capítulo reúne lo necesario para reconstruir los resultados: el entorno (software y hardware, leídos en el momento de ejecutar el
+libro), las semillas, los rangos de hiperparámetros, el número de ejecuciones y su dispersión, la tabla maestra de experimentos, el
+tiempo de cómputo, los enlaces y la lista de verificación de la guía (sec. 9.2).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">importlib.metadata</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">im</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">platform</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">subprocess</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">RAIZ</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span>                       <span class="c1"># raiz del repositorio (sin rutas absolutas)</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;experiments&quot;</span> <span class="o">/</span> <span class="s2">&quot;protocolo.md&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">(),</span> <span class="s2">&quot;Ejecute este cuaderno desde la raiz del repositorio&quot;</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">RAIZ</span><span class="p">));</span> <span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;experiments&quot;</span><span class="p">))</span>
+<span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="s2">&quot;E4_RAIZ_PROYECTO&quot;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">RAIZ</span><span class="p">))</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="mi">120</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="entorno-de-software-y-hardware">
+<h2>10.1 Entorno de software y hardware<a class="headerlink" href="#entorno-de-software-y-hardware" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">paquetes</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;numpy&quot;</span><span class="p">,</span> <span class="s2">&quot;scipy&quot;</span><span class="p">,</span> <span class="s2">&quot;pandas&quot;</span><span class="p">,</span> <span class="s2">&quot;scikit-learn&quot;</span><span class="p">,</span> <span class="s2">&quot;xgboost&quot;</span><span class="p">,</span> <span class="s2">&quot;lightgbm&quot;</span><span class="p">,</span> <span class="s2">&quot;catboost&quot;</span><span class="p">,</span> <span class="s2">&quot;optuna&quot;</span><span class="p">,</span> <span class="s2">&quot;deap&quot;</span><span class="p">,</span> <span class="s2">&quot;imbalanced-learn&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;faiss-cpu&quot;</span><span class="p">,</span> <span class="s2">&quot;shap&quot;</span><span class="p">,</span> <span class="s2">&quot;statsmodels&quot;</span><span class="p">,</span> <span class="s2">&quot;matplotlib&quot;</span><span class="p">,</span> <span class="s2">&quot;pyarrow&quot;</span><span class="p">,</span> <span class="s2">&quot;joblib&quot;</span><span class="p">,</span> <span class="s2">&quot;nbclient&quot;</span><span class="p">,</span> <span class="s2">&quot;jupyter-book&quot;</span><span class="p">,</span> <span class="s2">&quot;pytest&quot;</span><span class="p">]</span>
+<span class="n">ver</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">paquetes</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">ver</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="n">im</span><span class="o">.</span><span class="n">version</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+    <span class="k">except</span> <span class="n">im</span><span class="o">.</span><span class="n">PackageNotFoundError</span><span class="p">:</span>
+        <span class="n">ver</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;no instalado&quot;</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">psutil</span>
+    <span class="n">ram</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">psutil</span><span class="o">.</span><span class="n">virtual_memory</span><span class="p">()</span><span class="o">.</span><span class="n">total</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="o">**</span><span class="mi">30</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> GB&quot;</span>
+<span class="k">except</span> <span class="ne">ImportError</span><span class="p">:</span>
+    <span class="n">ram</span> <span class="o">=</span> <span class="s2">&quot;desconocida&quot;</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">gpu</span> <span class="o">=</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">run</span><span class="p">([</span><span class="s2">&quot;nvidia-smi&quot;</span><span class="p">,</span> <span class="s2">&quot;--query-gpu=name,memory.total&quot;</span><span class="p">,</span> <span class="s2">&quot;--format=csv,noheader&quot;</span><span class="p">],</span>
+                         <span class="n">capture_output</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span><span class="o">.</span><span class="n">stdout</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="s2">&quot;sin GPU NVIDIA visible&quot;</span>
+<span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+    <span class="n">gpu</span> <span class="o">=</span> <span class="s2">&quot;sin GPU NVIDIA visible&quot;</span>
+<span class="n">entorno</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">&quot;Python&quot;</span><span class="p">:</span> <span class="n">platform</span><span class="o">.</span><span class="n">python_version</span><span class="p">(),</span> <span class="s2">&quot;Sistema&quot;</span><span class="p">:</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">platform</span><span class="o">.</span><span class="n">system</span><span class="p">()</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">platform</span><span class="o">.</span><span class="n">release</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span>
+                     <span class="s2">&quot;Procesador&quot;</span><span class="p">:</span> <span class="n">platform</span><span class="o">.</span><span class="n">processor</span><span class="p">()</span> <span class="ow">or</span> <span class="n">platform</span><span class="o">.</span><span class="n">machine</span><span class="p">(),</span> <span class="s2">&quot;Nucleos logicos&quot;</span><span class="p">:</span> <span class="n">os</span><span class="o">.</span><span class="n">cpu_count</span><span class="p">(),</span>
+                     <span class="s2">&quot;RAM&quot;</span><span class="p">:</span> <span class="n">ram</span><span class="p">,</span> <span class="s2">&quot;GPU&quot;</span><span class="p">:</span> <span class="n">gpu</span><span class="p">,</span> <span class="o">**</span><span class="n">ver</span><span class="p">},</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;version&quot;</span><span class="p">)</span>
+<span class="n">entorno</span><span class="o">.</span><span class="n">to_frame</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>version</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Python</th>
+      <td>3.12.0</td>
+    </tr>
+    <tr>
+      <th>Sistema</th>
+      <td>Windows 11</td>
+    </tr>
+    <tr>
+      <th>Procesador</th>
+      <td>Intel64 Family 6 Model 186 Stepping 2, GenuineIntel</td>
+    </tr>
+    <tr>
+      <th>Nucleos logicos</th>
+      <td>12</td>
+    </tr>
+    <tr>
+      <th>RAM</th>
+      <td>15.6 GB</td>
+    </tr>
+    <tr>
+      <th>GPU</th>
+      <td>NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144 MiB</td>
+    </tr>
+    <tr>
+      <th>numpy</th>
+      <td>2.2.6</td>
+    </tr>
+    <tr>
+      <th>scipy</th>
+      <td>1.15.3</td>
+    </tr>
+    <tr>
+      <th>pandas</th>
+      <td>2.3.3</td>
+    </tr>
+    <tr>
+      <th>scikit-learn</th>
+      <td>1.7.2</td>
+    </tr>
+    <tr>
+      <th>xgboost</th>
+      <td>3.0.5</td>
+    </tr>
+    <tr>
+      <th>lightgbm</th>
+      <td>4.7.0</td>
+    </tr>
+    <tr>
+      <th>catboost</th>
+      <td>1.2.10</td>
+    </tr>
+    <tr>
+      <th>optuna</th>
+      <td>4.5.0</td>
+    </tr>
+    <tr>
+      <th>deap</th>
+      <td>1.4.3</td>
+    </tr>
+    <tr>
+      <th>imbalanced-learn</th>
+      <td>0.14.0</td>
+    </tr>
+    <tr>
+      <th>faiss-cpu</th>
+      <td>1.12.0</td>
+    </tr>
+    <tr>
+      <th>shap</th>
+      <td>0.48.0</td>
+    </tr>
+    <tr>
+      <th>statsmodels</th>
+      <td>0.14.5</td>
+    </tr>
+    <tr>
+      <th>matplotlib</th>
+      <td>3.10.6</td>
+    </tr>
+    <tr>
+      <th>pyarrow</th>
+      <td>21.0.0</td>
+    </tr>
+    <tr>
+      <th>joblib</th>
+      <td>1.5.2</td>
+    </tr>
+    <tr>
+      <th>nbclient</th>
+      <td>0.10.2</td>
+    </tr>
+    <tr>
+      <th>jupyter-book</th>
+      <td>1.0.4.post1</td>
+    </tr>
+    <tr>
+      <th>pytest</th>
+      <td>9.2.0</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 10.1.</strong> Son las versiones con las que se ejecutó este libro. Los experimentos del E4 corrieron en el mismo
+portátil: CPU Intel y GPU NVIDIA RTX 3050, con la GPU solo para XGBoost, LightGBM y CatBoost. <code class="docutils literal notranslate"><span class="pre">requirements.txt</span></code> fija las versiones
+del E3 y <code class="docutils literal notranslate"><span class="pre">requirements_e4.txt</span></code> las del E4. Cada artefacto guarda además en <code class="docutils literal notranslate"><span class="pre">artifacts/metadata.json</span></code> las versiones con las que se ajustó.</p>
+</section>
+<section id="semillas">
+<h2>10.2 Semillas<a class="headerlink" href="#semillas" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">src</span><span class="w"> </span><span class="kn">import</span> <span class="n">config</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">config_e4</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cfg</span>
+<span class="n">semillas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+    <span class="p">(</span><span class="s2">&quot;Global (numpy, scikit-learn, XGBoost, Optuna, DEAP, FAISS)&quot;</span><span class="p">,</span> <span class="n">config</span><span class="o">.</span><span class="n">SEMILLA</span><span class="p">,</span> <span class="s2">&quot;src/config.py: SEMILLA y fijar_semillas()&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Particion desarrollo / prueba (80/20 estratificada)&quot;</span><span class="p">,</span> <span class="n">config</span><span class="o">.</span><span class="n">SEMILLA</span><span class="p">,</span> <span class="s2">&quot;cap. 01 del E3&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Pliegues externos (5) e internos (3) del E3 y de Home Credit en el E4&quot;</span><span class="p">,</span> <span class="n">config</span><span class="o">.</span><span class="n">SEMILLA</span><span class="p">,</span> <span class="s2">&quot;src/experimento.py&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;ELAR-R y benchmarks del E4&quot;</span><span class="p">,</span> <span class="n">cfg</span><span class="o">.</span><span class="n">SEMILLA</span><span class="p">,</span> <span class="s2">&quot;experiments/config_e4.py: SEMILLA&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Conjuntos adicionales: repeticiones 5 x 2&quot;</span><span class="p">,</span> <span class="s2">&quot;0, 1, 2, 3, 4&quot;</span><span class="p">,</span> <span class="s2">&quot;experiments/e13_datasets_adicionales.py&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Estabilidad (modelos estocasticos)&quot;</span><span class="p">,</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">str</span><span class="p">,</span> <span class="n">cfg</span><span class="o">.</span><span class="n">SEMILLAS_ESTABILIDAD</span><span class="p">)),</span> <span class="s2">&quot;experiments/e14_robustez.py&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Bootstrap BCa (2,000 replicas)&quot;</span><span class="p">,</span> <span class="n">config</span><span class="o">.</span><span class="n">SEMILLA</span><span class="p">,</span> <span class="s2">&quot;experiments/comun.py&quot;</span><span class="p">),</span>
+<span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;uso&quot;</span><span class="p">,</span> <span class="s2">&quot;semilla&quot;</span><span class="p">,</span> <span class="s2">&quot;donde&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;uso&quot;</span><span class="p">)</span>
+<span class="n">semillas</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>semilla</th>
+      <th>donde</th>
+    </tr>
+    <tr>
+      <th>uso</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Global (numpy, scikit-learn, XGBoost, Optuna, DEAP, FAISS)</th>
+      <td>42</td>
+      <td>src/config.py: SEMILLA y fijar_semillas()</td>
+    </tr>
+    <tr>
+      <th>Particion desarrollo / prueba (80/20 estratificada)</th>
+      <td>42</td>
+      <td>cap. 01 del E3</td>
+    </tr>
+    <tr>
+      <th>Pliegues externos (5) e internos (3) del E3 y de Home Credit en el E4</th>
+      <td>42</td>
+      <td>src/experimento.py</td>
+    </tr>
+    <tr>
+      <th>ELAR-R y benchmarks del E4</th>
+      <td>42</td>
+      <td>experiments/config_e4.py: SEMILLA</td>
+    </tr>
+    <tr>
+      <th>Conjuntos adicionales: repeticiones 5 x 2</th>
+      <td>0, 1, 2, 3, 4</td>
+      <td>experiments/e13_datasets_adicionales.py</td>
+    </tr>
+    <tr>
+      <th>Estabilidad (modelos estocasticos)</th>
+      <td>0, 1, 2, 3, 4, 5, 6, 7, 8, 9</td>
+      <td>experiments/e14_robustez.py</td>
+    </tr>
+    <tr>
+      <th>Bootstrap BCa (2,000 replicas)</th>
+      <td>42</td>
+      <td>experiments/comun.py</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="rangos-de-hiperparametros">
+<h2>10.3 Rangos de hiperparámetros<a class="headerlink" href="#rangos-de-hiperparametros" title="Link to this heading">#</a></h2>
+<p>Los espacios de búsqueda del E3 (las 140 combinaciones) están en <code class="docutils literal notranslate"><span class="pre">src/espacios.py</span></code>; los del E4 (búsqueda TPE en los conjuntos adicionales)
+en <code class="docutils literal notranslate"><span class="pre">experiments/config_e4.py</span></code>. La configuración congelada de ELAR-R en Home Credit es la 7 (<code class="docutils literal notranslate"><span class="pre">BASE_ELAR</span></code> + <code class="docutils literal notranslate"><span class="pre">pares_cociente</span></code>).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">src</span><span class="w"> </span><span class="kn">import</span> <span class="n">espacios</span>
+<span class="n">t_e3</span> <span class="o">=</span> <span class="n">espacios</span><span class="o">.</span><span class="n">tabla_espacios</span><span class="p">()</span>
+<span class="n">t_e3</span> <span class="o">=</span> <span class="n">t_e3</span><span class="p">[</span><span class="n">t_e3</span><span class="p">[</span><span class="s2">&quot;Tarea&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;clasificacion&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="s2">&quot;Tarea&quot;</span><span class="p">)</span>
+<span class="n">filas</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">modelo</span><span class="p">,</span> <span class="n">esp</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;elar (ELAR-R)&quot;</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">ESPACIO_ELAR</span><span class="p">,</span> <span class="o">**</span><span class="n">cfg</span><span class="o">.</span><span class="n">ESPACIOS_BENCH</span><span class="p">}</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="k">for</span> <span class="n">h</span><span class="p">,</span> <span class="p">(</span><span class="n">tipo</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">log</span><span class="p">)</span> <span class="ow">in</span> <span class="n">esp</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="n">filas</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;Modelo&quot;</span><span class="p">:</span> <span class="n">modelo</span><span class="p">,</span> <span class="s2">&quot;Hiperparametro&quot;</span><span class="p">:</span> <span class="n">h</span><span class="p">,</span>
+                      <span class="s2">&quot;Rango&quot;</span><span class="p">:</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">str</span><span class="p">,</span> <span class="n">a</span><span class="p">))</span> <span class="k">if</span> <span class="n">tipo</span> <span class="o">==</span> <span class="s2">&quot;cat&quot;</span> <span class="k">else</span> <span class="sa">f</span><span class="s2">&quot;[</span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">]&quot;</span><span class="p">,</span>
+                      <span class="s2">&quot;Escala&quot;</span><span class="p">:</span> <span class="s2">&quot;categorica&quot;</span> <span class="k">if</span> <span class="n">tipo</span> <span class="o">==</span> <span class="s2">&quot;cat&quot;</span> <span class="k">else</span> <span class="p">(</span><span class="s2">&quot;log&quot;</span> <span class="k">if</span> <span class="n">log</span> <span class="k">else</span> <span class="s2">&quot;lineal&quot;</span><span class="p">)})</span>
+<span class="n">t_e4</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">filas</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;E3: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">t_e3</span><span class="p">)</span><span class="si">}</span><span class="s2"> hiperparametros en 7 modelos de clasificacion | E4 (TPE, conjuntos adicionales): </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">t_e4</span><span class="p">)</span><span class="si">}</span><span class="s2"> en 10 modelos&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Configuracion fija de ELAR-R:&quot;</span><span class="p">,</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">cfg</span><span class="o">.</span><span class="n">BASE_ELAR</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="n">k</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;coste_fn&quot;</span><span class="p">,</span> <span class="s2">&quot;coste_fp&quot;</span><span class="p">)})</span>
+<span class="n">t_e4</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>E3: 24 hiperparametros en 7 modelos de clasificacion | E4 (TPE, conjuntos adicionales): 40 en 10 modelos
+Configuracion fija de ELAR-R: {&#39;componentes&#39;: (&#39;lineal&#39;, &#39;pares&#39;, &#39;profundo&#39;), &#39;n_pliegues&#39;: 3, &#39;lam&#39;: &#39;auto&#39;, &#39;n_lambdas&#39;: 13, &#39;n_bins&#39;: 64, &#39;n_rondas_profundo&#39;: 2000, &#39;paciencia&#39;: 50, &#39;frac_validacion&#39;: 0.1, &#39;criterio_umbral&#39;: &#39;coste&#39;, &#39;max_iter_lineal&#39;: 500, &#39;pares_cociente&#39;: 20}
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Modelo</th>
+      <th>Hiperparametro</th>
+      <th>Rango</th>
+      <th>Escala</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>elar (ELAR-R)</td>
+      <td>tasa_profundo</td>
+      <td>[0.03, 0.3]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>elar (ELAR-R)</td>
+      <td>profundidad</td>
+      <td>[3, 8]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>elar (ELAR-R)</td>
+      <td>frac_columnas_profundo</td>
+      <td>[0.2, 0.8]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>elar (ELAR-R)</td>
+      <td>frac_filas</td>
+      <td>[0.5, 1]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>elar (ELAR-R)</td>
+      <td>min_muestras_hoja</td>
+      <td>[20, 1000]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>elar (ELAR-R)</td>
+      <td>lam_hoja</td>
+      <td>[0.001, 100]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>elar (ELAR-R)</td>
+      <td>alpha_l1</td>
+      <td>[1e-05, 0.01]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>elar (ELAR-R)</td>
+      <td>n_rondas_pares</td>
+      <td>[50, 300]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>elar (ELAR-R)</td>
+      <td>tasa_aprendizaje</td>
+      <td>[0.05, 0.5]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>logistica</td>
+      <td>C</td>
+      <td>[0.0001, 10]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>logistica</td>
+      <td>penalty</td>
+      <td>l1, l2</td>
+      <td>categorica</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>knn</td>
+      <td>n_neighbors</td>
+      <td>[5, 200]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>knn</td>
+      <td>weights</td>
+      <td>uniform, distance</td>
+      <td>categorica</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>naive_bayes</td>
+      <td>var_smoothing</td>
+      <td>[1e-12, 0.001]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>arbol</td>
+      <td>max_depth</td>
+      <td>[3, 16]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>arbol</td>
+      <td>min_samples_leaf</td>
+      <td>[5, 500]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>random_forest</td>
+      <td>n_estimators</td>
+      <td>[100, 300]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>random_forest</td>
+      <td>max_depth</td>
+      <td>[6, 16]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>18</th>
+      <td>random_forest</td>
+      <td>min_samples_leaf</td>
+      <td>[1, 100]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>random_forest</td>
+      <td>max_features</td>
+      <td>[0.05, 0.6]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>20</th>
+      <td>random_forest</td>
+      <td>max_samples</td>
+      <td>[0.3, 0.9]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>21</th>
+      <td>xgboost</td>
+      <td>learning_rate</td>
+      <td>[0.01, 0.3]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>22</th>
+      <td>xgboost</td>
+      <td>max_depth</td>
+      <td>[3, 10]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>xgboost</td>
+      <td>min_child_weight</td>
+      <td>[1, 100]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>24</th>
+      <td>xgboost</td>
+      <td>subsample</td>
+      <td>[0.5, 1]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>25</th>
+      <td>xgboost</td>
+      <td>colsample_bytree</td>
+      <td>[0.2, 1]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>26</th>
+      <td>xgboost</td>
+      <td>reg_lambda</td>
+      <td>[0.001, 100]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>27</th>
+      <td>xgboost</td>
+      <td>reg_alpha</td>
+      <td>[0.001, 10]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>28</th>
+      <td>svm</td>
+      <td>C</td>
+      <td>[0.0001, 10]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>29</th>
+      <td>svm</td>
+      <td>nucleo</td>
+      <td>lineal, rbf_nystroem</td>
+      <td>categorica</td>
+    </tr>
+    <tr>
+      <th>30</th>
+      <td>svm</td>
+      <td>gamma</td>
+      <td>[0.0001, 1]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>31</th>
+      <td>lightgbm</td>
+      <td>learning_rate</td>
+      <td>[0.01, 0.3]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>32</th>
+      <td>lightgbm</td>
+      <td>num_leaves</td>
+      <td>[15, 255]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>33</th>
+      <td>lightgbm</td>
+      <td>min_child_samples</td>
+      <td>[5, 500]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>34</th>
+      <td>lightgbm</td>
+      <td>subsample</td>
+      <td>[0.5, 1]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>35</th>
+      <td>lightgbm</td>
+      <td>colsample_bytree</td>
+      <td>[0.2, 1]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>36</th>
+      <td>lightgbm</td>
+      <td>reg_lambda</td>
+      <td>[0.001, 100]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>37</th>
+      <td>catboost</td>
+      <td>learning_rate</td>
+      <td>[0.01, 0.3]</td>
+      <td>log</td>
+    </tr>
+    <tr>
+      <th>38</th>
+      <td>catboost</td>
+      <td>depth</td>
+      <td>[4, 10]</td>
+      <td>lineal</td>
+    </tr>
+    <tr>
+      <th>39</th>
+      <td>catboost</td>
+      <td>l2_leaf_reg</td>
+      <td>[1, 100]</td>
+      <td>log</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">t_e3</span><span class="o">.</span><span class="n">set_index</span><span class="p">([</span><span class="s2">&quot;Modelo&quot;</span><span class="p">,</span> <span class="s2">&quot;Hiperparametro&quot;</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th></th>
+      <th>Rango</th>
+      <th>Escala</th>
+      <th>Activo si</th>
+    </tr>
+    <tr>
+      <th>Modelo</th>
+      <th>Hiperparametro</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th rowspan="3" valign="top">knn</th>
+      <th>n_vecinos</th>
+      <td>[5, 300]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>ponderacion</th>
+      <td>uniform, distance</td>
+      <td>categorica</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>n_componentes</th>
+      <td>[10, 80]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>naive_bayes</th>
+      <th>var_smoothing</th>
+      <td>[1e-12, 0.1]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">logistica</th>
+      <th>C</th>
+      <td>[0.0001, 10]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>penalizacion</th>
+      <td>l1, l2</td>
+      <td>categorica</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th rowspan="3" valign="top">arbol</th>
+      <th>max_depth</th>
+      <td>[3, 20]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>min_samples_leaf</th>
+      <td>[10, 2000]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>max_features</th>
+      <td>sqrt, 0.3, 1.0</td>
+      <td>categorica</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th rowspan="5" valign="top">random_forest</th>
+      <th>n_estimators</th>
+      <td>[100, 300]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>max_depth</th>
+      <td>[6, 16]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>min_samples_leaf</th>
+      <td>[20, 1000]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>max_features</th>
+      <td>[0.02, 0.3]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>max_samples</th>
+      <td>[0.3, 0.7]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th rowspan="7" valign="top">xgboost</th>
+      <th>learning_rate</th>
+      <td>[0.01, 0.3]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>max_depth</th>
+      <td>[3, 10]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>min_child_weight</th>
+      <td>[1, 100]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>subsample</th>
+      <td>[0.5, 1]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>colsample_bytree</th>
+      <td>[0.2, 1]</td>
+      <td>lineal</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>reg_lambda</th>
+      <td>[0.001, 100]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>reg_alpha</th>
+      <td>[0.001, 10]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th rowspan="3" valign="top">svm</th>
+      <th>C</th>
+      <td>[0.0001, 10]</td>
+      <td>log</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>nucleo</th>
+      <td>lineal, rbf_nystroem</td>
+      <td>categorica</td>
+      <td>siempre</td>
+    </tr>
+    <tr>
+      <th>gamma</th>
+      <td>[0.0001, 0.01]</td>
+      <td>log</td>
+      <td>nucleo en ('rbf_nystroem',)</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="tabla-maestra-de-experimentos">
+<h2>10.4 Tabla maestra de experimentos<a class="headerlink" href="#tabla-maestra-de-experimentos" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tm</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;tabla_maestra_e4.csv&quot;</span><span class="p">,</span> <span class="n">low_memory</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">tm</span><span class="p">[</span><span class="s2">&quot;fuente&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">tm</span><span class="p">[</span><span class="s2">&quot;fuente&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="s2">&quot;E3 (140 combinaciones)&quot;</span><span class="p">)</span>
+<span class="n">resumen</span> <span class="o">=</span> <span class="n">tm</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">&quot;fuente&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">filas</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;modelo&quot;</span><span class="p">,</span> <span class="s2">&quot;size&quot;</span><span class="p">),</span> <span class="n">modelos</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;modelo&quot;</span><span class="p">,</span> <span class="s2">&quot;nunique&quot;</span><span class="p">),</span>
+                                   <span class="n">conjuntos</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;conjunto&quot;</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">unique</span><span class="p">()))</span> <span class="ow">or</span> <span class="s2">&quot;home_credit&quot;</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;resultados_e4/tabla_maestra_e4.csv (+ .parquet): </span><span class="si">{</span><span class="n">tm</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> filas x </span><span class="si">{</span><span class="n">tm</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> columnas&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Columnas:&quot;</span><span class="p">,</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tm</span><span class="o">.</span><span class="n">columns</span><span class="p">))</span>
+<span class="n">resumen</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>resultados_e4/tabla_maestra_e4.csv (+ .parquet): 500 filas x 49 columnas
+Columnas: fuente, tarea, modelo, balanceo, optimizador, m_auc_roc_media, m_auc_pr_media, m_exactitud_media, m_precision_media, m_recall_media, m_especificidad_media, m_f1_media, m_umbral_media, m_brier_media, m_ece_media, m_ece_cuantiles_media, m_rmse_media, m_mae_media, m_r2_media, m_auc_roc_sd, m_auc_pr_sd, m_exactitud_sd, m_precision_sd, m_recall_sd, m_especificidad_sd, m_f1_sd, m_umbral_sd, m_brier_sd, m_ece_sd, m_ece_cuantiles_sd, m_rmse_sd, m_mae_sd, m_r2_sd, pliegues, auc_interno_media, evaluaciones_total, t_total_h, t_por_evaluacion_s, t_inferencia_s, semilla, params_por_pliegue, conjunto, pliegue, auc, repeticion, n_tr, n_va, t_total_s, estado
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>filas</th>
+      <th>modelos</th>
+      <th>conjuntos</th>
+    </tr>
+    <tr>
+      <th>fuente</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>E3 (140 combinaciones)</th>
+      <td>140</td>
+      <td>10</td>
+      <td>home_credit</td>
+    </tr>
+    <tr>
+      <th>E4 conjuntos adicionales (5x2, TPE 20, 3 internos)</th>
+      <td>300</td>
+      <td>10</td>
+      <td>bank_marketing, german_credit, taiwan_default</td>
+    </tr>
+    <tr>
+      <th>E4 igualdad (528 entradas)</th>
+      <td>60</td>
+      <td>10</td>
+      <td>home_credit</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 10.4.</strong> La tabla maestra reúne en un solo archivo lo que pide la guía (sec. 10, ítem 6):</p>
+<ul class="simple">
+<li><p>las 140 combinaciones del E3, con métricas del bucle externo (media y desviación de los 5 pliegues), tiempos, número de evaluaciones
+y semilla;</p></li>
+<li><p>los 10 modelos en igualdad de condiciones en Home Credit (5 pliegues y la prueba);</p></li>
+<li><p>las 300 mediciones de los conjuntos adicionales: 10 modelos × 3 conjuntos × 10 particiones.</p></li>
+</ul>
+<p>El registro por pliegue del E3 está en <code class="docutils literal notranslate"><span class="pre">resultados/registro_pliegues.csv</span></code>.</p>
+</section>
+<section id="numero-de-ejecuciones-dispersion-y-tiempo-de-computo">
+<h2>10.5 Número de ejecuciones, dispersión y tiempo de cómputo<a class="headerlink" href="#numero-de-ejecuciones-dispersion-y-tiempo-de-computo" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">R</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;f6_robustez&quot;</span> <span class="o">/</span> <span class="s2">&quot;reentreno.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">([</span><span class="s2">&quot;estudio&quot;</span><span class="p">,</span> <span class="s2">&quot;modelo&quot;</span><span class="p">,</span> <span class="s2">&quot;variable&quot;</span><span class="p">,</span> <span class="s2">&quot;valor&quot;</span><span class="p">])</span>
+<span class="n">e4</span> <span class="o">=</span> <span class="n">tm</span><span class="p">[</span><span class="n">tm</span><span class="p">[</span><span class="s2">&quot;fuente&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;E3 (140 combinaciones)&quot;</span><span class="p">]</span>
+<span class="n">corridas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+    <span class="p">(</span><span class="s2">&quot;E3: 140 combinaciones x 5 pliegues externos&quot;</span><span class="p">,</span> <span class="mi">700</span><span class="p">,</span> <span class="s2">&quot;media y desviacion de 5 pliegues&quot;</span><span class="p">,</span> <span class="mf">444.5</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;E4: 10 modelos x 5 pliegues + prueba (Home Credit)&quot;</span><span class="p">,</span> <span class="nb">int</span><span class="p">((</span><span class="n">e4</span><span class="p">[</span><span class="s2">&quot;conjunto&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;home_credit&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="s2">&quot;desviacion de 5 pliegues; IC BCa&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;E4: 10 modelos x 3 conjuntos x 10 particiones&quot;</span><span class="p">,</span> <span class="nb">int</span><span class="p">((</span><span class="n">e4</span><span class="p">[</span><span class="s2">&quot;conjunto&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;home_credit&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="s2">&quot;desviacion de 10 particiones; IC BCa&quot;</span><span class="p">,</span>
+     <span class="n">e4</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">e4</span><span class="p">[</span><span class="s2">&quot;conjunto&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;home_credit&quot;</span><span class="p">,</span> <span class="s2">&quot;t_total_s&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="mi">3600</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;E4: reentrenos de robustez (pliegue 0, 60k filas)&quot;</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">R</span><span class="p">),</span> <span class="s2">&quot;10 semillas en modelos estocasticos&quot;</span><span class="p">,</span> <span class="n">R</span><span class="p">[</span><span class="s2">&quot;segundos&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="mi">3600</span><span class="p">),</span>
+<span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;experimento&quot;</span><span class="p">,</span> <span class="s2">&quot;ejecuciones&quot;</span><span class="p">,</span> <span class="s2">&quot;dispersion reportada&quot;</span><span class="p">,</span> <span class="s2">&quot;horas de computo&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;experimento&quot;</span><span class="p">)</span>
+<span class="n">corridas</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ejecuciones</th>
+      <th>dispersion reportada</th>
+      <th>horas de computo</th>
+    </tr>
+    <tr>
+      <th>experimento</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>E3: 140 combinaciones x 5 pliegues externos</th>
+      <td>700</td>
+      <td>media y desviacion de 5 pliegues</td>
+      <td>444.5</td>
+    </tr>
+    <tr>
+      <th>E4: 10 modelos x 5 pliegues + prueba (Home Credit)</th>
+      <td>60</td>
+      <td>desviacion de 5 pliegues; IC BCa</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <th>E4: 10 modelos x 3 conjuntos x 10 particiones</th>
+      <td>300</td>
+      <td>desviacion de 10 particiones; IC BCa</td>
+      <td>24.1</td>
+    </tr>
+    <tr>
+      <th>E4: reentrenos de robustez (pliegue 0, 60k filas)</th>
+      <td>279</td>
+      <td>10 semillas en modelos estocasticos</td>
+      <td>14.5</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 10.5.</strong> El E3 consumió 444.5 horas de cómputo (8.2 días de reloj con varias ventanas; anexo A1). En el E4, los
+conjuntos adicionales y los reentrenos de robustez suman la mayor parte del tiempo. La comparación en igualdad en Home Credit no tiene
+búsqueda (presupuesto cero), y su costo es el de un ajuste por pliegue de cada modelo (scripts <code class="docutils literal notranslate"><span class="pre">e10_igualdad.py</span></code> y <code class="docutils literal notranslate"><span class="pre">e9_ingenieria_variables.py</span></code>).</p>
+</section>
+<section id="lista-de-verificacion-de-reproducibilidad">
+<h2>10.6 Lista de verificación de reproducibilidad<a class="headerlink" href="#lista-de-verificacion-de-reproducibilidad" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">existe</span><span class="p">(</span><span class="o">*</span><span class="n">rutas</span><span class="p">):</span>
+    <span class="k">return</span> <span class="nb">all</span><span class="p">((</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="n">r</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">rutas</span><span class="p">)</span>
+
+<span class="n">n_pruebas</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">()</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">def test_&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;tests&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;test_*.py&quot;</span><span class="p">))</span>
+<span class="n">lista</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+    <span class="p">(</span><span class="s2">&quot;Versiones del software&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla 10.1; requirements.txt; requirements_e4.txt&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;requirements.txt&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Hardware&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla 10.1 y sec. 10.1&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Semillas&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla 10.2&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Rangos de hiperparametros&quot;</span><span class="p">,</span> <span class="s2">&quot;tablas 10.3 y 10.3b; src/espacios.py; experiments/config_e4.py&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;src/espacios.py&quot;</span><span class="p">,</span> <span class="s2">&quot;experiments/config_e4.py&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Numero de ejecuciones y dispersion&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla 10.5; tabla maestra&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Tabla maestra (140 comb. + original + conjuntos adicionales)&quot;</span><span class="p">,</span> <span class="s2">&quot;resultados_e4/tabla_maestra_e4.csv|parquet&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;resultados_e4/tabla_maestra_e4.csv&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Protocolo pre-registrado con tag de Git&quot;</span><span class="p">,</span> <span class="s2">&quot;experiments/protocolo.md; tags protocolo-e4 y protocolo-v2-evaluacion-ampliada&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;experiments/protocolo.md&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Codigo que genera cada resultado&quot;</span><span class="p">,</span> <span class="s2">&quot;experiments/ (scripts e9-e15) y CORRER_*.bat&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;experiments/e15_estadistica_final.py&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Pruebas unitarias en integracion continua&quot;</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;.github/workflows/pytest.yml; </span><span class="si">{</span><span class="n">n_pruebas</span><span class="si">}</span><span class="s2"> pruebas en tests/&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;.github/workflows/pytest.yml&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Artefactos con metadata&quot;</span><span class="p">,</span> <span class="s2">&quot;artifacts/*.joblib + metadata.json&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;artifacts/metadata.json&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Ficha del modelo y declaracion de datos&quot;</span><span class="p">,</span> <span class="s2">&quot;MODEL_CARD.md; DATA_STATEMENT.md&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;MODEL_CARD.md&quot;</span><span class="p">,</span> <span class="s2">&quot;DATA_STATEMENT.md&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Licencia y forma de citar&quot;</span><span class="p">,</span> <span class="s2">&quot;LICENSE; CITATION.cff&quot;</span><span class="p">,</span> <span class="n">existe</span><span class="p">(</span><span class="s2">&quot;LICENSE&quot;</span><span class="p">,</span> <span class="s2">&quot;CITATION.cff&quot;</span><span class="p">)),</span>
+    <span class="p">(</span><span class="s2">&quot;Enlace a los datos&quot;</span><span class="p">,</span> <span class="s2">&quot;https://www.kaggle.com/competitions/home-credit-default-risk (no se redistribuyen)&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Enlace al codigo&quot;</span><span class="p">,</span> <span class="s2">&quot;https://github.com/dbjesuss/Salirdelpaso&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Identificador persistente (DOI)&quot;</span><span class="p">,</span> <span class="s2">&quot;pendiente: release de GitHub archivada en Zenodo (ver 10.7)&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Tiempo de computo&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla 10.5; anexo A1 (E3)&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">),</span>
+<span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;requisito&quot;</span><span class="p">,</span> <span class="s2">&quot;donde&quot;</span><span class="p">,</span> <span class="s2">&quot;cumple&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;requisito&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cumplidos: </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">lista</span><span class="p">[</span><span class="s1">&#39;cumple&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="si">}</span><span class="s2"> de </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">lista</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">lista</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Cumplidos: 15 de 16
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>donde</th>
+      <th>cumple</th>
+    </tr>
+    <tr>
+      <th>requisito</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Versiones del software</th>
+      <td>tabla 10.1; requirements.txt; requirements_e4.txt</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Hardware</th>
+      <td>tabla 10.1 y sec. 10.1</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Semillas</th>
+      <td>tabla 10.2</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Rangos de hiperparametros</th>
+      <td>tablas 10.3 y 10.3b; src/espacios.py; experiments/config_e4.py</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Numero de ejecuciones y dispersion</th>
+      <td>tabla 10.5; tabla maestra</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Tabla maestra (140 comb. + original + conjuntos adicionales)</th>
+      <td>resultados_e4/tabla_maestra_e4.csv|parquet</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Protocolo pre-registrado con tag de Git</th>
+      <td>experiments/protocolo.md; tags protocolo-e4 y protocolo-v2-evaluacion-ampliada</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Codigo que genera cada resultado</th>
+      <td>experiments/ (scripts e9-e15) y CORRER_*.bat</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Pruebas unitarias en integracion continua</th>
+      <td>.github/workflows/pytest.yml; 45 pruebas en tests/</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Artefactos con metadata</th>
+      <td>artifacts/*.joblib + metadata.json</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Ficha del modelo y declaracion de datos</th>
+      <td>MODEL_CARD.md; DATA_STATEMENT.md</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Licencia y forma de citar</th>
+      <td>LICENSE; CITATION.cff</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Enlace a los datos</th>
+      <td>https://www.kaggle.com/competitions/home-credit-default-risk (no se redistribuyen)</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Enlace al codigo</th>
+      <td>https://github.com/dbjesuss/Salirdelpaso</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>Identificador persistente (DOI)</th>
+      <td>pendiente: release de GitHub archivada en Zenodo (ver 10.7)</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <th>Tiempo de computo</th>
+      <td>tabla 10.5; anexo A1 (E3)</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="codigo-datos-e-identificador-persistente">
+<h2>10.7 Código, datos e identificador persistente<a class="headerlink" href="#codigo-datos-e-identificador-persistente" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><strong>Código:</strong> <a class="github reference external" href="https://github.com/dbjesuss/Salirdelpaso">dbjesuss/Salirdelpaso</a>.</p></li>
+<li><p><strong>Datos:</strong> competencia <em>Home Credit Default Risk</em> <span class="bibtex-citation" id="id1">[<a class="reference internal" href="#id39" title="Anna Montoya, Inversion, KirillOdintsov, and Martin Kotek. Home credit default risk. Competencia de Kaggle, 2018.">Montoya <em>et al.</em>, 2018</a>]</span>. Por las reglas de la competencia los datos no se
+redistribuyen: se descargan de Kaggle y se procesan con el capítulo 01 del anexo. Los conjuntos adicionales se descargan
+automáticamente de OpenML <span class="bibtex-citation" id="id2">[<a class="reference internal" href="#id47" title="Joaquin Vanschoren, Jan N. van Rijn, Bernd Bischl, and Luis Torgo. OpenML: networked science in machine learning. SIGKDD Explorations, 2014.">Vanschoren <em>et al.</em>, 2014</a>]</span> (identificadores 31, 42477 y 1461).</p></li>
+<li><p><strong>DOI:</strong> pendiente. Se obtiene creando una <em>release</em> del repositorio en GitHub con la integración de Zenodo activada. El DOI que
+asigne Zenodo se cita aquí y en <code class="docutils literal notranslate"><span class="pre">CITATION.cff</span></code>.</p></li>
+</ul>
+</section>
+<section id="bibliografia">
+<h2>10.8 Bibliografía<a class="headerlink" href="#bibliografia" title="Link to this heading">#</a></h2>
+<p>Todas las referencias del libro están en <code class="docutils literal notranslate"><span class="pre">references.bib</span></code> (formato BibTeX). La lista siguiente reúne las que se citan en
+cualquier capítulo del Entregable 4; cada cita del texto enlaza aquí.</p>
+<div class="docutils container" id="id3">
+<div role="list" class="citation-list">
+<div class="citation" id="id42" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BBBKegl11<span class="fn-bracket">]</span></span>
+<p>James Bergstra, Rémi Bardenet, Yoshua Bengio, and Balázs Kégl. Algorithms for hyper-parameter optimization. In <em>Advances in Neural Information Processing Systems</em>. 2011.</p>
+</div>
+<div class="citation" id="id43" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>CG16<span class="fn-bracket">]</span></span>
+<p>Tianqi Chen and Carlos Guestrin. XGBoost: a scalable tree boosting system. In <em>Proceedings of the 22nd ACM SIGKDD</em>. 2016.</p>
+</div>
+<div class="citation" id="id4" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Demvsar06<span class="fn-bracket">]</span></span>
+<p>Janez Demšar. Statistical comparisons of classifiers over multiple data sets. <em>Journal of Machine Learning Research</em>, 7:1–30, 2006.</p>
+</div>
+<div class="citation" id="id40" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>GMV+21<span class="fn-bracket">]</span></span>
+<p>Timnit Gebru, Jamie Morgenstern, Briana Vecchione, Jennifer Wortman Vaughan, Hanna Wallach, Hal Daumé III, and Kate Crawford. Datasheets for datasets. <em>Communications of the ACM</em>, 2021.</p>
+</div>
+<div class="citation" id="id46" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>GOV22<span class="fn-bracket">]</span></span>
+<p>Léo Grinsztajn, Edouard Oyallon, and Gaël Varoquaux. Why do tree-based models still outperform deep learning on typical tabular data? In <em>Advances in Neural Information Processing Systems</em>. 2022.</p>
+</div>
+<div class="citation" id="id41" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>KRPS12<span class="fn-bracket">]</span></span>
+<p>Shachar Kaufman, Saharon Rosset, Claudia Perlich, and Ori Stitelman. Leakage in data mining: formulation, detection, and avoidance. <em>ACM Transactions on Knowledge Discovery from Data</em>, 2012.</p>
+</div>
+<div class="citation" id="id44" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>KMF+17<span class="fn-bracket">]</span></span>
+<p>Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, and Tie-Yan Liu. LightGBM: a highly efficient gradient boosting decision tree. In <em>Advances in Neural Information Processing Systems</em>. 2017.</p>
+</div>
+<div class="citation" id="id39" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">MIKK18</a><span class="fn-bracket">]</span></span>
+<p>Anna Montoya, Inversion, KirillOdintsov, and Martin Kotek. Home credit default risk. Competencia de Kaggle, 2018.</p>
+</div>
+<div class="citation" id="id45" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>PGV+18<span class="fn-bracket">]</span></span>
+<p>Liudmila Prokhorenkova, Gleb Gusev, Aleksandr Vorobev, Anna Veronika Dorogush, and Andrey Gulin. CatBoost: unbiased boosting with categorical features. In <em>Advances in Neural Information Processing Systems</em>. 2018.</p>
+</div>
+<div class="citation" id="id47" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">VvRBT14</a><span class="fn-bracket">]</span></span>
+<p>Joaquin Vanschoren, Jan N. van Rijn, Bernd Bischl, and Luis Torgo. OpenML: networked science in machine learning. <em>SIGKDD Explorations</em>, 2014.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="09_conclusiones.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="anexo_busqueda_xgboost.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#entorno-de-software-y-hardware">10.1 Entorno de software y hardware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#semillas">10.2 Semillas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rangos-de-hiperparametros">10.3 Rangos de hiperparámetros</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-maestra-de-experimentos">10.4 Tabla maestra de experimentos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#numero-de-ejecuciones-dispersion-y-tiempo-de-computo">10.5 Número de ejecuciones, dispersión y tiempo de cómputo</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lista-de-verificacion-de-reproducibilidad">10.6 Lista de verificación de reproducibilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#codigo-datos-e-identificador-persistente">10.7 Código, datos e identificador persistente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bibliografia">10.8 Bibliografía</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

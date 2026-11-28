@@ -1,0 +1,78 @@
+superficie 0.01 0.1 0.79135
+superficie 0.01 1.0 0.79135
+superficie 0.01 10.0 0.79141
+superficie 0.01 100.0 0.79161
+superficie 0.01 1000.0 0.79177
+superficie 0.01 10000.0 0.79177
+superficie 0.1 0.1 0.79135
+superficie 0.1 1.0 0.79135
+superficie 0.1 10.0 0.79141
+superficie 0.1 100.0 0.79161
+superficie 0.1 1000.0 0.79177
+superficie 0.1 10000.0 0.79177
+superficie 1.0 0.1 0.79135
+superficie 1.0 1.0 0.79136
+superficie 1.0 10.0 0.79141
+superficie 1.0 100.0 0.79161
+superficie 1.0 1000.0 0.79177
+superficie 1.0 10000.0 0.79177
+superficie 10.0 0.1 0.79137
+superficie 10.0 1.0 0.79138
+superficie 10.0 10.0 0.79143
+superficie 10.0 100.0 0.79163
+superficie 10.0 1000.0 0.79178
+superficie 10.0 10000.0 0.79178
+superficie 100.0 0.1 0.79128
+superficie 100.0 1.0 0.79129
+superficie 100.0 10.0 0.79134
+superficie 100.0 100.0 0.79153
+superficie 100.0 1000.0 0.79167
+superficie 100.0 10000.0 0.79166
+{
+ "conforme": {
+  "m2": {
+   "nominal": 0.9,
+   "cobertura": 0.9045884686676856,
+   "cobertura_clase1": 0.8976837865055388,
+   "cobertura_clase0": 0.905194828165626,
+   "tamano_medio": 1.4437741862053266,
+   "dobles": 0.44377418620532666,
+   "vacios": 0.0
+  },
+  "xgboost": {
+   "nominal": 0.9,
+   "cobertura": 0.900491040941758,
+   "cobertura_clase1": 0.9057401812688822,
+   "cobertura_clase0": 0.9000300688044998,
+   "tamano_medio": 1.4590094631068908,
+   "dobles": 0.45900946310689084,
+   "vacios": 0.0
+  }
+ },
+ "cambio_distribucion": {
+  "m2": {
+   "auc_externo_media": 0.79158701994908,
+   "auc_externo_de": 0.004416595737809662,
+   "auc_prueba": 0.7945850716053819,
+   "degradacion": -0.002998051656301959,
+   "auc_prueba_Cash loans": 0.7939306783733314,
+   "auc_prueba_Revolving loans": 0.7835928504366618
+  },
+  "xgboost": {
+   "auc_externo_media": 0.7900430161298229,
+   "auc_externo_de": 0.0039788527981301555,
+   "auc_prueba": 0.7929602909917861,
+   "degradacion": -0.0029172748619632483,
+   "auc_prueba_Cash loans": 0.7923244329419535,
+   "auc_prueba_Revolving loans": 0.78178361174588
+  }
+ },
+ "superficie": {
+  "mejor_benchmark_auc_media": 0.7900430161298229,
+  "xgb20_auc_media": 0.7900430161298229,
+  "A2_auc_media": 0.7915402655974919,
+  "fraccion_que_supera_mejor": 1.0,
+  "fraccion_que_supera_A2": 0.4666666666666667,
+  "rango": 0.0004997200438889848
+ }
+}

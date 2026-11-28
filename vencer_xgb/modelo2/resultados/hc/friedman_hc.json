@@ -1,0 +1,23 @@
+{
+ "N": 50,
+ "k": 10,
+ "chi2": 434.05090909090904,
+ "p": 7.34875486819041e-88,
+ "F_iman_davenport": 1333.5239398084777,
+ "p_F": 0.0,
+ "CD": 1.9157055404636125,
+ "rangos_medios": {
+  "#2 StackingDesacuerdo (A4)": 1.26,
+  "XGBoost-20": 2.1,
+  "XGBoost-500/620": 3.3,
+  "CatBoost": 3.5,
+  "LightGBM": 4.84,
+  "Regresión logística": 6.0,
+  "Random forest": 7.0,
+  "KNN": 8.42,
+  "Árbol de decisión": 8.58,
+  "Naive Bayes": 10.0
+ },
+ "dif_rango_mejor_menos_m2": 0.8400000000000001,
+ "nemenyi_significativo": false
+}

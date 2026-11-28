@@ -6,3 +6,5 @@ vencer_xgb/cache/X.npy
 __pycache__/
 .ipynb_checkpoints/
 ENTREGA_INFO.json
+# Compilación local del Jupyter Book (el HTML publicado vive en docs/libro/)
+book/_build/

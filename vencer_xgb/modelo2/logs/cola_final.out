@@ -1,0 +1,41 @@
+2026-11-26 04:43:05 catboost rep 0 pliegue 1: AUC 0.78867 (1186s + 1s)
+2026-11-26 05:03:04 catboost rep 0 pliegue 2: AUC 0.79086 (1197s + 1s)
+2026-11-26 05:22:47 catboost rep 0 pliegue 3: AUC 0.78559 (1183s + 1s)
+2026-11-26 05:41:05 catboost rep 0 pliegue 4: AUC 0.79660 (1096s + 1s)
+2026-11-26 05:59:52 catboost rep 1 pliegue 0: AUC 0.78814 (1126s + 1s)
+2026-11-26 06:17:40 catboost rep 1 pliegue 1: AUC 0.78581 (1067s + 0s)
+2026-11-26 06:35:12 catboost rep 1 pliegue 2: AUC 0.78896 (1051s + 1s)
+2026-11-26 06:54:01 catboost rep 1 pliegue 3: AUC 0.78778 (1129s + 1s)
+2026-11-26 07:12:23 catboost rep 1 pliegue 4: AUC 0.79081 (1101s + 1s)
+2026-11-26 07:12:23 catboost: AUC media pliegues 0.78819; prueba 0.79028
+CATBOOST TERMINADO Thu Nov 26 07:12:23 -05 2026
+2026-11-26 07:14:41 knn rep 0 pliegue 2: AUC 0.72562 (10s + 125s)
+2026-11-26 07:16:55 knn rep 0 pliegue 3: AUC 0.72210 (12s + 121s)
+2026-11-26 07:19:09 knn rep 0 pliegue 4: AUC 0.72865 (12s + 122s)
+2026-11-26 07:20:16 knn rep 1 pliegue 0: AUC 0.72549 (12s + 54s)
+2026-11-26 07:21:26 knn rep 1 pliegue 1: AUC 0.72137 (14s + 55s)
+2026-11-26 07:22:33 knn rep 1 pliegue 2: AUC 0.71899 (12s + 55s)
+2026-11-26 07:23:41 knn rep 1 pliegue 3: AUC 0.72556 (12s + 56s)
+2026-11-26 07:24:50 knn rep 1 pliegue 4: AUC 0.72350 (12s + 57s)
+2026-11-26 07:24:50 knn: AUC media pliegues 0.72286; prueba 0.72473
+KNN TERMINADO Thu Nov 26 07:24:51 -05 2026
+                                 modelo  auc_media  auc_desv  auc_prueba  trials
+clave                                                                           
+m2           #2 StackingDesacuerdo (A4)    0.79159   0.00442     0.79459     620
+xgboost                      XGBoost-20    0.79004   0.00398     0.79296      20
+xgb500                  XGBoost-500/620    0.78894   0.00405     0.79129     500
+lightgbm                       LightGBM    0.78566   0.00428     0.78883      20
+catboost                       CatBoost    0.78819   0.00457     0.79028      20
+logistica           Regresión logística    0.77328   0.00467     0.77571      20
+arbol                 Árbol de decisión    0.72155   0.00427     0.73569      20
+knn                                 KNN    0.72286   0.00359     0.72473      20
+naive_bayes                 Naive Bayes    0.58436   0.00907     0.59634      20
+A0                   A0 promedio simple    0.78921   0.00432     0.79100     400
+A1              A1 pesos por AUC global    0.78918   0.00432     0.79094     400
+A2                   A2 stacking lineal    0.79154   0.00423     0.79450     620
+A3                        A3 #2 sin cᵀu    0.79149   0.00428     0.79458     620
+mejor benchmark: xgboost | pendientes: ['svm', 'random_forest']
+H1: {'condicion1_media': True, 'condicion2_pruebas': False, 'pruebas_significativas_a_favor': ['delong_oof', 'delong_test', 'nadeau_bengio', 'wilcoxon'], 'condicion3_efecto': True, 'cumple_sin_H2': False}
+Friedman: {'chi2': 380.50666666666666, 'p': 2.7589174171205392e-77, 'F_iman_davenport': 956.4719562243499, 'p_F': 7.261026914302206e-252, 'CD': 1.6988876752300592, 'dif_rango_mejor_menos_m2': 0.8400000000000001}
+A4 vs A2: {'delong_oof': (0.888, 1.0), 'delong_test': (0.3759, 1.0), 'nadeau_bengio': (0.8001, 1.0), 'wilcoxon': (0.4922, 1.0)} dif media 4.675435158806307e-05 aporte Γ: False
+ANALISIS HC TERMINADO Thu Nov 26 07:47:55 -05 2026

@@ -1,0 +1,22 @@
+format: jb-book
+root: intro
+parts:
+  - caption: Capítulos
+    numbered: false
+    chapters:
+      - file: 01_correcciones          # trazabilidad de correcciones
+      - file: 02_datos                 # ETL, EDA y declaración de datos
+      - file: 03_benchmarks            # modelos benchmark
+      - file: 04_literatura            # revisión de literatura y novedad
+      - file: 05_modelo_original       # modelo original #2
+      - file: 06_validacion            # protocolo y pruebas de hipótesis
+      - file: 07_evaluacion_ampliada   # conjuntos adicionales y robustez
+      - file: 08_dashboard             # dashboard y despliegue
+      - file: 09_conclusiones          # conclusiones, limitaciones y uso de IA
+      - file: 10_reproducibilidad      # reproducibilidad y bibliografía
+  - caption: Anexos
+    chapters:
+      - file: anexo_busqueda_xgboost   # A. intento de superar a XGBoost
+      - file: anexo_desviaciones       # B. desviaciones del protocolo
+      - file: anexo_model_card         # C. ficha del modelo
+      - file: bibliografia             # bibliografía complementaria (references.bib)

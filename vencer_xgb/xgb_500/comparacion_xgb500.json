@@ -1,0 +1,471 @@
+{
+  "N": 500,
+  "principales": {
+    "2": {
+      "auc_oof_pooled": 0.7914459954119126,
+      "auc_oof_pooled_base": 0.7887744318122233,
+      "auc_oof_media": 0.7916414664975463,
+      "auc_oof_desv": 0.004318592363561993,
+      "auc_oof_media_base": 0.7889429546033804,
+      "auc_oof_desv_base": 0.004049588601767884,
+      "auc_test": 0.7945850751678254,
+      "auc_test_base": 0.7912911775498513,
+      "dif_oof": 0.0026715635996893417,
+      "dif_test": 0.00329389761797394,
+      "dif_pliegues_media": 0.0026985118941659004,
+      "pruebas": {
+        "delong_oof": {
+          "estadistico": 9.109716317362343,
+          "p": 8.259766050965632e-20,
+          "p_holm": 3.3039064203862527e-19
+        },
+        "delong_test": {
+          "estadistico": 7.4485756587609195,
+          "p": 9.435331583687656e-14,
+          "p_holm": 2.8305994751062966e-13
+        },
+        "nadeau_bengio": {
+          "estadistico": 7.548940456059433,
+          "p": 3.5083502694586244e-05,
+          "p_holm": 7.016700538917249e-05
+        },
+        "wilcoxon": {
+          "estadistico": 0.0,
+          "p": 0.001953125,
+          "p_holm": 0.001953125
+        }
+      },
+      "cliff": 0.42,
+      "cohen_d": 4.4660134015916,
+      "pliegues_ganados": 10,
+      "bca_dif_test": {
+        "dif": 0.00329389761797394,
+        "lo": 0.002429192824515414,
+        "hi": 0.004173177529821653,
+        "z0": 0.02506890825871106,
+        "a": 0.0012985210269147642,
+        "B": 2000
+      },
+      "vence": true
+    },
+    "5": {
+      "auc_oof_pooled": 0.7913683268786568,
+      "auc_oof_pooled_base": 0.7887744318122233,
+      "auc_oof_media": 0.7915784131940231,
+      "auc_oof_desv": 0.004225209470120688,
+      "auc_oof_media_base": 0.7889429546033804,
+      "auc_oof_desv_base": 0.004049588601767884,
+      "auc_test": 0.7946869289904013,
+      "auc_test_base": 0.7912911775498513,
+      "dif_oof": 0.0025938950664333715,
+      "dif_test": 0.0033957514405497102,
+      "dif_pliegues_media": 0.002635458590642592,
+      "pruebas": {
+        "delong_oof": {
+          "estadistico": 8.918745922413184,
+          "p": 4.715979290489178e-19,
+          "p_holm": 1.8863917161956713e-18
+        },
+        "delong_test": {
+          "estadistico": 7.653040297563136,
+          "p": 1.9628236896789402e-14,
+          "p_holm": 5.888471069036821e-14
+        },
+        "nadeau_bengio": {
+          "estadistico": 8.592550605528904,
+          "p": 1.2452303590807984e-05,
+          "p_holm": 2.4904607181615968e-05
+        },
+        "wilcoxon": {
+          "estadistico": 0.0,
+          "p": 0.001953125,
+          "p_holm": 0.001953125
+        }
+      },
+      "cliff": 0.43999999999999995,
+      "cohen_d": 5.083421492262992,
+      "pliegues_ganados": 10,
+      "bca_dif_test": {
+        "dif": 0.0033957514405497102,
+        "lo": 0.0025465298820955377,
+        "hi": 0.0042843932936831005,
+        "z0": 0.04764395595447656,
+        "a": 0.00043698250563128585,
+        "B": 2000
+      },
+      "vence": true
+    },
+    "7": {
+      "auc_oof_pooled": 0.7909532960353909,
+      "auc_oof_pooled_base": 0.7887744318122233,
+      "auc_oof_media": 0.7914441540494932,
+      "auc_oof_desv": 0.004133494460910159,
+      "auc_oof_media_base": 0.7889429546033804,
+      "auc_oof_desv_base": 0.004049588601767884,
+      "auc_test": 0.7943756818628217,
+      "auc_test_base": 0.7912911775498513,
+      "dif_oof": 0.002178864223167598,
+      "dif_test": 0.0030845043129702487,
+      "dif_pliegues_media": 0.002501199446112845,
+      "pruebas": {
+        "delong_oof": {
+          "estadistico": 8.423752786391326,
+          "p": 3.646131860277451e-17,
+          "p_holm": 1.4584527441109803e-16
+        },
+        "delong_test": {
+          "estadistico": 7.7691540020193255,
+          "p": 7.901205742078041e-15,
+          "p_holm": 2.3703617226234126e-14
+        },
+        "nadeau_bengio": {
+          "estadistico": 6.098484428604376,
+          "p": 0.000179574471535242,
+          "p_holm": 0.000359148943070484
+        },
+        "wilcoxon": {
+          "estadistico": 0.0,
+          "p": 0.001953125,
+          "p_holm": 0.001953125
+        }
+      },
+      "cliff": 0.43999999999999995,
+      "cohen_d": 3.607912043561416,
+      "pliegues_ganados": 10,
+      "bca_dif_test": {
+        "dif": 0.0030845043129702487,
+        "lo": 0.0023195460276580464,
+        "hi": 0.0038625442128439685,
+        "z0": 0.037608287661255936,
+        "a": 0.00034130803624333886,
+        "B": 2000
+      },
+      "vence": true
+    }
+  },
+  "pruebas": [
+    {
+      "candidato": 2,
+      "prueba": "DeLong (OOF, rep. 0)",
+      "h0": "AUC_cand = AUC_ref sobre las mismas filas OOF",
+      "supuestos": "S1",
+      "estadistico": 9.109716317362343,
+      "p_crudo": 8.259766050965632e-20,
+      "p_holm_12": 9.911719261158758e-19,
+      "p_holm_52": 4.2950783465021286e-18,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 2,
+      "prueba": "DeLong (prueba 20 %)",
+      "h0": "AUC_cand = AUC_ref sobre el mismo conjunto de prueba",
+      "supuestos": "S2",
+      "estadistico": 7.4485756587609195,
+      "p_crudo": 9.435331583687656e-14,
+      "p_holm_12": 6.604732108581359e-13,
+      "p_holm_52": 4.434605844333198e-12,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 2,
+      "prueba": "t corregida de Nadeau–Bengio (10 pliegues)",
+      "h0": "E[ΔAUC por pliegue] = 0 (varianza corregida, ratio 0,25)",
+      "supuestos": "S3; Shapiro–Wilk W = 0.992, p = 0.999",
+      "estadistico": 7.548940456059433,
+      "p_crudo": 3.5083502694586244e-05,
+      "p_holm_12": 0.00017541751347293122,
+      "p_holm_52": 0.0009472545727538285,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 2,
+      "prueba": "Wilcoxon pareado (10 pliegues)",
+      "h0": "ΔAUC por pliegue simétrica alrededor de 0",
+      "supuestos": "S4; asimetría = -0.11",
+      "estadistico": 0.0,
+      "p_crudo": 0.001953125,
+      "p_holm_12": 0.005859375,
+      "p_holm_52": 0.044921875,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 5,
+      "prueba": "DeLong (OOF, rep. 0)",
+      "h0": "AUC_cand = AUC_ref sobre las mismas filas OOF",
+      "supuestos": "S1",
+      "estadistico": 8.918745922413184,
+      "p_crudo": 4.715979290489178e-19,
+      "p_holm_12": 5.187577219538096e-18,
+      "p_holm_52": 2.405149438149481e-17,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 5,
+      "prueba": "DeLong (prueba 20 %)",
+      "h0": "AUC_cand = AUC_ref sobre el mismo conjunto de prueba",
+      "supuestos": "S2",
+      "estadistico": 7.653040297563136,
+      "p_crudo": 1.9628236896789402e-14,
+      "p_holm_12": 1.5702589517431521e-13,
+      "p_holm_52": 9.421553710458913e-13,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 5,
+      "prueba": "t corregida de Nadeau–Bengio (10 pliegues)",
+      "h0": "E[ΔAUC por pliegue] = 0 (varianza corregida, ratio 0,25)",
+      "supuestos": "S3; Shapiro–Wilk W = 0.883, p = 0.142",
+      "estadistico": 8.592550605528904,
+      "p_crudo": 1.2452303590807984e-05,
+      "p_holm_12": 7.47138215448479e-05,
+      "p_holm_52": 0.0004132564582590172,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 5,
+      "prueba": "Wilcoxon pareado (10 pliegues)",
+      "h0": "ΔAUC por pliegue simétrica alrededor de 0",
+      "supuestos": "S4; asimetría = +0.62",
+      "estadistico": 0.0,
+      "p_crudo": 0.001953125,
+      "p_holm_12": 0.005859375,
+      "p_holm_52": 0.044921875,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 7,
+      "prueba": "DeLong (OOF, rep. 0)",
+      "h0": "AUC_cand = AUC_ref sobre las mismas filas OOF",
+      "supuestos": "S1",
+      "estadistico": 8.423752786391326,
+      "p_crudo": 3.646131860277451e-17,
+      "p_holm_12": 3.646131860277451e-16,
+      "p_holm_52": 1.8230659301387253e-15,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 7,
+      "prueba": "DeLong (prueba 20 %)",
+      "h0": "AUC_cand = AUC_ref sobre el mismo conjunto de prueba",
+      "supuestos": "S2",
+      "estadistico": 7.7691540020193255,
+      "p_crudo": 7.901205742078041e-15,
+      "p_holm_12": 7.111085167870238e-14,
+      "p_holm_52": 3.8715908136182404e-13,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 7,
+      "prueba": "t corregida de Nadeau–Bengio (10 pliegues)",
+      "h0": "E[ΔAUC por pliegue] = 0 (varianza corregida, ratio 0,25)",
+      "supuestos": "S3; Shapiro–Wilk W = 0.934, p = 0.485",
+      "estadistico": 6.098484428604376,
+      "p_crudo": 0.000179574471535242,
+      "p_holm_12": 0.000718297886140968,
+      "p_holm_52": 0.004309787316845808,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    },
+    {
+      "candidato": 7,
+      "prueba": "Wilcoxon pareado (10 pliegues)",
+      "h0": "ΔAUC por pliegue simétrica alrededor de 0",
+      "supuestos": "S4; asimetría = -0.06",
+      "estadistico": 0.0,
+      "p_crudo": 0.001953125,
+      "p_holm_12": 0.005859375,
+      "p_holm_52": 0.044921875,
+      "sig_52": true,
+      "conclusion": "Rechaza H0 a favor del candidato"
+    }
+  ],
+  "veredictos": {
+    "2": {
+      "supera": true,
+      "n_sig_12": 4,
+      "n_sig_52": 4,
+      "nemenyi": true,
+      "razones": []
+    },
+    "5": {
+      "supera": true,
+      "n_sig_12": 4,
+      "n_sig_52": 4,
+      "nemenyi": true,
+      "razones": []
+    },
+    "7": {
+      "supera": true,
+      "n_sig_12": 4,
+      "n_sig_52": 4,
+      "nemenyi": true,
+      "razones": []
+    }
+  },
+  "informativas": {
+    "XGBoost-500 vs XGBoost-20": {
+      "auc_oof_pooled": 0.7887744318122233,
+      "auc_oof_pooled_base": 0.7897269571250005,
+      "auc_oof_media": 0.7889429546033804,
+      "auc_oof_desv": 0.004049588601767884,
+      "auc_oof_media_base": 0.7900430161298229,
+      "auc_oof_desv_base": 0.0039788527981301555,
+      "auc_test": 0.7912911775498513,
+      "auc_test_base": 0.7929602909917861,
+      "dif_oof": -0.0009525253127772304,
+      "dif_test": -0.0016691134419347664,
+      "dif_pliegues_media": -0.0011000615264422642,
+      "pruebas": {
+        "delong_oof": {
+          "estadistico": -5.465197980626394,
+          "p": 4.623904355706727e-08,
+          "p_holm": 1.387171306712018e-07
+        },
+        "delong_test": {
+          "estadistico": -7.7707618480189495,
+          "p": 7.801545805739277e-15,
+          "p_holm": 3.120618322295711e-14
+        },
+        "nadeau_bengio": {
+          "estadistico": -5.991550970394575,
+          "p": 0.00020460944052290563,
+          "p_holm": 0.00040921888104581127
+        },
+        "wilcoxon": {
+          "estadistico": 0.0,
+          "p": 0.001953125,
+          "p_holm": 0.001953125
+        }
+      },
+      "cliff": -0.26,
+      "cohen_d": -3.544649356536222,
+      "pliegues_ganados": 0,
+      "bca_dif_test": {
+        "dif": -0.0016691134419347664,
+        "lo": -0.0021051138230265324,
+        "hi": -0.001248016297788218,
+        "z0": -0.01378689226308428,
+        "a": -0.0004181436381807778,
+        "B": 2000
+      },
+      "vence": false
+    },
+    "bstacking vs XGBoost-500": {
+      "auc_oof_pooled": 0.7914290637838812,
+      "auc_oof_pooled_base": 0.7887744318122233,
+      "auc_oof_media": 0.7916095042756235,
+      "auc_oof_desv": 0.004209568966894256,
+      "auc_oof_media_base": 0.7889429546033804,
+      "auc_oof_desv_base": 0.004049588601767884,
+      "auc_test": 0.7945544559658024,
+      "auc_test_base": 0.7912911775498513,
+      "dif_oof": 0.00265463197165805,
+      "dif_test": 0.0032632784159509765,
+      "dif_pliegues_media": 0.002666549672243057,
+      "pruebas": {
+        "delong_oof": {
+          "estadistico": 9.464831992543315,
+          "p": 2.940333547758664e-21,
+          "p_holm": 1.1761334191034656e-20
+        },
+        "delong_test": {
+          "estadistico": 7.564894881510976,
+          "p": 3.881783847713166e-14,
+          "p_holm": 1.16453515431395e-13
+        },
+        "nadeau_bengio": {
+          "estadistico": 8.126430194164021,
+          "p": 1.9524306513693565e-05,
+          "p_holm": 3.904861302738713e-05
+        },
+        "wilcoxon": {
+          "estadistico": 0.0,
+          "p": 0.001953125,
+          "p_holm": 0.001953125
+        }
+      },
+      "cliff": 0.43999999999999995,
+      "cohen_d": 4.807660938046405,
+      "pliegues_ganados": 10,
+      "bca_dif_test": {
+        "dif": 0.0032632784159509765,
+        "lo": 0.0024064474103573795,
+        "hi": 0.0040989882968625905,
+        "z0": 0.015040336678635672,
+        "a": 0.0004626825700324262,
+        "B": 2000
+      },
+      "vence": true
+    }
+  },
+  "friedman": {
+    "modelos": [
+      "XGBoost-20",
+      "XGBoost-500",
+      "bstacking",
+      "#2",
+      "#5",
+      "#7"
+    ],
+    "rango_medio": {
+      "XGBoost-20": 5.0,
+      "XGBoost-500": 6.0,
+      "bstacking": 2.4,
+      "#2": 2.3,
+      "#5": 2.6,
+      "#7": 2.7
+    },
+    "N_bloques": 10,
+    "k": 6,
+    "chi2": 36.000000000000064,
+    "p_chi2": 9.4981089986248e-07,
+    "F_iman_davenport": 23.142857142857288,
+    "p_iman_davenport": 1.9841984665046253e-11,
+    "q_alpha": 2.849705419610002,
+    "CD": 2.384234611985203,
+    "significativo_nemenyi_vs_ref": {
+      "XGBoost-20": false,
+      "XGBoost-500": false,
+      "bstacking": true,
+      "#2": true,
+      "#5": true,
+      "#7": true
+    }
+  },
+  "practica": {
+    "XGBoost-20": {
+      "top10": 1902,
+      "top20": 2848
+    },
+    "XGBoost-500": {
+      "top10": 1898,
+      "top20": 2836
+    },
+    "bstacking": {
+      "top10": 1904,
+      "top20": 2863
+    },
+    "#2": {
+      "top10": 1918,
+      "top20": 2868
+    },
+    "#5": {
+      "top10": 1907,
+      "top20": 2855
+    },
+    "#7": {
+      "top10": 1912,
+      "top20": 2867
+    }
+  }
+}

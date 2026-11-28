@@ -1,0 +1,1440 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>5. Modelo original: stacking ponderado por desacuerdo (#2) &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '05_modelo_original';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="6. Protocolo y validación estadística del #2 en Home Credit" href="06_validacion.html" />
+    <link rel="prev" title="4. Revisión de literatura y declaración de novedad (modelo #2)" href="04_literatura.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/05_modelo_original.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>5. Modelo original: stacking ponderado por desacuerdo (#2)</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#formulacion">1. Formulación</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#notacion">Notación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modelo">Modelo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#perdida">Pérdida</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#supuestos">Supuestos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedad-demostrada-convexidad-estricta-minimizador-unico-y-convergencia">2. Propiedad demostrada: convexidad estricta, minimizador único y convergencia</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pseudocodigo-formal">3. Pseudocódigo formal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementacion-la-clase-stackingdesacuerdo">Implementación: la clase <code class="docutils literal notranslate"><span class="pre">StackingDesacuerdo</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pruebas-unitarias-pytest">Pruebas unitarias (pytest)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-minimo-con-miembros-propios-del-motor-de-vencer-xgb">Ejemplo mínimo con miembros propios del motor de <code class="docutils literal notranslate"><span class="pre">vencer_xgb</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#complejidad">4. Complejidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitacion-que-ataca-la-regla-y-evidencia-honesta">5. Limitación que ataca la regla y evidencia honesta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ablacion-en-home-credit-a0a4">Ablación en Home Credit (A0–A4)</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="modelo-original-stacking-ponderado-por-desacuerdo-2">
+<h1>5. Modelo original: stacking ponderado por desacuerdo (#2)<a class="headerlink" href="#modelo-original-stacking-ponderado-por-desacuerdo-2" title="Link to this heading">#</a></h1>
+<p>Formulación, propiedad demostrada, pseudocódigo, complejidad, implementación (<code class="docutils literal notranslate"><span class="pre">src/original_model.py</span></code>), pruebas unitarias y ablación. La teoría completa está en <code class="docutils literal notranslate"><span class="pre">TEORIA.md</span></code>; aquí se reproduce y se acompaña de las verificaciones.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">Image</span><span class="p">,</span> <span class="n">display</span>
+<span class="n">M2</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span>                      <span class="c1"># vencer_xgb/modelo2 (sin rutas absolutas)</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;src&quot;</span> <span class="o">/</span> <span class="s2">&quot;original_model.py&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">(),</span> <span class="s2">&quot;Ejecute este cuaderno desde vencer_xgb/modelo2/book&quot;</span>
+<span class="n">R</span><span class="p">,</span> <span class="n">F</span> <span class="o">=</span> <span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;resultados&quot;</span><span class="p">,</span> <span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;figuras&quot;</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="mi">120</span><span class="p">);</span> <span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.width&quot;</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">leer</span><span class="p">(</span><span class="n">p</span><span class="p">):</span> <span class="k">return</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">((</span><span class="n">R</span> <span class="o">/</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span> <span class="k">if</span> <span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">()</span> <span class="k">else</span> <span class="kc">None</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">f4</span><span class="p">(</span><span class="n">x</span><span class="p">):</span> <span class="k">return</span> <span class="s2">&quot;–&quot;</span> <span class="k">if</span> <span class="n">x</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="nb">float</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">x</span><span class="p">))</span> <span class="k">else</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">img</span><span class="p">(</span><span class="n">nombre</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">850</span><span class="p">):</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">F</span> <span class="o">/</span> <span class="n">nombre</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">Image</span><span class="p">(</span><span class="n">filename</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">p</span><span class="p">),</span> <span class="n">width</span><span class="o">=</span><span class="n">width</span><span class="p">))</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">is_file</span><span class="p">()</span> <span class="k">else</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;(figura pendiente: </span><span class="si">{</span><span class="n">nombre</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="formulacion">
+<h2>1. Formulación<a class="headerlink" href="#formulacion" title="Link to this heading">#</a></h2>
+<section id="notacion">
+<h3>Notación<a class="headerlink" href="#notacion" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Símbolo</p></th>
+<th class="head"><p>Significado</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>n</p></td>
+<td><p>Número de clientes de entrenamiento. Cada cliente i tiene etiqueta y_i ∈ {0, 1} (1 = impago)</p></td>
+</tr>
+<tr class="row-odd"><td><p>M</p></td>
+<td><p>Número de modelos miembro (en Home Credit, M = 24). El miembro k produce el margen m_k(x) (logit)</p></td>
+</tr>
+<tr class="row-even"><td><p>μ_k, s_k</p></td>
+<td><p>Media y desviación de los márgenes fuera de pliegue (OOF) del miembro k en el entrenamiento</p></td>
+</tr>
+<tr class="row-odd"><td><p>z_k(x)</p></td>
+<td><p>Margen estandarizado: (m_k(x) − μ_k) / s_k. Un miembro constante tiene s_k := 1 y z_k = 0</p></td>
+</tr>
+<tr class="row-even"><td><p>u(x)</p></td>
+<td><p>Vector de <strong>desacuerdo</strong>: (sd_k z_k(x), |media_k z_k(x)|, IQR_k z_k(x)) ∈ ℝ³</p></td>
+</tr>
+<tr class="row-odd"><td><p>ũ(x)</p></td>
+<td><p>u(x) estandarizado con su media ν y desviación τ del entrenamiento: (u(x) − ν) / τ</p></td>
+</tr>
+<tr class="row-even"><td><p>d(x)</p></td>
+<td><p>Fila de diseño: [1 | z(x) | z(x) ⊗ ũ(x) | ũ(x)] ∈ ℝᵖ, con p = 1 + M + 3M + 3 = 4M + 4 (100 para M = 24)</p></td>
+</tr>
+<tr class="row-odd"><td><p>θ</p></td>
+<td><p>Parámetros (b, w, vec Γ, c): b ∈ ℝ, w ∈ ℝᴹ, Γ ∈ ℝ^{M×3}, c ∈ ℝ³</p></td>
+</tr>
+<tr class="row-even"><td><p>D</p></td>
+<td><p>Matriz de diseño n × p con filas d(x_i)ᵀ</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Las tres coordenadas de u(x) miden cosas distintas:</p>
+<ul class="simple">
+<li><p>sd y IQR miden la dispersión de los miembros: el IQR es la medida robusta frente a un miembro extremo.</p></li>
+<li><p>|media| mide la confianza del consenso.</p></li>
+</ul>
+</section>
+<section id="modelo">
+<h3>Modelo<a class="headerlink" href="#modelo" title="Link to this heading">#</a></h3>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>η(x) = b + Σ_k ( w_k + Γ_kᵀ ũ(x) ) z_k(x) + cᵀ ũ(x) = d(x)ᵀ θ,      P(y = 1 | x) = σ(η(x)).
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>El peso efectivo del miembro k para el cliente x es <strong>w_k(x) = w_k + Γ_kᵀ ũ(x)</strong>. Es lineal en el desacuerdo y tiene un efecto propio por miembro.</p></li>
+<li><p>El término cᵀũ(x) permite que el desacuerdo desplace el riesgo base.</p></li>
+</ul>
+</section>
+<section id="perdida">
+<h3>Pérdida<a class="headerlink" href="#perdida" title="Link to this heading">#</a></h3>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>L(θ) = Σ_i [ log(1 + e^{η_i}) − y_i η_i ] + ½ θᵀ Λ θ,      Λ = diag(λ_b, λ_w 1_M, λ_Γ 1_{3M}, λ_c 1_3),
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>λ_b = 10⁻⁸ y λ_c = 10⁻⁶, casi libres, como en la clase original.</p></li>
+<li><p>λ_w y λ_Γ son los hiperparámetros, ajustados por TPE.</p></li>
+</ul>
+</section>
+<section id="supuestos">
+<h3>Supuestos<a class="headerlink" href="#supuestos" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Supuesto</p></th>
+<th class="head"><p>Contenido</p></th>
+<th class="head"><p>Plausibilidad en los datos</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>S1</p></td>
+<td><p>Observaciones independientes condicionalmente a x</p></td>
+<td><p>Un crédito por cliente (Home Credit, una solicitud por SK_ID_CURR)</p></td>
+</tr>
+<tr class="row-odd"><td><p>S2</p></td>
+<td><p>Los márgenes de entrenamiento son fuera de pliegue (cross-fitting), así que z no ve la etiqueta de su propia fila</p></td>
+<td><p>Se cumple por construcción: J = 3 en la clase; 5×2 en el arnés de HC</p></td>
+</tr>
+<tr class="row-even"><td><p>S3</p></td>
+<td><p>λ_j &gt; 0 para todo j</p></td>
+<td><p>La clase lo valida y lanza ValueError si no se cumple</p></td>
+</tr>
+<tr class="row-odd"><td><p>S4</p></td>
+<td><p>Las entradas son finitas</p></td>
+<td><p>La clase lo valida</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>No se supone linealidad del verdadero logit. El #2 es la proyección logística penalizada sobre la familia d(x)ᵀθ.</p>
+</section>
+</section>
+<section id="propiedad-demostrada-convexidad-estricta-minimizador-unico-y-convergencia">
+<h2>2. Propiedad demostrada: convexidad estricta, minimizador único y convergencia<a class="headerlink" href="#propiedad-demostrada-convexidad-estricta-minimizador-unico-y-convergencia" title="Link to this heading">#</a></h2>
+<p><strong>Proposición 1.</strong> Bajo S3 y S4:</p>
+<ul class="simple">
+<li><p>L es estrictamente convexa y coerciva en ℝᵖ;</p></li>
+<li><p>tiene un único minimizador θ̂;</p></li>
+<li><p>su Hessiano es H(θ) = Dᵀ W(θ) D + Λ, con W = diag(p_i (1 − p_i)), y cumple λ_min(Λ) I ≼ H(θ) ≼ (¼ ‖D‖₂² + λ_max(Λ)) I.</p></li>
+</ul>
+<p><em>Demostración.</em></p>
+<ol class="arabic simple">
+<li><p><strong>Gradiente y Hessiano.</strong> Con ℓ(η) = log(1 + e^η) − yη se tiene ℓ”(η) = σ(η) − y y ℓ””(η) = σ(η)(1 − σ(η)). Como η = Dθ, por la regla de la cadena:</p>
+<ul class="simple">
+<li><p>∇L(θ) = Dᵀ(σ(Dθ) − y) + Λθ;</p></li>
+<li><p>H(θ) = Dᵀ W D + Λ, con W_ii = σ(η_i)(1 − σ(η_i)).</p></li>
+</ul>
+</li>
+<li><p><strong>Cotas de W.</strong> Para todo η finito, 0 &lt; σ(η)(1 − σ(η)) ≤ ¼. Entonces, para todo v ∈ ℝᵖ:</p>
+<ul class="simple">
+<li><p>vᵀ Dᵀ W D v = Σ_i W_ii (d_iᵀ v)² ≥ 0, es decir Dᵀ W D ≽ 0;</p></li>
+<li><p>vᵀ Dᵀ W D v ≤ ¼ ‖Dv‖² ≤ ¼ ‖D‖₂² ‖v‖².</p></li>
+</ul>
+</li>
+<li><p><strong>Definición positiva.</strong> Λ es diagonal con entradas λ_j &gt; 0 (S3), así que vᵀ Λ v ≥ λ_min(Λ)‖v‖² &gt; 0 para v ≠ 0. Sumando con el paso 2: λ_min(Λ)‖v‖² ≤ vᵀ H(θ) v ≤ (¼ ‖D‖₂² + λ_max(Λ))‖v‖². En particular, H(θ) ≻ 0 para todo θ.</p></li>
+<li><p><strong>Convexidad estricta.</strong> Un Hessiano definido positivo en todo ℝᵖ implica que L es estrictamente convexa; de hecho, λ_min(Λ)-fuertemente convexa.</p></li>
+<li><p><strong>Coercividad y existencia.</strong> Como ℓ ≥ 0, se tiene L(θ) ≥ ½ λ_min(Λ) ‖θ‖² → ∞ cuando ‖θ‖ → ∞. Los conjuntos de nivel {L ≤ L(θ⁰)} son entonces cerrados y acotados, es decir, compactos, y la función continua L alcanza su mínimo en ellos.</p></li>
+<li><p><strong>Unicidad.</strong> Una función estrictamente convexa tiene a lo sumo un minimizador: si hubiera dos, θ₁ ≠ θ₂, entonces L((θ₁ + θ₂)/2) &lt; (L(θ₁) + L(θ₂))/2 = mín L, lo cual es una contradicción. ∎</p></li>
+</ol>
+<p><strong>Corolario 1 (convergencia global de Newton).</strong></p>
+<ul class="simple">
+<li><p>L es m-fuertemente convexa, con m = λ_min(Λ). Su Hessiano está acotado por M_H = ¼ ‖D‖₂² + λ_max(Λ) y es Lipschitz: la tercera derivada de ℓ está acotada por 1/(6√3).</p></li>
+<li><p>Por el teorema de convergencia del método de Newton con búsqueda lineal de retroceso (Boyd y Vandenberghe, 2004, §9.5.3), las iteraciones θ^{t+1} = θ^t + t_k Δ^t, con Δ^t = −H(θ^t)⁻¹ ∇L(θ^t) y t_k elegido por retroceso de Armijo, convergen a θ̂ desde cualquier θ⁰.</p></li>
+<li><p>La convergencia tiene una fase amortiguada de número acotado de pasos y luego una fase cuadrática.</p></li>
+<li><p><strong>Implementación:</strong></p>
+<ul>
+<li><p>El IRLS de la clase acepta el paso cuando L no aumenta, dividiendo t a la mitad hasta 10⁻¹⁰. Es una regla más débil que Armijo, pero garantiza un descenso monótono (Lema 1).</p></li>
+<li><p>Para cuando el cambio relativo de L es &lt; 10⁻⁷.</p></li>
+<li><p>La dirección es de descenso: ∇Lᵀ Δ = −∇Lᵀ H⁻¹ ∇L &lt; 0 si ∇L ≠ 0, porque H⁻¹ ≻ 0.</p></li>
+</ul>
+</li>
+<li><p><strong>Verificación numérica</strong> (pruebas <code class="docutils literal notranslate"><span class="pre">test_hessiano_definido_positivo_y_optimo</span></code> y <code class="docutils literal notranslate"><span class="pre">test_stacking_lineal_coincide_con_optimizador_independiente</span></code>):</p>
+<ul>
+<li><p>en el óptimo, max |∇L| &lt; 10⁻⁴;</p></li>
+<li><p>la solución coincide con L-BFGS de SciPy hasta 10⁻⁴;</p></li>
+<li><p>λ_min(H) &gt; 0.</p></li>
+</ul>
+</li>
+</ul>
+<p><strong>Lema 1 (descenso monótono).</strong> La sucesión L(θ^t) que produce <code class="docutils literal notranslate"><span class="pre">irls</span></code> es no creciente.</p>
+<ul class="simple">
+<li><p><em>Prueba:</em> el paso solo se acepta si L(θ + tΔ) ≤ L(θ); si no, se conserva θ.</p></li>
+<li><p>Se verifica en <code class="docutils literal notranslate"><span class="pre">test_perdida_desciende_monotonamente</span></code> para λ_Γ ∈ {0,1; 10; 10³} y en el historial de Home Credit (<code class="docutils literal notranslate"><span class="pre">resultados/hc/meta_A4.json</span></code>). ∎</p></li>
+</ul>
+<p><strong>Corolario 2 (el stacking lineal es el caso límite).</strong></p>
+<ul class="simple">
+<li><p>Sea θ̂(λ) el minimizador con λ_Γ = λ_c = λ y sea L₀ = L(θ_lin, 0), donde θ_lin es el stacking lineal ajustado.</p></li>
+<li><p>Por optimalidad, ½ λ (‖Γ̂‖² + ‖ĉ‖²) ≤ L(θ̂(λ)) ≤ L₀. Entonces ‖Γ̂‖, ‖ĉ‖ ≤ √(2L₀/λ) → 0 cuando λ → ∞.</p></li>
+<li><p>La función objetivo restringida a (b, w) converge a la del stacking lineal, que es estrictamente convexa. Por continuidad del argmin de funciones estrictamente convexas, (b̂, ŵ) → θ_lin.</p></li>
+<li><p><strong>Conclusión:</strong> con λ_Γ, λ_c → ∞, el #2 se reduce al stacking lineal (ablación A2).</p></li>
+<li><p>Con solo λ_Γ → ∞ (c libre) queda el stacking lineal más el desplazamiento cᵀũ(x).</p></li>
+<li><p>Se verifica en <code class="docutils literal notranslate"><span class="pre">test_lambda_gamma_infinito_es_stacking_lineal</span></code>: con λ = 10¹² la diferencia máxima del logit es &lt; 10⁻⁶. ∎</p></li>
+</ul>
+</section>
+<section id="pseudocodigo-formal">
+<h2>3. Pseudocódigo formal<a class="headerlink" href="#pseudocodigo-formal" title="Link to this heading">#</a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Algoritmo StackingDesacuerdo.fit
+Entradas: X (n×q) sin NaN; y ∈ {c0, c1}ⁿ; miembros E_1..E_M; J ≥ 2; λ_w, λ_Γ, λ_c, λ_b &gt; 0; tol, T_max; semilla
+Salidas:  θ̂ ∈ ℝᵖ, (μ, s, ν, τ), modelos miembro {E_k^(j)}
+ 1. Validar entradas (finitas, 2 clases, λ &gt; 0); y01 ← 1[y = c1]
+ 2. Partir {1..n} en J pliegues estratificados (semilla)
+ 3. Para j = 1..J y k = 1..M:  E_k^(j) ← fit(E_k, X[−j], y[−j]);  m_ik ← margen(E_k^(j), x_i) para i ∈ pliegue j
+    (con entrada = &quot;margenes&quot;, m ← X y se omiten 2–3)
+ 4. μ_k ← media_i m_ik;  s_k ← desv_i m_ik (s_k := 1 si s_k = 0);  z_ik ← (m_ik − μ_k)/s_k
+ 5. u_i ← (sd_k z_ik, |media_k z_ik|, IQR_k z_ik);  ν, τ ← media y desv de u;  ũ_i ← (u_i − ν)/τ
+ 6. D0 ← [1 | Z];  θ_lin ← IRLS(D0, y01, diag(λ_b, λ_w 1_M))                       (stacking lineal)
+ 7. D ← [1 | Z | Z ⊗ Ũ | Ũ];  Λ ← diag(λ_b, λ_w 1_M, λ_Γ 1_{3M}, λ_c 1_3)
+ 8. θ̂ ← IRLS(D, y01, Λ, θ⁰ = (θ_lin, 0))
+ 9. Devolver θ̂ y las estadísticas de estandarización
+
+Procedimiento IRLS(D, y, Λ, θ⁰)
+ 1. θ ← θ⁰;  f ← L(θ)
+ 2. Para t = 1..T_max:
+ 3.    p ← σ(Dθ);  W ← diag(p ⊙ (1 − p))
+ 4.    H ← DᵀWD + Λ  (por bloques de 65 536 filas);  g ← Dᵀ(y − p) − Λθ      (= −∇L)
+ 5.    Δ ← H⁻¹ g     (sistema p×p, H ≻ 0)
+ 6.    α ← 1;  mientras L(θ + αΔ) &gt; f y α ≥ 10⁻¹⁰:  α ← α/2
+ 7.    si L(θ + αΔ) ≤ f:  θ ← θ + αΔ
+ 8.    si |f − L(θ)| / |f| &lt; tol: parar;   f ← L(θ)
+ 9. Devolver θ
+
+Predicción: z(x) ← (promedio_j margen(E_k^(j), x) − μ_k)/s_k;  ũ(x) con (ν, τ);  P(y = c1 | x) = σ(d(x)ᵀ θ̂)
+</pre></div>
+</div>
+</section>
+<section id="implementacion-la-clase-stackingdesacuerdo">
+<h2>Implementación: la clase <code class="docutils literal notranslate"><span class="pre">StackingDesacuerdo</span></code><a class="headerlink" href="#implementacion-la-clase-stackingdesacuerdo" title="Link to this heading">#</a></h2>
+<p>Hereda de <code class="docutils literal notranslate"><span class="pre">BaseEstimator</span></code> y <code class="docutils literal notranslate"><span class="pre">ClassifierMixin</span></code>; métodos <code class="docutils literal notranslate"><span class="pre">fit</span></code>, <code class="docutils literal notranslate"><span class="pre">predict_proba</span></code>, <code class="docutils literal notranslate"><span class="pre">predict</span></code> y <code class="docutils literal notranslate"><span class="pre">decision_function</span></code>; <code class="docutils literal notranslate"><span class="pre">entrada=&quot;datos&quot;</span></code> (cross-fitting de los miembros, J = 3) o <code class="docutils literal notranslate"><span class="pre">entrada=&quot;margenes&quot;</span></code> (los <code class="docutils literal notranslate"><span class="pre">pred_*.npz</span></code> de Home Credit). Núcleo en NumPy; CuPy opcional.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;src&quot;</span><span class="p">))</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span><span class="o">,</span><span class="w"> </span><span class="nn">original_model</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">om</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">inspect</span><span class="o">.</span><span class="n">getsource</span><span class="p">(</span><span class="n">om</span><span class="o">.</span><span class="n">irls</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>def irls(xp, D, y, pen, theta0=None, max_iter=100, tol=1e-7):
+    &quot;&quot;&quot;Newton/IRLS con búsqueda lineal por mitades para la logística penalizada.
+
+    Parámetros: D (n, p) float64, y (n,) en {0, 1}, pen (p,) = λ_j &gt; 0, theta0 punto inicial.
+    Devuelve (θ, historial de L(θ) por iteración, número de iteraciones).
+    &quot;&quot;&quot;
+    n, p = D.shape
+    th = xp.zeros(p) if theta0 is None else xp.asarray(theta0, dtype=xp.float64).copy()  # punto inicial
+    eta = D @ th                                            # η = D θ
+    f = float(xp.sum(log1pexp(xp, eta) - y * eta) + 0.5 * xp.sum(pen * th * th))  # L(θ⁰)
+    hist = [f]                                              # historial de la pérdida penalizada
+    for it in range(max_iter):
+        pr = sigmoide(xp, eta)                              # p_i = σ(η_i)
+        H = xp.diag(pen)                                    # H ← Λ (parte de la penalización)
+        g = -pen * th                                       # g ← −Λθ (gradiente de −L, parte penalizada)
+        for i in range(0, n, BLOQUE):                       # acumula por bloques de filas
+            Db = D[i:i + BLOQUE]
+            wb = pr[i:i + BLOQUE] * (1 - pr[i:i + BLOQUE])  # W_ii = p_i (1 − p_i)
+            H += (Db * wb[:, None]).T @ Db                  # H ← H + Dᵀ W D
+            g += Db.T @ (y[i:i + BLOQUE] - pr[i:i + BLOQUE])  # g ← g + Dᵀ (y − p) = −∇L
+        paso = xp.linalg.solve(H, g)                        # dirección de Newton: H Δ = −∇L
+        t = 1.0                                             # búsqueda lineal por mitades (Armijo débil)
+        while True:
+            th_n = th + t * paso                            # candidato θ + tΔ
+            eta_n = D @ th_n
+            f_n = float(xp.sum(log1pexp(xp, eta_n) - y * eta_n) + 0.5 * xp.sum(pen * th_n * th_n))
+            if f_n &lt;= f or t &lt; 1e-10:                       # acepta si no aumenta la pérdida
+                break
+            t *= 0.5                                        # si aumenta, divide el paso entre 2
+        cambio = abs(f - f_n) / max(abs(f), 1e-12)          # cambio relativo de L
+        if f_n &lt;= f:                                        # nunca se acepta un paso que suba la pérdida
+            th, eta, f = th_n, eta_n, f_n
+        hist.append(f)
+        if cambio &lt; tol:                                    # criterio de parada
+            return th, hist, it + 1
+    return th, hist, max_iter
+</pre></div>
+</div>
+</div>
+</div>
+<section id="pruebas-unitarias-pytest">
+<h3>Pruebas unitarias (pytest)<a class="headerlink" href="#pruebas-unitarias-pytest" title="Link to this heading">#</a></h3>
+<p>Se ejecutan aquí mismo; la prueba NumPy = CuPy se omite si CuPy no está instalado (en el PC con GPU debe correrse sin omisiones).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">subprocess</span>
+<span class="n">r</span> <span class="o">=</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">run</span><span class="p">([</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="s2">&quot;-m&quot;</span><span class="p">,</span> <span class="s2">&quot;pytest&quot;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">M2</span> <span class="o">/</span> <span class="s2">&quot;tests&quot;</span><span class="p">),</span> <span class="s2">&quot;-q&quot;</span><span class="p">,</span> <span class="s2">&quot;-p&quot;</span><span class="p">,</span> <span class="s2">&quot;no:cacheprovider&quot;</span><span class="p">],</span> <span class="n">capture_output</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">cwd</span><span class="o">=</span><span class="n">M2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">stdout</span><span class="p">[</span><span class="o">-</span><span class="mi">1500</span><span class="p">:])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Green">.........</span><span class=" -Color -Color-Yellow">s</span><span class=" -Color -Color-Green">.                                                              [100%]</span>
+<span class=" -Color -Color-Bold -Color-Bold-Green">10 passed</span>, <span class=" -Color -Color-Yellow">1 skipped</span><span class=" -Color -Color-Green"> in 1.61s</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ejemplo-minimo-con-miembros-propios-del-motor-de-vencer-xgb">
+<h3>Ejemplo mínimo con miembros propios del motor de <code class="docutils literal notranslate"><span class="pre">vencer_xgb</span></code><a class="headerlink" href="#ejemplo-minimo-con-miembros-propios-del-motor-de-vencer-xgb" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.datasets</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_classification</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">roc_auc_score</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.naive_bayes</span><span class="w"> </span><span class="kn">import</span> <span class="n">GaussianNB</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.neighbors</span><span class="w"> </span><span class="kn">import</span> <span class="n">KNeighborsClassifier</span>
+<span class="n">X</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">make_classification</span><span class="p">(</span><span class="mi">3000</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="n">n_informative</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">est</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;nb&quot;</span><span class="p">,</span> <span class="n">GaussianNB</span><span class="p">()),</span> <span class="p">(</span><span class="s2">&quot;knn25&quot;</span><span class="p">,</span> <span class="n">KNeighborsClassifier</span><span class="p">(</span><span class="mi">25</span><span class="p">)),</span> <span class="p">(</span><span class="s2">&quot;knn75&quot;</span><span class="p">,</span> <span class="n">KNeighborsClassifier</span><span class="p">(</span><span class="mi">75</span><span class="p">))]</span>
+<span class="n">m</span> <span class="o">=</span> <span class="n">om</span><span class="o">.</span><span class="n">StackingDesacuerdo</span><span class="p">(</span><span class="n">estimadores</span><span class="o">=</span><span class="n">est</span><span class="p">,</span> <span class="n">n_pliegues</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">lam_w</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">lam_g</span><span class="o">=</span><span class="mf">10.0</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">[:</span><span class="mi">2000</span><span class="p">],</span> <span class="n">y</span><span class="p">[:</span><span class="mi">2000</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;AUC prueba:&quot;</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">roc_auc_score</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="mi">2000</span><span class="p">:],</span> <span class="n">m</span><span class="o">.</span><span class="n">predict_proba</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="mi">2000</span><span class="p">:])[:,</span> <span class="mi">1</span><span class="p">]),</span> <span class="mi">4</span><span class="p">),</span> <span class="s2">&quot;| iteraciones IRLS:&quot;</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">n_iter_</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;pérdida penalizada por iteración (no creciente):&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">historial_perdida_</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>AUC prueba: 0.9682 | iteraciones IRLS: 7
+pérdida penalizada por iteración (no creciente): [553.96  525.1   516.971 509.491 508.735 508.65  508.648 508.648]
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="complejidad">
+<h2>4. Complejidad<a class="headerlink" href="#complejidad" title="Link to this heading">#</a></h2>
+<p><strong>Teórica</strong> (q variables de entrada; C_k(n) = coste de ajustar el miembro k con n filas):</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Paso</p></th>
+<th class="head"><p>Tiempo</p></th>
+<th class="head"><p>Memoria</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Cross-fitting de los miembros</p></td>
+<td><p>Σ_k J · C_k(n (J−1)/J), más la predicción OOF</p></td>
+<td><p>La de los miembros</p></td>
+</tr>
+<tr class="row-odd"><td><p>Estandarización y u(x)</p></td>
+<td><p>O(n M log M) (percentiles por fila)</p></td>
+<td><p>O(n M)</p></td>
+</tr>
+<tr class="row-even"><td><p>Una iteración de IRLS</p></td>
+<td><p><strong>O(n p² + p³)</strong>: Dᵀ W D cuesta n p²; resolver el sistema p×p cuesta p³</p></td>
+<td><p>O(n p + p²)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ajuste del meta-aprendiz</p></td>
+<td><p>O(T (n p² + p³)), con T iteraciones</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p>Inferencia</p></td>
+<td><p>O(Σ_k J · I_k(n) + n M log M + n p)</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Para M = 24, p = 100: una iteración cuesta ≈ 2,5·10⁹ operaciones con n = 246 005.</p>
+<p><strong>Medida</strong> (<code class="docutils literal notranslate"><span class="pre">experiments/b_complejidad.py</span></code>, CPU de 1 hilo, NumPy, sobre los márgenes OOF de Home Credit, λ_w = 1, λ_Γ = 10). Detalle en <code class="docutils literal notranslate"><span class="pre">resultados/b_complejidad.csv</span></code> y figura en <code class="docutils literal notranslate"><span class="pre">figuras/b_complejidad.png</span></code>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>M</p></th>
+<th class="head"><p>p</p></th>
+<th class="head"><p>n = 24 600</p></th>
+<th class="head"><p>61 501</p></th>
+<th class="head"><p>123 002</p></th>
+<th class="head"><p>246 005</p></th>
+<th class="head"><p>Exponente en n (R²)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>6</p></td>
+<td><p>28</p></td>
+<td><p>0,08 s</p></td>
+<td><p>0,21 s</p></td>
+<td><p>0,44 s</p></td>
+<td><p>0,91 s</p></td>
+<td><p>1,064 (0,9999)</p></td>
+</tr>
+<tr class="row-odd"><td><p>12</p></td>
+<td><p>52</p></td>
+<td><p>0,15 s</p></td>
+<td><p>0,40 s</p></td>
+<td><p>0,83 s</p></td>
+<td><p>1,80 s</p></td>
+<td><p>1,078 (0,9998)</p></td>
+</tr>
+<tr class="row-even"><td><p>24</p></td>
+<td><p>100</p></td>
+<td><p>0,34 s</p></td>
+<td><p>0,87 s</p></td>
+<td><p>1,79 s</p></td>
+<td><p>3,77 s</p></td>
+<td><p>1,048 (0,9999)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Lectura de las mediciones:</strong></p>
+<ul class="simple">
+<li><p><strong>El tiempo crece linealmente con n</strong>, como predice O(n p²) con p fijo.</p></li>
+<li><p>El IRLS converge en <strong>3 iteraciones</strong> desde el arranque en el stacking lineal: T es pequeño y casi constante.</p></li>
+<li><p>En p, el exponente medido del tiempo por iteración es <strong>1,11</strong>, no 2:</p>
+<ul>
+<li><p>con p ≤ 100, el producto Dᵀ W D lo hace BLAS de forma muy eficiente;</p></li>
+<li><p>el coste lo dominan la construcción de D y de u(x), que son lineales en p;</p></li>
+<li><p>el término n p² domina solo para p mucho mayor.</p></li>
+</ul>
+</li>
+<li><p>La inferencia del meta-aprendiz es lineal en n (0,96 s para 246 mil filas). En la práctica, el coste total lo dominan los miembros.</p></li>
+</ul>
+</section>
+<section id="limitacion-que-ataca-la-regla-y-evidencia-honesta">
+<h2>5. Limitación que ataca la regla y evidencia honesta<a class="headerlink" href="#limitacion-que-ataca-la-regla-y-evidencia-honesta" title="Link to this heading">#</a></h2>
+<p><strong>La limitación.</strong> El stacking lineal usa los mismos pesos w_k para todos los clientes. Cuando la biblioteca discrepa en un cliente, la información de <strong>qué tan de acuerdo están los miembros</strong> no entra en la combinación. El #2 la incorpora haciendo que w_k(x) dependa de ũ(x).</p>
+<p><strong>La evidencia.</strong></p>
+<ul class="simple">
+<li><p>En Home Credit la limitación es <strong>pequeña</strong>. Con el arnés de <code class="docutils literal notranslate"><span class="pre">derivados_bstacking</span></code>, el #2 empata con el stacking lineal: ΔAUC de prueba = +0,00003, IC BCa [−0,00018; +0,00022], p de Holm = 1.</p></li>
+<li><p>La reproducción con la clase nueva, sin fuga en la estandarización, está en <code class="docutils literal notranslate"><span class="pre">resultados/hc/</span></code> (fase D).</p></li>
+<li><p><strong>Causa probable:</strong></p>
+<ul>
+<li><p>Los 24 márgenes de HC están muy correlacionados: son 20 familias de boosting sobre las mismas 787 variables.</p></li>
+<li><p>Además, n = 246 mil filas permite estimar bien los pesos globales.</p></li>
+<li><p>Γ casi no encuentra varianza que explicar, y Optuna elige λ_Γ grandes (de 10² a 7·10³ en los pliegues).</p></li>
+</ul>
+</li>
+<li><p>En los conjuntos adicionales la ablación A4 frente a A2 dice si cambia con bibliotecas y tamaños distintos. Los resultados están en <code class="docutils literal notranslate"><span class="pre">RESUMEN.md</span></code> y en <code class="docutils literal notranslate"><span class="pre">book/07_evaluacion_ampliada.ipynb</span></code>.</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">display</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="s2">&quot;b_complejidad.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+<span class="n">img</span><span class="p">(</span><span class="s2">&quot;b_complejidad.png&quot;</span><span class="p">,</span> <span class="mi">760</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>M</th>
+      <th>p</th>
+      <th>fraccion</th>
+      <th>n</th>
+      <th>t_fit_s</th>
+      <th>t_inf_s</th>
+      <th>iteraciones</th>
+      <th>t_por_iter_s</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>6</td>
+      <td>28</td>
+      <td>0.10</td>
+      <td>24600</td>
+      <td>0.0788</td>
+      <td>0.0178</td>
+      <td>3</td>
+      <td>0.0263</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>6</td>
+      <td>28</td>
+      <td>0.25</td>
+      <td>61501</td>
+      <td>0.2144</td>
+      <td>0.0541</td>
+      <td>3</td>
+      <td>0.0715</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>6</td>
+      <td>28</td>
+      <td>0.50</td>
+      <td>123002</td>
+      <td>0.4439</td>
+      <td>0.1156</td>
+      <td>3</td>
+      <td>0.1480</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>6</td>
+      <td>28</td>
+      <td>1.00</td>
+      <td>246005</td>
+      <td>0.9133</td>
+      <td>0.2453</td>
+      <td>3</td>
+      <td>0.3044</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>12</td>
+      <td>52</td>
+      <td>0.10</td>
+      <td>24600</td>
+      <td>0.1485</td>
+      <td>0.0405</td>
+      <td>3</td>
+      <td>0.0495</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>12</td>
+      <td>52</td>
+      <td>0.25</td>
+      <td>61501</td>
+      <td>0.4046</td>
+      <td>0.1115</td>
+      <td>3</td>
+      <td>0.1349</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>12</td>
+      <td>52</td>
+      <td>0.50</td>
+      <td>123002</td>
+      <td>0.8265</td>
+      <td>0.2306</td>
+      <td>3</td>
+      <td>0.2755</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>12</td>
+      <td>52</td>
+      <td>1.00</td>
+      <td>246005</td>
+      <td>1.7982</td>
+      <td>0.5329</td>
+      <td>3</td>
+      <td>0.5994</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>24</td>
+      <td>100</td>
+      <td>0.10</td>
+      <td>24600</td>
+      <td>0.3360</td>
+      <td>0.0824</td>
+      <td>3</td>
+      <td>0.1120</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>24</td>
+      <td>100</td>
+      <td>0.25</td>
+      <td>61501</td>
+      <td>0.8745</td>
+      <td>0.2191</td>
+      <td>3</td>
+      <td>0.2915</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>24</td>
+      <td>100</td>
+      <td>0.50</td>
+      <td>123002</td>
+      <td>1.7865</td>
+      <td>0.4839</td>
+      <td>3</td>
+      <td>0.5955</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>24</td>
+      <td>100</td>
+      <td>1.00</td>
+      <td>246005</td>
+      <td>3.7663</td>
+      <td>0.9607</td>
+      <td>3</td>
+      <td>1.2554</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><a class="reference internal image-reference" href="_images/e45be3b260c49a505dad68b2c0be3c5259338a3a6512eb95c4ba33fa04867486.png"><img alt="_images/e45be3b260c49a505dad68b2c0be3c5259338a3a6512eb95c4ba33fa04867486.png" src="_images/e45be3b260c49a505dad68b2c0be3c5259338a3a6512eb95c4ba33fa04867486.png" style="width: 760px;" />
+</a>
+</div>
+</div>
+</section>
+<section id="ablacion-en-home-credit-a0a4">
+<h2>Ablación en Home Credit (A0–A4)<a class="headerlink" href="#ablacion-en-home-credit-a0a4" title="Link to this heading">#</a></h2>
+<p>Mismas 4 pruebas que contra los benchmarks; Holm sobre las 12 comparaciones confirmatorias (A4 frente a A0, A1 y A2). A3 es exploratoria.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">T</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="s2">&quot;hc&quot;</span> <span class="o">/</span> <span class="s2">&quot;tabla_resumen_hc.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;clave&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">T</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="n">k</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">&quot;m2&quot;</span><span class="p">,</span><span class="s2">&quot;A3&quot;</span><span class="p">,</span><span class="s2">&quot;A2&quot;</span><span class="p">,</span><span class="s2">&quot;A1&quot;</span><span class="p">,</span><span class="s2">&quot;A0&quot;</span><span class="p">]</span> <span class="k">if</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">T</span><span class="o">.</span><span class="n">index</span><span class="p">],</span> <span class="p">[</span><span class="s2">&quot;modelo&quot;</span><span class="p">,</span><span class="s2">&quot;auc_media&quot;</span><span class="p">,</span><span class="s2">&quot;auc_desv&quot;</span><span class="p">,</span><span class="s2">&quot;auc_prueba&quot;</span><span class="p">,</span><span class="s2">&quot;trials&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+<span class="n">A</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">R</span> <span class="o">/</span> <span class="s2">&quot;hc&quot;</span> <span class="o">/</span> <span class="s2">&quot;tabla_ablacion_hc.csv&quot;</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">A</span><span class="p">[[</span><span class="s2">&quot;comparacion&quot;</span><span class="p">,</span><span class="s2">&quot;prueba&quot;</span><span class="p">,</span><span class="s2">&quot;estadistico&quot;</span><span class="p">,</span><span class="s2">&quot;p_crudo&quot;</span><span class="p">,</span><span class="s2">&quot;p_holm&quot;</span><span class="p">,</span><span class="s2">&quot;efecto&quot;</span><span class="p">,</span><span class="s2">&quot;conclusion&quot;</span><span class="p">]])</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">leer</span><span class="p">(</span><span class="s2">&quot;hc/analisis_hc.json&quot;</span><span class="p">)</span>
+<span class="n">g</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;ablaciones&quot;</span><span class="p">][</span><span class="s2">&quot;A2&quot;</span><span class="p">]</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;**Lectura.** El aporte de Γ (A4 frente al stacking lineal A2) en Home Credit es ΔAUC media = </span><span class="si">{</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;dif_media&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2"> y ΔAUC de prueba = </span><span class="si">{</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;dif_test&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">, con IC BCa [</span><span class="si">{</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;bca&#39;</span><span class="p">][</span><span class="s1">&#39;lo&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">; </span><span class="si">{</span><span class="n">g</span><span class="p">[</span><span class="s1">&#39;bca&#39;</span><span class="p">][</span><span class="s1">&#39;hi&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">+.5f</span><span class="si">}</span><span class="s2">]: </span><span class="si">{</span><span class="s1">&#39;aporte demostrado&#39;</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;aporte_gamma_demostrado_hc&#39;</span><span class="p">]</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">&#39;no hay aporte significativo&#39;</span><span class="si">}</span><span class="s2">. Frente a A0 y A1 (reglas estándar sin ajuste), el #2 gana con claridad: la ventaja viene de aprender pesos por miembro, no de que dependan del desacuerdo.&quot;</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>modelo</th>
+      <th>auc_media</th>
+      <th>auc_desv</th>
+      <th>auc_prueba</th>
+      <th>trials</th>
+    </tr>
+    <tr>
+      <th>clave</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>m2</th>
+      <td>#2 StackingDesacuerdo (A4)</td>
+      <td>0.79159</td>
+      <td>0.00442</td>
+      <td>0.79459</td>
+      <td>620</td>
+    </tr>
+    <tr>
+      <th>A3</th>
+      <td>A3 #2 sin cᵀu</td>
+      <td>0.79149</td>
+      <td>0.00428</td>
+      <td>0.79458</td>
+      <td>620</td>
+    </tr>
+    <tr>
+      <th>A2</th>
+      <td>A2 stacking lineal</td>
+      <td>0.79154</td>
+      <td>0.00423</td>
+      <td>0.79450</td>
+      <td>620</td>
+    </tr>
+    <tr>
+      <th>A1</th>
+      <td>A1 pesos por AUC global</td>
+      <td>0.78918</td>
+      <td>0.00432</td>
+      <td>0.79094</td>
+      <td>400</td>
+    </tr>
+    <tr>
+      <th>A0</th>
+      <td>A0 promedio simple</td>
+      <td>0.78921</td>
+      <td>0.00432</td>
+      <td>0.79100</td>
+      <td>400</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>comparacion</th>
+      <th>prueba</th>
+      <th>estadistico</th>
+      <th>p_crudo</th>
+      <th>p_holm</th>
+      <th>efecto</th>
+      <th>conclusion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>A4 vs A0 promedio simple</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>8.938583</td>
+      <td>3.941906e-19</td>
+      <td>4.336097e-18</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.76</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>A4 vs A0 promedio simple</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>8.425363</td>
+      <td>3.596334e-17</td>
+      <td>3.236701e-16</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.76</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>A4 vs A0 promedio simple</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>8.043741</td>
+      <td>2.119067e-05</td>
+      <td>1.621993e-04</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.76</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>A4 vs A0 promedio simple</td>
+      <td>Wilcoxon pareado</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.171875e-02</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.76</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>A4 vs A1 pesos por AUC global</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>9.001851</td>
+      <td>2.219429e-19</td>
+      <td>2.663315e-18</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.79</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>A4 vs A1 pesos por AUC global</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>8.482220</td>
+      <td>2.209367e-17</td>
+      <td>2.209367e-16</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.79</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>A4 vs A1 pesos por AUC global</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>8.088261</td>
+      <td>2.027491e-05</td>
+      <td>1.621993e-04</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.79</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>A4 vs A1 pesos por AUC global</td>
+      <td>Wilcoxon pareado</td>
+      <td>0.000000</td>
+      <td>1.953125e-03</td>
+      <td>1.171875e-02</td>
+      <td>δ Cliff = +0.400; d Cohen = +4.79</td>
+      <td>Rechaza H0 a favor de A4</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>A4 vs A2 stacking lineal</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>-0.140880</td>
+      <td>8.879644e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.040; d Cohen = +0.15</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>A4 vs A2 stacking lineal</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>0.885495</td>
+      <td>3.758897e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.040; d Cohen = +0.15</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>A4 vs A2 stacking lineal</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>0.260827</td>
+      <td>8.000962e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.040; d Cohen = +0.15</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>A4 vs A2 stacking lineal</td>
+      <td>Wilcoxon pareado</td>
+      <td>20.000000</td>
+      <td>4.921875e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.040; d Cohen = +0.15</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>A4 vs A3 #2 sin cᵀu (exploratoria)</td>
+      <td>DeLong (OOF, rep. 0)</td>
+      <td>-0.156198</td>
+      <td>8.758769e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.060; d Cohen = +0.52</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>A4 vs A3 #2 sin cᵀu (exploratoria)</td>
+      <td>DeLong (prueba 20 %)</td>
+      <td>0.094555</td>
+      <td>9.246682e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.060; d Cohen = +0.52</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>A4 vs A3 #2 sin cᵀu (exploratoria)</td>
+      <td>t corregida de Nadeau–Bengio</td>
+      <td>0.884343</td>
+      <td>3.995191e-01</td>
+      <td>1.000000e+00</td>
+      <td>δ Cliff = +0.060; d Cohen = +0.52</td>
+      <td>No rechaza H0</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>A4 vs A3 #2 sin cᵀu (exploratoria)</td>
+      <td>Wilcoxon pareado</td>
+      <td>12.000000</td>
+      <td>1.308594e-01</td>
+      <td>5.234375e-01</td>
+      <td>δ Cliff = +0.060; d Cohen = +0.52</td>
+      <td>No rechaza H0</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><p><strong>Lectura.</strong> El aporte de Γ (A4 frente al stacking lineal A2) en Home Credit es ΔAUC media = +0.00005 y ΔAUC de prueba = +0.00009, con IC BCa [-0.00011; +0.00028]: no hay aporte significativo. Frente a A0 y A1 (reglas estándar sin ajuste), el #2 gana con claridad: la ventaja viene de aprender pesos por miembro, no de que dependan del desacuerdo.</p>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="04_literatura.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">4. Revisión de literatura y declaración de novedad (modelo #2)</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="06_validacion.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">6. Protocolo y validación estadística del #2 en Home Credit</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#formulacion">1. Formulación</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#notacion">Notación</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modelo">Modelo</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#perdida">Pérdida</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#supuestos">Supuestos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#propiedad-demostrada-convexidad-estricta-minimizador-unico-y-convergencia">2. Propiedad demostrada: convexidad estricta, minimizador único y convergencia</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pseudocodigo-formal">3. Pseudocódigo formal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementacion-la-clase-stackingdesacuerdo">Implementación: la clase <code class="docutils literal notranslate"><span class="pre">StackingDesacuerdo</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pruebas-unitarias-pytest">Pruebas unitarias (pytest)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ejemplo-minimo-con-miembros-propios-del-motor-de-vencer-xgb">Ejemplo mínimo con miembros propios del motor de <code class="docutils literal notranslate"><span class="pre">vencer_xgb</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#complejidad">4. Complejidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#limitacion-que-ataca-la-regla-y-evidencia-honesta">5. Limitación que ataca la regla y evidencia honesta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ablacion-en-home-credit-a0a4">Ablación en Home Credit (A0–A4)</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

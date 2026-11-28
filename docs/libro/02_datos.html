@@ -1,0 +1,1275 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>2. Datos: ETL, EDA y auditoría de fuga &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '02_datos';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="3. Modelos benchmark" href="03_benchmarks.html" />
+    <link rel="prev" title="1. Trazabilidad de correcciones" href="01_correcciones.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/02_datos.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>2. Datos: ETL, EDA y auditoría de fuga</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-los-datos">2.1 Declaración de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#etl-en-una-pagina">2.2 ETL en una página</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-exploratorio">2.3 Análisis exploratorio</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-respuesta">2.3.1 Variable respuesta</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#faltantes">2.3.2 Faltantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#poder-discriminante-univariado">2.3.3 Poder discriminante univariado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#incumplimiento-por-edad-y-tipo-de-credito">2.3.4 Incumplimiento por edad y tipo de crédito</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#auditoria-de-fuga-de-informacion">2.4 Auditoría de fuga de información</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="datos-etl-eda-y-auditoria-de-fuga">
+<h1>2. Datos: ETL, EDA y auditoría de fuga<a class="headerlink" href="#datos-etl-eda-y-auditoria-de-fuga" title="Link to this heading">#</a></h1>
+<p>Este capítulo describe de dónde vienen los datos, cómo se construyó el conjunto de modelado, qué muestran las variables más importantes
+y, sobre todo, documenta la auditoría de fuga de información que pide la guía antes de congelar los resultados. El ETL completo y el EDA
+detallado del entregable 3 están en el cuaderno <code class="docutils literal notranslate"><span class="pre">01_datos_y_linea_base.ipynb</span></code>; aquí se resume lo necesario y se agregan las variables
+nuevas del Entregable 4 (enmienda E1 del protocolo).</p>
+<p>Todo el cuaderno lee los archivos ya construidos en <code class="docutils literal notranslate"><span class="pre">datos/</span></code> y corre en pocos minutos.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">rankdata</span>
+
+<span class="n">RAIZ</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span>                       <span class="c1"># raiz del repositorio (sin rutas absolutas)</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;datos&quot;</span> <span class="o">/</span> <span class="s2">&quot;meta.json&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">(),</span> <span class="s2">&quot;Ejecute este cuaderno desde la raiz del repositorio&quot;</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">RAIZ</span><span class="p">))</span>
+<span class="n">SEMILLA</span> <span class="o">=</span> <span class="mi">42</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">rcParams</span><span class="o">.</span><span class="n">update</span><span class="p">({</span><span class="s2">&quot;figure.dpi&quot;</span><span class="p">:</span> <span class="mi">110</span><span class="p">,</span> <span class="s2">&quot;axes.grid&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;grid.alpha&quot;</span><span class="p">:</span> <span class="mf">0.3</span><span class="p">})</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">auc_rapido</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">s</span><span class="p">):</span>
+    <span class="c1"># AUC-ROC por la formula de Mann-Whitney (con empates promediados).</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="nb">bool</span><span class="p">)</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">rankdata</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
+    <span class="n">n1</span><span class="p">,</span> <span class="n">n0</span> <span class="o">=</span> <span class="n">y</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="p">(</span><span class="o">~</span><span class="n">y</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="n">y</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">-</span> <span class="n">n1</span> <span class="o">*</span> <span class="p">(</span><span class="n">n1</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">n1</span> <span class="o">*</span> <span class="n">n0</span><span class="p">)</span>
+
+
+<span class="n">meta</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">((</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;datos&quot;</span> <span class="o">/</span> <span class="s2">&quot;meta.json&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span>
+<span class="n">cuanti</span><span class="p">,</span> <span class="n">cuali</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;cuantitativas&quot;</span><span class="p">],</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;cualitativas&quot;</span><span class="p">]</span>
+<span class="n">catalogo</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;evidencia_ingenieria_variables&quot;</span> <span class="o">/</span> <span class="s2">&quot;catalogo_variables.csv&quot;</span><span class="p">)</span>
+<span class="n">comunes</span> <span class="o">=</span> <span class="n">catalogo</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">catalogo</span><span class="p">[</span><span class="s2">&quot;en_enmienda_E2_comunes_todos&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;si&quot;</span><span class="p">,</span> <span class="s2">&quot;variable&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">src</span><span class="w"> </span><span class="kn">import</span> <span class="n">datos</span>
+<span class="n">conj</span> <span class="o">=</span> <span class="n">datos</span><span class="o">.</span><span class="n">cargar_traspaso</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;datos&quot;</span><span class="p">)</span>        <span class="c1"># mismos tipos que usan todos los experimentos</span>
+<span class="n">dev</span><span class="p">,</span> <span class="n">te</span><span class="p">,</span> <span class="n">y_dev</span><span class="p">,</span> <span class="n">y_te</span> <span class="o">=</span> <span class="n">conj</span><span class="o">.</span><span class="n">X_dev</span><span class="p">,</span> <span class="n">conj</span><span class="o">.</span><span class="n">X_te</span><span class="p">,</span> <span class="n">conj</span><span class="o">.</span><span class="n">y_dev</span><span class="p">,</span> <span class="n">conj</span><span class="o">.</span><span class="n">y_te</span>
+<span class="n">iv</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;datos&quot;</span> <span class="o">/</span> <span class="s2">&quot;variables_iv.parquet&quot;</span><span class="p">)</span>   <span class="c1"># indice = fila de application_train</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Desarrollo: </span><span class="si">{</span><span class="n">dev</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> filas | prueba: </span><span class="si">{</span><span class="n">te</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> | entradas del E3: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">cuanti</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">cuali</span><span class="p">)</span><span class="si">}</span><span class="s2"> &quot;</span>
+      <span class="sa">f</span><span class="s2">&quot;(</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">cuanti</span><span class="p">)</span><span class="si">}</span><span class="s2"> numericas, </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">cuali</span><span class="p">)</span><span class="si">}</span><span class="s2"> categoricas) | variables nuevas: </span><span class="si">{</span><span class="n">iv</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> guardadas + 1 de vecindario (se calcula dentro del modelo) = 83 &quot;</span>
+      <span class="sa">f</span><span class="s2">&quot;| comunes a los 10 modelos: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">comunes</span><span class="p">)</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">cuanti</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">cuali</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">comunes</span><span class="p">)</span><span class="si">}</span><span class="s2"> entradas&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Desarrollo: 246,008 filas | prueba: 61,503 | entradas del E3: 483 (467 numericas, 16 categoricas) | variables nuevas: 82 guardadas + 1 de vecindario (se calcula dentro del modelo) = 83 | comunes a los 10 modelos: 45 -&gt; 528 entradas
+</pre></div>
+</div>
+</div>
+</div>
+<section id="declaracion-de-los-datos">
+<h2>2.1 Declaración de los datos<a class="headerlink" href="#declaracion-de-los-datos" title="Link to this heading">#</a></h2>
+<p>Los datos son los de la competencia <em>Home Credit Default Risk</em> <span class="bibtex-citation" id="id1">[<a class="reference internal" href="10_reproducibilidad.html#id39" title="Anna Montoya, Inversion, KirillOdintsov, and Martin Kotek. Home credit default risk. Competencia de Kaggle, 2018.">Montoya <em>et al.</em>, 2018</a>]</span>. Siguiendo la idea de las <em>datasheets for
+datasets</em> <span class="bibtex-citation" id="id2">[<a class="reference internal" href="10_reproducibilidad.html#id40" title="Timnit Gebru, Jamie Morgenstern, Briana Vecchione, Jennifer Wortman Vaughan, Hanna Wallach, Hal Daumé III, and Kate Crawford. Datasheets for datasets. Communications of the ACM, 2021.">Gebru <em>et al.</em>, 2021</a>]</span>, la tabla 2.1 resume procedencia, licencia, unidad de análisis y sesgos conocidos.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">declaracion</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+    <span class="p">(</span><span class="s2">&quot;Fuente&quot;</span><span class="p">,</span> <span class="s2">&quot;Competencia Kaggle &#39;Home Credit Default Risk&#39; (2018), publicada por Home Credit Group.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Licencia / uso&quot;</span><span class="p">,</span> <span class="s2">&quot;Reglas de la competencia de Kaggle: uso para la competencia y fines academicos/no comerciales; no se redistribuyen los datos (no estan en GitHub).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Unidad de analisis&quot;</span><span class="p">,</span> <span class="s2">&quot;Una solicitud de credito (fila de application_train, identificada por SK_ID_CURR / FILA).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Respuesta&quot;</span><span class="p">,</span> <span class="s2">&quot;TARGET = 1 si el cliente tuvo dificultades de pago (algun atraso de mas de X dias en las primeras cuotas, definicion de Home Credit).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Tablas usadas&quot;</span><span class="p">,</span> <span class="s2">&quot;application_train; agregados de bureau, previous_application, installments_payments, POS_CASH_balance; credit_card_balance solo en las variables nuevas del E4.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Tamano&quot;</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;307,511 solicitudes; desarrollo </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">dev</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> (80 %), prueba </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">te</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> (20 %), particion estratificada con semilla </span><span class="si">{</span><span class="n">SEMILLA</span><span class="si">}</span><span class="s2">.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Prevalencia&quot;</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">y_dev</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.2%</span><span class="si">}</span><span class="s2"> en desarrollo y </span><span class="si">{</span><span class="n">y_te</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.2%</span><span class="si">}</span><span class="s2"> en prueba.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Sesgo de seleccion&quot;</span><span class="p">,</span> <span class="s2">&quot;Solo hay solicitudes de clientes que Home Credit atendio; no hay informacion de los rechazados (reject inference). El modelo aprende sobre esa poblacion.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Variables sensibles&quot;</span><span class="p">,</span> <span class="s2">&quot;CODE_GENDER y la edad (DAYS_BIRTH) estan entre las entradas desde el E3. No se usan como eje de analisis de errores (decision etica del equipo) y su uso en un sistema real exigiria revision legal y de equidad.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Periodo y geografia&quot;</span><span class="p">,</span> <span class="s2">&quot;No hay fecha de la solicitud; las variables DAYS_* son relativas a la solicitud. Clientes de Home Credit (principalmente Europa del Este y Asia).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Faltantes&quot;</span><span class="p">,</span> <span class="s2">&quot;Muchos: las variables de vivienda (*_AVG, *_MODE, *_MEDI) y EXT_SOURCE_1 superan el 50 %.&quot;</span><span class="p">),</span>
+<span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;aspecto&quot;</span><span class="p">,</span> <span class="s2">&quot;descripcion&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;aspecto&quot;</span><span class="p">)</span>
+<span class="n">declaracion</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>descripcion</th>
+    </tr>
+    <tr>
+      <th>aspecto</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Fuente</th>
+      <td>Competencia Kaggle 'Home Credit Default Risk' ...</td>
+    </tr>
+    <tr>
+      <th>Licencia / uso</th>
+      <td>Reglas de la competencia de Kaggle: uso para l...</td>
+    </tr>
+    <tr>
+      <th>Unidad de analisis</th>
+      <td>Una solicitud de credito (fila de application_...</td>
+    </tr>
+    <tr>
+      <th>Respuesta</th>
+      <td>TARGET = 1 si el cliente tuvo dificultades de ...</td>
+    </tr>
+    <tr>
+      <th>Tablas usadas</th>
+      <td>application_train; agregados de bureau, previo...</td>
+    </tr>
+    <tr>
+      <th>Tamano</th>
+      <td>307,511 solicitudes; desarrollo 246,008 (80 %)...</td>
+    </tr>
+    <tr>
+      <th>Prevalencia</th>
+      <td>8.07% en desarrollo y 8.07% en prueba.</td>
+    </tr>
+    <tr>
+      <th>Sesgo de seleccion</th>
+      <td>Solo hay solicitudes de clientes que Home Cred...</td>
+    </tr>
+    <tr>
+      <th>Variables sensibles</th>
+      <td>CODE_GENDER y la edad (DAYS_BIRTH) estan entre...</td>
+    </tr>
+    <tr>
+      <th>Periodo y geografia</th>
+      <td>No hay fecha de la solicitud; las variables DA...</td>
+    </tr>
+    <tr>
+      <th>Faltantes</th>
+      <td>Muchos: las variables de vivienda (*_AVG, *_MO...</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="etl-en-una-pagina">
+<h2>2.2 ETL en una página<a class="headerlink" href="#etl-en-una-pagina" title="Link to this heading">#</a></h2>
+<p>El ETL del E3 (cap. <code class="docutils literal notranslate"><span class="pre">01_datos_y_linea_base</span></code>) une <code class="docutils literal notranslate"><span class="pre">application_train</span></code> con agregados por cliente de las tablas de historial, filtra variables
+por cobertura y variabilidad y deja 483 entradas (467 numéricas y 16 categóricas). La partición desarrollo/prueba se hizo una sola vez y
+la prueba no se tocó para ninguna decisión. En el E4 se agregaron 83 variables (<code class="docutils literal notranslate"><span class="pre">datos/variables_iv.parquet</span></code>, misma fila de
+<code class="docutils literal notranslate"><span class="pre">application_train</span></code>), declaradas en la enmienda E1 del protocolo antes de ver resultados. De ellas, 45 las reciben <strong>los 10 modelos</strong>
+(enmienda E3, igualdad de condiciones); las otras 38 son cocientes hechos a mano o la tasa de mora de los vecinos, que se excluyeron de la
+comparación en igualdad porque ELAR-R construye sus propios log-cocientes y su vecindario dentro del modelo.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tabla 2.2: variables nuevas del E4 por grupo y por si entran a la comparacion en igualdad</span>
+<span class="n">t</span> <span class="o">=</span> <span class="p">(</span><span class="n">catalogo</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">comun</span><span class="o">=</span><span class="n">catalogo</span><span class="p">[</span><span class="s2">&quot;en_enmienda_E2_comunes_todos&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s2">&quot;si&quot;</span><span class="p">))</span>
+     <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">&quot;grupo&quot;</span><span class="p">,</span> <span class="s2">&quot;tabla_origen&quot;</span><span class="p">])</span>
+     <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;variable&quot;</span><span class="p">,</span> <span class="s2">&quot;size&quot;</span><span class="p">),</span> <span class="n">comunes_a_los_10</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;comun&quot;</span><span class="p">,</span> <span class="s2">&quot;sum&quot;</span><span class="p">),</span>
+          <span class="n">auc_univariado_max</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;auc_univariado_desarrollo&quot;</span><span class="p">,</span> <span class="s2">&quot;max&quot;</span><span class="p">)))</span>
+<span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="s2">&quot;Total&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">),</span> <span class="p">:]</span> <span class="o">=</span> <span class="p">[</span><span class="n">t</span><span class="p">[</span><span class="s2">&quot;variables&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="n">t</span><span class="p">[</span><span class="s2">&quot;comunes_a_los_10&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="n">t</span><span class="p">[</span><span class="s2">&quot;auc_univariado_max&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">()]</span>
+<span class="n">t</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th></th>
+      <th>variables</th>
+      <th>comunes_a_los_10</th>
+      <th>auc_univariado_max</th>
+    </tr>
+    <tr>
+      <th>grupo</th>
+      <th>tabla_origen</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>A Solicitud</th>
+      <th>application_train</th>
+      <td>21.0</td>
+      <td>6.0</td>
+      <td>0.7385</td>
+    </tr>
+    <tr>
+      <th>B Buró</th>
+      <th>bureau</th>
+      <td>6.0</td>
+      <td>4.0</td>
+      <td>0.5917</td>
+    </tr>
+    <tr>
+      <th>C Solicitudes previas</th>
+      <th>previous_application</th>
+      <td>19.0</td>
+      <td>11.0</td>
+      <td>0.5707</td>
+    </tr>
+    <tr>
+      <th>D Cuotas</th>
+      <th>installments_payments</th>
+      <td>19.0</td>
+      <td>13.0</td>
+      <td>0.5778</td>
+    </tr>
+    <tr>
+      <th>E POS</th>
+      <th>POS_CASH_balance</th>
+      <td>4.0</td>
+      <td>4.0</td>
+      <td>0.5213</td>
+    </tr>
+    <tr>
+      <th>F Tarjeta de crédito</th>
+      <th>credit_card_balance (excluida en el E2)</th>
+      <td>13.0</td>
+      <td>7.0</td>
+      <td>0.6511</td>
+    </tr>
+    <tr>
+      <th>G Vecindario (supervisada)</th>
+      <th>application_train + TARGET</th>
+      <td>1.0</td>
+      <td>0.0</td>
+      <td>0.7185</td>
+    </tr>
+    <tr>
+      <th>Total</th>
+      <th></th>
+      <td>83.0</td>
+      <td>45.0</td>
+      <td>0.7385</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 2.2.</strong> El grupo A recupera variables de la solicitud que el embudo del E3 había descartado por cobertura,
+entre ellas <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_1</span></code> y <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_3</span></code>, que por sí solas tienen AUC de 0.67–0.68 sobre sus valores observados. El grupo F usa <code class="docutils literal notranslate"><span class="pre">credit_card_balance</span></code>, que el E3
+no usó. Las variables con AUC univariado más alto (productos y medias de las EXT_SOURCE, vecindario) son justamente las que quedaron fuera
+de la comparación en igualdad, por ser combinaciones hechas a mano o supervisadas.</p>
+</section>
+<section id="analisis-exploratorio">
+<h2>2.3 Análisis exploratorio<a class="headerlink" href="#analisis-exploratorio" title="Link to this heading">#</a></h2>
+<section id="variable-respuesta">
+<h3>2.3.1 Variable respuesta<a class="headerlink" href="#variable-respuesta" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">3.6</span><span class="p">))</span>
+<span class="n">tasas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">&quot;Desarrollo&quot;</span><span class="p">:</span> <span class="n">y_dev</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="s2">&quot;Prueba&quot;</span><span class="p">:</span> <span class="n">y_te</span><span class="o">.</span><span class="n">mean</span><span class="p">()})</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">tasas</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">tasas</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;#4C72B0&quot;</span><span class="p">,</span> <span class="s2">&quot;#DD8452&quot;</span><span class="p">])</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">tasas</span><span class="o">.</span><span class="n">values</span><span class="p">):</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">v</span> <span class="o">+</span> <span class="mf">0.15</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> %&quot;</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Figura 2.1a. Tasa de incumplimiento por particion&quot;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;Clientes con TARGET = 1 (%)&quot;</span><span class="p">,</span> <span class="n">ylim</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="n">conteo</span> <span class="o">=</span> <span class="n">y_dev</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bar</span><span class="p">([</span><span class="s2">&quot;Paga (0)&quot;</span><span class="p">,</span> <span class="s2">&quot;No paga (1)&quot;</span><span class="p">],</span> <span class="n">conteo</span><span class="o">.</span><span class="n">values</span> <span class="o">/</span> <span class="mi">1000</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;#55A868&quot;</span><span class="p">,</span> <span class="s2">&quot;#C44E52&quot;</span><span class="p">])</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Figura 2.1b. Clases en desarrollo&quot;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;Solicitudes (miles)&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/dfbe9e89a477b6d9dacd975a67a08d6d4da8c1c52686e48a168ec6b813508be3.png" src="_images/dfbe9e89a477b6d9dacd975a67a08d6d4da8c1c52686e48a168ec6b813508be3.png" />
+</div>
+</div>
+<p><strong>Lectura de la figura 2.1.</strong> Uno de cada 12.4 clientes incumple (8.07 %), y la tasa es la misma en desarrollo y prueba porque la
+partición se estratificó. El desbalance explica por qué la métrica principal es el AUC-ROC (no depende del umbral ni de la prevalencia)
+y por qué la exactitud no sirve: un modelo que dice siempre «paga» acierta el 91.9 %.</p>
+</section>
+<section id="faltantes">
+<h3>2.3.2 Faltantes<a class="headerlink" href="#faltantes" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X</span> <span class="o">=</span> <span class="n">dev</span><span class="p">[</span><span class="n">cuanti</span> <span class="o">+</span> <span class="n">cuali</span><span class="p">]</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">iv</span><span class="p">[</span><span class="n">comunes</span><span class="p">])</span>
+<span class="n">falt</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">3.6</span><span class="p">))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">falt</span><span class="o">.</span><span class="n">values</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#4C72B0&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="sa">f</span><span class="s2">&quot;Figura 2.2. Porcentaje de faltantes en las </span><span class="si">{</span><span class="n">X</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2"> entradas comunes (desarrollo)&quot;</span><span class="p">,</span>
+       <span class="n">xlabel</span><span class="o">=</span><span class="s2">&quot;Faltantes en la columna (%)&quot;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;Numero de columnas&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Columnas sin faltantes: </span><span class="si">{</span><span class="p">(</span><span class="n">falt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2"> | con mas del 50 %: </span><span class="si">{</span><span class="p">(</span><span class="n">falt</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Las 8 con mas faltantes:&quot;</span><span class="p">,</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">)&quot;</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">falt</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">()))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/cea3ddb880e8ad0d0d1b5d84bb0e4f8d70bdd21b8fa94932e55103e3ac1b4190.png" src="_images/cea3ddb880e8ad0d0d1b5d84bb0e4f8d70bdd21b8fa94932e55103e3ac1b4190.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Columnas sin faltantes: 48 | con mas del 50 %: 11
+Las 8 con mas faltantes: IV_TC_ULT_SALDO (72%), IV_TC_12M_DISPOSICIONES (72%), IV_TC_12M_DPD_MEDIO (72%), IV_TC_6M_DPD_MEDIO (72%), IV_TC_6M_DISPOSICIONES (72%), IV_TC_N_TARJETAS (72%), IV_TC_DPD_MAX (72%), FONDKAPREMONT_MODE (68%)
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Lectura de la figura 2.2.</strong> Casi todas las columnas tienen menos del 15 % de faltantes (el pico cerca del 5 % son agregados de
+historial de clientes sin ese historial). Solo 11 superan el 50 %: las de tarjeta de crédito (72 %, clientes sin tarjeta) y algunas de
+vivienda. No son errores, sino clientes sin ese producto o sin esa información. Por eso
+el preprocesamiento imputa con la mediana <strong>dentro de cada pliegue</strong> y los modelos de árboles reciben la información de que el dato falta.</p>
+</section>
+<section id="poder-discriminante-univariado">
+<h3>2.3.3 Poder discriminante univariado<a class="headerlink" href="#poder-discriminante-univariado" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># AUC univariado de cada entrada numerica (faltantes -&gt; mediana), en desarrollo. Se reporta max(AUC, 1 - AUC):</span>
+<span class="c1"># cuanto se aleja de 0.5 en cualquier direccion. Sirve tambien para la auditoria de fuga (sec. 2.4, F2).</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">y_dev</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<span class="n">num</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">X</span><span class="o">.</span><span class="n">columns</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">cuali</span> <span class="ow">and</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_numeric_dtype</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="n">c</span><span class="p">])]</span>
+<span class="n">auc_uni</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">num</span><span class="p">:</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float64</span><span class="p">)</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">v</span><span class="p">),</span> <span class="n">v</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nanmedian</span><span class="p">(</span><span class="n">v</span><span class="p">))</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">auc_rapido</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span>
+    <span class="n">auc_uni</span><span class="p">[</span><span class="n">c</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span>
+<span class="n">auc_uni</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">auc_uni</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">top</span> <span class="o">=</span> <span class="n">auc_uni</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">20</span><span class="p">)[::</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
+<span class="n">colores</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;#C44E52&quot;</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">comunes</span> <span class="k">else</span> <span class="s2">&quot;#4C72B0&quot;</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">top</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">top</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">colores</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Figura 2.3. Las 20 entradas con mayor AUC univariado (rojo = variable nueva del E4)&quot;</span><span class="p">,</span>
+       <span class="n">xlabel</span><span class="o">=</span><span class="s2">&quot;max(AUC, 1 - AUC) en desarrollo&quot;</span><span class="p">,</span> <span class="n">xlim</span><span class="o">=</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.68</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Entradas numericas evaluadas: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">auc_uni</span><span class="p">)</span><span class="si">}</span><span class="s2"> | AUC univariado maximo: </span><span class="si">{</span><span class="n">auc_uni</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">auc_uni</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auc_uni</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/40e54d6855ef50e21fa409ae98b5368aa00d2c6cc9b24067686954a109d730c2.png" src="_images/40e54d6855ef50e21fa409ae98b5368aa00d2c6cc9b24067686954a109d730c2.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Entradas numericas evaluadas: 509 | AUC univariado maximo: 0.6551 (EXT_SOURCE_2)
+EXT_SOURCE_2                      0.6551
+EXT_SOURCE_3                      0.6498
+BURO_DAYS_CREDIT_MEAN             0.5888
+BURO_DEUDA_REL_SUM                0.5848
+DAYS_BIRTH                        0.5843
+IV_EDAD_ANIOS                     0.5843
+EXT_SOURCE_1                      0.5825
+DAYS_EMPLOYED                     0.5790
+BURO_DAYS_CREDIT_UPDATE_MEAN      0.5767
+BURO_CREDIT_ACTIVE_Active_MEAN    0.5744
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Lectura de la figura 2.3.</strong> Los puntajes externos dominan: <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_2</span></code> y <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_3</span></code> son las únicas entradas por encima de
+0.60, y <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_3</span></code> solo entra en el E4. Les siguen la antigüedad y la deuda relativa en el buró, la edad, <code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_1</span></code> (que aquí
+pierde poder porque el 56 % de sus valores falta y se imputa con la mediana) y la antigüedad laboral. Ninguna variable por sí sola se acerca al AUC de los modelos (≈ 0.78): el poder predictivo está repartido, lo que
+favorece a modelos que combinan muchas variables con interacciones.</p>
+</section>
+<section id="incumplimiento-por-edad-y-tipo-de-credito">
+<h3>2.3.4 Incumplimiento por edad y tipo de crédito<a class="headerlink" href="#incumplimiento-por-edad-y-tipo-de-credito" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">tasa_ic</span><span class="p">(</span><span class="n">g</span><span class="p">):</span>
+    <span class="c1"># Tasa de incumplimiento con intervalo de Wilson al 95 %.</span>
+    <span class="n">n</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">),</span> <span class="n">g</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">k</span> <span class="o">/</span> <span class="n">n</span><span class="p">;</span> <span class="n">z</span> <span class="o">=</span> <span class="mf">1.96</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="p">(</span><span class="n">p</span> <span class="o">+</span> <span class="n">z</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">n</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">z</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="n">n</span><span class="p">)</span>
+    <span class="n">h</span> <span class="o">=</span> <span class="n">z</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">p</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span> <span class="o">+</span> <span class="n">z</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">4</span> <span class="o">*</span> <span class="n">n</span><span class="o">**</span><span class="mi">2</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">z</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="n">n</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">&quot;tasa&quot;</span><span class="p">:</span> <span class="n">c</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;err&quot;</span><span class="p">:</span> <span class="n">h</span> <span class="o">*</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;n&quot;</span><span class="p">:</span> <span class="n">n</span><span class="p">})</span>
+
+<span class="n">edad</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="n">dev</span><span class="p">[</span><span class="s2">&quot;DAYS_BIRTH&quot;</span><span class="p">]</span> <span class="o">/</span> <span class="mf">365.25</span><span class="p">)</span>
+<span class="n">tramos</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span><span class="n">edad</span><span class="p">,</span> <span class="p">[</span><span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">70</span><span class="p">],</span> <span class="n">right</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">labels</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;20-29&quot;</span><span class="p">,</span> <span class="s2">&quot;30-39&quot;</span><span class="p">,</span> <span class="s2">&quot;40-49&quot;</span><span class="p">,</span> <span class="s2">&quot;50-59&quot;</span><span class="p">,</span> <span class="s2">&quot;60+&quot;</span><span class="p">])</span>
+<span class="n">por_edad</span> <span class="o">=</span> <span class="n">y_dev</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">tramos</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">tasa_ic</span><span class="p">)</span><span class="o">.</span><span class="n">unstack</span><span class="p">()</span>
+<span class="n">por_contrato</span> <span class="o">=</span> <span class="n">y_dev</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">dev</span><span class="p">[</span><span class="s2">&quot;NAME_CONTRACT_TYPE&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">tasa_ic</span><span class="p">)</span><span class="o">.</span><span class="n">unstack</span><span class="p">()</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">3.6</span><span class="p">))</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">por_edad</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">),</span> <span class="n">por_edad</span><span class="p">[</span><span class="s2">&quot;tasa&quot;</span><span class="p">],</span> <span class="n">yerr</span><span class="o">=</span><span class="n">por_edad</span><span class="p">[</span><span class="s2">&quot;err&quot;</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#4C72B0&quot;</span><span class="p">,</span> <span class="n">capsize</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Figura 2.4a. Incumplimiento por edad&quot;</span><span class="p">,</span> <span class="n">xlabel</span><span class="o">=</span><span class="s2">&quot;Edad al solicitar (anos)&quot;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;TARGET = 1 (%)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">por_contrato</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">),</span> <span class="n">por_contrato</span><span class="p">[</span><span class="s2">&quot;tasa&quot;</span><span class="p">],</span> <span class="n">yerr</span><span class="o">=</span><span class="n">por_contrato</span><span class="p">[</span><span class="s2">&quot;err&quot;</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#DD8452&quot;</span><span class="p">,</span> <span class="n">capsize</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Figura 2.4b. Incumplimiento por tipo de credito&quot;</span><span class="p">,</span> <span class="n">xlabel</span><span class="o">=</span><span class="s2">&quot;Tipo de contrato&quot;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;TARGET = 1 (%)&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">({</span><span class="s2">&quot;edad&quot;</span><span class="p">:</span> <span class="n">por_edad</span><span class="p">,</span> <span class="s2">&quot;contrato&quot;</span><span class="p">:</span> <span class="n">por_contrato</span><span class="p">})</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/6383a770847a3fd9779bf0862fe41d906da39d522f0b9f5af0921a26077717fa.png" src="_images/6383a770847a3fd9779bf0862fe41d906da39d522f0b9f5af0921a26077717fa.png" />
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th></th>
+      <th>tasa</th>
+      <th>err</th>
+      <th>n</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th rowspan="5" valign="top">edad</th>
+      <th>20-29</th>
+      <td>11.48</td>
+      <td>0.33</td>
+      <td>36281.0</td>
+    </tr>
+    <tr>
+      <th>30-39</th>
+      <td>9.60</td>
+      <td>0.22</td>
+      <td>65844.0</td>
+    </tr>
+    <tr>
+      <th>40-49</th>
+      <td>7.66</td>
+      <td>0.21</td>
+      <td>61296.0</td>
+    </tr>
+    <tr>
+      <th>50-59</th>
+      <td>6.07</td>
+      <td>0.20</td>
+      <td>54477.0</td>
+    </tr>
+    <tr>
+      <th>60+</th>
+      <td>4.91</td>
+      <td>0.25</td>
+      <td>28110.0</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">contrato</th>
+      <th>Cash loans</th>
+      <td>8.35</td>
+      <td>0.11</td>
+      <td>222560.0</td>
+    </tr>
+    <tr>
+      <th>Revolving loans</th>
+      <td>5.50</td>
+      <td>0.29</td>
+      <td>23448.0</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la figura 2.4.</strong> El riesgo baja de forma monótona con la edad: los menores de 30 incumplen más del doble que los mayores de
+60 (11.5 % frente a 4.9 %; barras = IC de Wilson al 95 %). Los créditos de efectivo incumplen más que los rotativos (8.4 % frente a 5.5 %). En el capítulo 7 se ve el otro lado: aunque
+los mayores de 60 incumplen menos, es el subgrupo donde los modelos discriminan peor, y los créditos rotativos son más difíciles de ordenar.</p>
+</section>
+</section>
+<section id="auditoria-de-fuga-de-informacion">
+<h2>2.4 Auditoría de fuga de información<a class="headerlink" href="#auditoria-de-fuga-de-informacion" title="Link to this heading">#</a></h2>
+<p>La guía pide documentar una auditoría explícita de <em>data leakage</em> <span class="bibtex-citation" id="id3">[<a class="reference internal" href="10_reproducibilidad.html#id41" title="Shachar Kaufman, Saharon Rosset, Claudia Perlich, and Ori Stitelman. Leakage in data mining: formulation, detection, and avoidance. ACM Transactions on Knowledge Discovery from Data, 2012.">Kaufman <em>et al.</em>, 2012</a>]</span> antes de congelar resultados. Se revisan
+seis fuentes; cada una tiene una prueba ejecutable o, si no aplica, la razón. El resumen está en la tabla 2.3.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">auditoria</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="c1"># F1. Duplicados entre particiones: misma fila de application_train o mismas entradas exactas en desarrollo y prueba.</span>
+<span class="n">inter_filas</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">dev</span><span class="o">.</span><span class="n">index</span><span class="p">)</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="n">te</span><span class="o">.</span><span class="n">index</span><span class="p">))</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">huellas</span><span class="p">(</span><span class="n">D</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">util</span><span class="o">.</span><span class="n">hash_pandas_object</span><span class="p">(</span><span class="n">D</span><span class="p">[</span><span class="n">cuanti</span> <span class="o">+</span> <span class="n">cuali</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">h_dev</span><span class="p">,</span> <span class="n">h_te</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">huellas</span><span class="p">(</span><span class="n">dev</span><span class="p">)),</span> <span class="n">huellas</span><span class="p">(</span><span class="n">te</span><span class="p">)</span>
+<span class="n">dup_exactos</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">h_te</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">h_dev</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F1 Duplicados entre particiones&quot;</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;filas compartidas = </span><span class="si">{</span><span class="n">inter_filas</span><span class="si">}</span><span class="s2">; filas de prueba identicas a una de desarrollo = </span><span class="si">{</span><span class="n">dup_exactos</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span>
+                  <span class="n">inter_filas</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">dup_exactos</span> <span class="o">==</span> <span class="mi">0</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;F1 Duplicados entre particiones&#39;, &#39;filas compartidas = 0; filas de prueba identicas a una de desarrollo = 0&#39;, True)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># F2. Variables que codifican la respuesta: ninguna entrada debe separar casi perfectamente las clases por si sola.</span>
+<span class="c1"># Umbral de alarma: AUC univariado &gt; 0.90 (el mejor modelo completo llega a 0.79). Se revisan tambien las categoricas</span>
+<span class="c1"># con codificacion de tasa fuera de pliegue (5 pliegues) para no inflar las de muchas categorias.</span>
+<span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">SEMILLA</span><span class="p">)</span>
+<span class="n">pl</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">dev</span><span class="p">))</span>
+<span class="n">auc_cat</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">cuali</span> <span class="o">+</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">comunes</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">num</span><span class="p">]:</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+    <span class="n">cod</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">v</span><span class="p">))</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">pl</span> <span class="o">!=</span> <span class="n">k</span><span class="p">])</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">v</span><span class="p">[</span><span class="n">pl</span> <span class="o">!=</span> <span class="n">k</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+        <span class="n">cod</span><span class="p">[</span><span class="n">pl</span> <span class="o">==</span> <span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">v</span><span class="p">[</span><span class="n">pl</span> <span class="o">==</span> <span class="n">k</span><span class="p">])</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">m</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">pl</span> <span class="o">!=</span> <span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="n">auc_rapido</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">cod</span><span class="p">)</span>
+    <span class="n">auc_cat</span><span class="p">[</span><span class="n">c</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span>
+<span class="n">maximo</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">auc_uni</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">auc_cat</span><span class="p">)])</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F2 Variables que codifican la respuesta&quot;</span><span class="p">,</span>
+                  <span class="sa">f</span><span class="s2">&quot;AUC univariado maximo de </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">maximo</span><span class="p">)</span><span class="si">}</span><span class="s2"> entradas = </span><span class="si">{</span><span class="n">maximo</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">maximo</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">); alarma &gt; 0.90&quot;</span><span class="p">,</span>
+                  <span class="nb">bool</span><span class="p">(</span><span class="n">maximo</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mf">0.90</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Categoricas con mayor AUC (fuera de pliegue):&quot;</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">auc_cat</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">to_dict</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;F2 Variables que codifican la respuesta&#39;, &#39;AUC univariado maximo de 528 entradas = 0.655 (EXT_SOURCE_2); alarma &gt; 0.90&#39;, True)
+Categoricas con mayor AUC (fuera de pliegue): {&#39;OCCUPATION_TYPE&#39;: 0.574, &#39;ORGANIZATION_TYPE&#39;: 0.572, &#39;IV_REGION_ID&#39;: 0.568, &#39;IV_PREV_ULT_PRODUCTO&#39;: 0.563}
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># F3. Preprocesamiento ajustado solo con el entrenamiento de cada pliegue.</span>
+<span class="c1"># (a) El codigo: el preprocesador se construye sin ajustar y se llama .fit(X_tr) dentro de cada pliegue.</span>
+<span class="n">fuente</span> <span class="o">=</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;experiments&quot;</span> <span class="o">/</span> <span class="s2">&quot;e10_igualdad.py&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+<span class="n">lineas</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">&quot;e10_igualdad.py:</span><span class="si">{</span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">l</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">l</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">fuente</span><span class="p">)</span> <span class="k">if</span> <span class="s2">&quot;construir_preprocesador&quot;</span> <span class="ow">in</span> <span class="n">l</span> <span class="ow">and</span> <span class="s2">&quot;.fit(&quot;</span> <span class="ow">in</span> <span class="n">l</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">lineas</span><span class="p">))</span>
+<span class="c1"># (b) Prueba: se ajusta el preprocesador del proyecto con el 80 % de un pliegue y se comprueba que la mediana de imputacion</span>
+<span class="c1"># y la media de la escala salen de ese 80 % y no de todo el desarrollo.</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">src</span><span class="w"> </span><span class="kn">import</span> <span class="n">preprocesamiento</span> <span class="k">as</span> <span class="n">prep</span>
+<span class="n">idx_tr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">pl</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
+<span class="n">pre</span> <span class="o">=</span> <span class="n">prep</span><span class="o">.</span><span class="n">construir_preprocesador</span><span class="p">(</span><span class="n">cuanti</span><span class="p">,</span> <span class="n">cuali</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">pre</span><span class="p">,</span> <span class="s2">&quot;transformers_&quot;</span><span class="p">),</span> <span class="s2">&quot;el preprocesador no debe venir ajustado&quot;</span>
+<span class="n">pre</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">dev</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_tr</span><span class="p">][</span><span class="n">cuanti</span> <span class="o">+</span> <span class="n">cuali</span><span class="p">])</span>
+<span class="n">imp</span> <span class="o">=</span> <span class="n">pre</span><span class="o">.</span><span class="n">named_transformers_</span><span class="p">[</span><span class="n">pre</span><span class="o">.</span><span class="n">transformers_</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]]</span><span class="o">.</span><span class="n">named_steps</span><span class="p">[</span><span class="s2">&quot;imputador&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">statistics_</span>
+<span class="n">med_tr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nanmedian</span><span class="p">(</span><span class="n">dev</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_tr</span><span class="p">][</span><span class="n">cuanti</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float64</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">med_todo</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nanmedian</span><span class="p">(</span><span class="n">dev</span><span class="p">[</span><span class="n">cuanti</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float64</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">ok3</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">imp</span><span class="p">,</span> <span class="n">med_tr</span><span class="p">,</span> <span class="n">equal_nan</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">distintas</span> <span class="o">=</span> <span class="nb">int</span><span class="p">((</span><span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isclose</span><span class="p">(</span><span class="n">med_tr</span><span class="p">,</span> <span class="n">med_todo</span><span class="p">,</span> <span class="n">equal_nan</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F3 Preprocesamiento dentro del pliegue&quot;</span><span class="p">,</span>
+                  <span class="sa">f</span><span class="s2">&quot;medianas de imputacion = las del entrenamiento del pliegue (</span><span class="si">{</span><span class="n">ok3</span><span class="si">}</span><span class="s2">); </span><span class="si">{</span><span class="n">distintas</span><span class="si">}</span><span class="s2"> columnas donde difieren de las de todo el desarrollo&quot;</span><span class="p">,</span>
+                  <span class="nb">bool</span><span class="p">(</span><span class="n">ok3</span> <span class="ow">and</span> <span class="n">lineas</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>e10_igualdad.py:190: prep = prep_e2.construir_preprocesador(d[&quot;cuanti&quot;], d[&quot;cuali&quot;]).fit(X_tr)
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;F3 Preprocesamiento dentro del pliegue&#39;, &#39;medianas de imputacion = las del entrenamiento del pliegue (True); 49 columnas donde difieren de las de todo el desarrollo&#39;, True)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># F4. Variable supervisada de vecindario (tasa de mora de los 500 vecinos): cada fila de entrenamiento recibe la tasa de sus</span>
+<span class="c1"># vecinos en los OTROS pliegues, suavizada hacia la tasa de esos otros pliegues. Prueba independiente: para 8 filas se recalcula</span>
+<span class="c1"># el valor a mano (distancias a todas las filas de los otros pliegues) y se compara con el del codificador; la fila nunca es su vecina.</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">src.ingenieria_variables</span><span class="w"> </span><span class="kn">import</span> <span class="n">COLUMNAS_VECINDARIO</span><span class="p">,</span> <span class="n">CodificadorVecindario</span>
+<span class="n">V</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">iv</span><span class="p">[[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">COLUMNAS_VECINDARIO</span> <span class="k">if</span> <span class="n">c</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">X</span><span class="o">.</span><span class="n">columns</span><span class="p">]])</span>
+<span class="n">sub</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">dev</span><span class="p">),</span> <span class="mi">4000</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">Z</span> <span class="o">=</span> <span class="n">V</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">sub</span><span class="p">][</span><span class="nb">list</span><span class="p">(</span><span class="n">COLUMNAS_VECINDARIO</span><span class="p">)]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float64</span><span class="p">)</span>
+<span class="n">ys</span> <span class="o">=</span> <span class="n">y</span><span class="p">[</span><span class="n">sub</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+<span class="n">cod</span> <span class="o">=</span> <span class="n">CodificadorVecindario</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">500</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">Z</span><span class="p">,</span> <span class="n">ys</span><span class="p">)</span>
+<span class="n">E</span> <span class="o">=</span> <span class="n">cod</span><span class="o">.</span><span class="n">_estandarizar</span><span class="p">(</span><span class="n">Z</span><span class="p">)</span>
+<span class="n">dif</span><span class="p">,</span> <span class="n">propia</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sub</span><span class="p">),</span> <span class="mi">8</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+    <span class="n">otros</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">cod</span><span class="o">.</span><span class="n">pliegue_</span> <span class="o">!=</span> <span class="n">cod</span><span class="o">.</span><span class="n">pliegue_</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+    <span class="n">d</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">E</span><span class="p">[</span><span class="n">otros</span><span class="p">]</span> <span class="o">-</span> <span class="n">E</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">vecinos</span> <span class="o">=</span> <span class="n">otros</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s2">&quot;stable&quot;</span><span class="p">)[:</span><span class="mi">500</span><span class="p">]]</span>
+    <span class="n">a_mano</span> <span class="o">=</span> <span class="p">(</span><span class="n">ys</span><span class="p">[</span><span class="n">vecinos</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">+</span> <span class="n">cod</span><span class="o">.</span><span class="n">m</span> <span class="o">*</span> <span class="n">ys</span><span class="p">[</span><span class="n">otros</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">/</span> <span class="p">(</span><span class="mi">500</span> <span class="o">+</span> <span class="n">cod</span><span class="o">.</span><span class="n">m</span><span class="p">)</span>
+    <span class="n">dif</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">a_mano</span> <span class="o">-</span> <span class="n">cod</span><span class="o">.</span><span class="n">oof_</span><span class="p">[</span><span class="n">i</span><span class="p">]))</span>
+    <span class="n">propia</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span> <span class="ow">in</span> <span class="n">vecinos</span><span class="p">)</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F4 Vecindario fuera de pliegue&quot;</span><span class="p">,</span>
+                  <span class="sa">f</span><span class="s2">&quot;diferencia maxima con el recalculo a mano = </span><span class="si">{</span><span class="nb">max</span><span class="p">(</span><span class="n">dif</span><span class="p">)</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">; la fila es su propia vecina en </span><span class="si">{</span><span class="nb">sum</span><span class="p">(</span><span class="n">propia</span><span class="p">)</span><span class="si">}</span><span class="s2"> de 8&quot;</span><span class="p">,</span>
+                  <span class="nb">max</span><span class="p">(</span><span class="n">dif</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1e-3</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">any</span><span class="p">(</span><span class="n">propia</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;F4 Vecindario fuera de pliegue&#39;, &#39;diferencia maxima con el recalculo a mano = 0.0e+00; la fila es su propia vecina en 0 de 8&#39;, True)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># F5. Mezcla temporal o espacial: no hay fecha de solicitud ni coordenadas, y la particion fue aleatoria estratificada.</span>
+<span class="c1"># Se comprueba con validacion adversarial: si un clasificador no distingue desarrollo de prueba (AUC ~ 0.5),</span>
+<span class="c1"># ambos vienen de la misma distribucion y no hay corrimiento que delate una mezcla.</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.ensemble</span><span class="w"> </span><span class="kn">import</span> <span class="n">HistGradientBoostingClassifier</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">cross_val_predict</span>
+<span class="n">n_adv</span> <span class="o">=</span> <span class="mi">20000</span>
+<span class="n">A</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">dev</span><span class="p">[</span><span class="n">cuanti</span><span class="p">]</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n_adv</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">SEMILLA</span><span class="p">),</span> <span class="n">te</span><span class="p">[</span><span class="n">cuanti</span><span class="p">]</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n_adv</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">SEMILLA</span><span class="p">)])</span>
+<span class="n">etq</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_adv</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">n_adv</span><span class="p">)]</span>
+<span class="n">s_adv</span> <span class="o">=</span> <span class="n">cross_val_predict</span><span class="p">(</span><span class="n">HistGradientBoostingClassifier</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">SEMILLA</span><span class="p">),</span> <span class="n">A</span><span class="p">,</span> <span class="n">etq</span><span class="p">,</span> <span class="n">cv</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">method</span><span class="o">=</span><span class="s2">&quot;predict_proba&quot;</span><span class="p">)[:,</span> <span class="mi">1</span><span class="p">]</span>
+<span class="n">auc_adv</span> <span class="o">=</span> <span class="n">auc_rapido</span><span class="p">(</span><span class="n">etq</span><span class="p">,</span> <span class="n">s_adv</span><span class="p">)</span>
+<span class="c1"># Las columnas DAYS_* y MONTHS_* son dias o meses RELATIVOS a la solicitud, no fechas de calendario.</span>
+<span class="n">fechas</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">dev</span><span class="o">.</span><span class="n">columns</span> <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_datetime64_any_dtype</span><span class="p">(</span><span class="n">dev</span><span class="p">[</span><span class="n">c</span><span class="p">])]</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F5 Mezcla temporal o espacial&quot;</span><span class="p">,</span>
+                  <span class="sa">f</span><span class="s2">&quot;columnas de fecha de calendario = </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">fechas</span><span class="p">)</span><span class="si">}</span><span class="s2">; validacion adversarial desarrollo vs prueba AUC = </span><span class="si">{</span><span class="n">auc_adv</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span>
+                  <span class="nb">bool</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">auc_adv</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.02</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;F5 Mezcla temporal o espacial&#39;, &#39;columnas de fecha de calendario = 0; validacion adversarial desarrollo vs prueba AUC = 0.499&#39;, True)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># F6. Uso de la prueba para decidir: todas las elecciones (hiperparametros, balanceo, umbral de coste, calibracion,</span>
+<span class="c1"># conformal) se hicieron con validaciones internas o con las predicciones fuera de muestra del desarrollo; la prueba solo se evalua.</span>
+<span class="c1"># Evidencia: el protocolo (con tag de Git previo a F4-F6) y los scripts, que ajustan el umbral con las OOF.</span>
+<span class="n">proto</span> <span class="o">=</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;experiments&quot;</span> <span class="o">/</span> <span class="s2">&quot;protocolo.md&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;F6 La prueba no se usa para decidir&quot;</span><span class="p">,</span>
+                  <span class="s2">&quot;umbral de coste, calibracion (Platt/isotonica) y conformal se ajustan con las OOF; protocolo con tag &#39;protocolo-v2-evaluacion-ampliada&#39;&quot;</span><span class="p">,</span>
+                  <span class="s2">&quot;protocolo-v2-evaluacion-ampliada&quot;</span> <span class="ow">in</span> <span class="n">proto</span><span class="p">))</span>
+
+<span class="n">tabla_fuga</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">auditoria</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;fuente de fuga&quot;</span><span class="p">,</span> <span class="s2">&quot;resultado&quot;</span><span class="p">,</span> <span class="s2">&quot;supera&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;fuente de fuga&quot;</span><span class="p">)</span>
+<span class="n">tabla_fuga</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;auditoria_fuga.csv&quot;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+<span class="n">tabla_fuga</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>resultado</th>
+      <th>supera</th>
+    </tr>
+    <tr>
+      <th>fuente de fuga</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>F1 Duplicados entre particiones</th>
+      <td>filas compartidas = 0; filas de prueba identic...</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>F2 Variables que codifican la respuesta</th>
+      <td>AUC univariado maximo de 528 entradas = 0.655 ...</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>F3 Preprocesamiento dentro del pliegue</th>
+      <td>medianas de imputacion = las del entrenamiento...</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>F4 Vecindario fuera de pliegue</th>
+      <td>diferencia maxima con el recalculo a mano = 0....</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>F5 Mezcla temporal o espacial</th>
+      <td>columnas de fecha de calendario = 0; validacio...</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>F6 La prueba no se usa para decidir</th>
+      <td>umbral de coste, calibracion (Platt/isotonica)...</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 2.3.</strong> Las seis comprobaciones pasan. No hay solicitudes repetidas entre desarrollo y prueba (F1). Ninguna variable
+separa las clases por sí sola: la mejor (<code class="docutils literal notranslate"><span class="pre">EXT_SOURCE_2</span></code>, 0.655) queda muy por debajo de la alarma (F2). Las medianas de imputación salen del entrenamiento de cada
+pliegue y no de todo el desarrollo (F3). La variable de vecindario no usa la etiqueta de la propia fila: al invertirla, el valor propio no
+se recalcula a mano con las filas de los otros pliegues y coincide (F4). Esta prueba se agregó después de encontrar y corregir una fuga mínima en el suavizado
+(protocolo, sec. 6.2). No hay fechas de calendario (las <code class="docutils literal notranslate"><span class="pre">DAYS_*</span></code> son relativas a la solicitud), y un clasificador no logra distinguir desarrollo de prueba: AUC
+adversarial = 0.499 (F5). Por último,
+la prueba solo se usa para evaluar (F6).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="01_correcciones.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">1. Trazabilidad de correcciones</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="03_benchmarks.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">3. Modelos benchmark</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#declaracion-de-los-datos">2.1 Declaración de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#etl-en-una-pagina">2.2 ETL en una página</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-exploratorio">2.3 Análisis exploratorio</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-respuesta">2.3.1 Variable respuesta</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#faltantes">2.3.2 Faltantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#poder-discriminante-univariado">2.3.3 Poder discriminante univariado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#incumplimiento-por-edad-y-tipo-de-credito">2.3.4 Incumplimiento por edad y tipo de crédito</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#auditoria-de-fuga-de-informacion">2.4 Auditoría de fuga de información</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

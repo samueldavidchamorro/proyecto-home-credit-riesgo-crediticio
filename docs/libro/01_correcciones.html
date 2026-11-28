@@ -1,0 +1,1216 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>1. Trazabilidad de correcciones &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '01_correcciones';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="2. Datos: ETL, EDA y auditoría de fuga" href="02_datos.html" />
+    <link rel="prev" title="Riesgo crediticio Home Credit: modelo original y evaluación rigurosa" href="intro.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_desviaciones.html">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/01_correcciones.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>1. Trazabilidad de correcciones</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-trazabilidad">1.1 Tabla de trazabilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resultados-recalculados-y-cambio-de-ranking">1.2 Resultados recalculados y cambio de ranking</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#auditoria-automatica-de-los-cuadernos">1.3 Auditoría automática de los cuadernos</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="trazabilidad-de-correcciones">
+<h1>1. Trazabilidad de correcciones<a class="headerlink" href="#trazabilidad-de-correcciones" title="Link to this heading">#</a></h1>
+<p>Este capítulo responde al Bloque A de la guía: cada observación sobre el entregable anterior tiene una fila con la acción realizada, el lugar
+del libro donde se ve y la evidencia. Al final se audita de forma automática que los cuadernos del libro se ejecutaron de corrido y sin
+rutas absolutas, que fue la observación principal del docente en el primer entregable.</p>
+<p><strong>Origen de las observaciones (declarado).</strong> Al cerrar este capítulo no se había recibido retroalimentación escrita del docente sobre el
+entregable 3 (el «Entregable 2» de la guía). Por eso la tabla reúne tres fuentes, marcadas en la columna <code class="docutils literal notranslate"><span class="pre">origen</span></code>:</p>
+<ol class="arabic simple">
+<li><p><strong>Docente, E1:</strong> la retroalimentación escrita del primer entregable (<code class="docutils literal notranslate"><span class="pre">../correcciones.txt</span></code>). Sus observaciones aplican a todos los
+cuadernos posteriores.</p></li>
+<li><p><strong>Guía E4, sec. 3:</strong> la lista de puntos que la guía pide revisar del entregable anterior (ETL, EDA, validación anidada, optimización,
+comparación estadística, interpretabilidad, fuga de información).</p></li>
+<li><p><strong>Autoauditoría:</strong> problemas que encontró el equipo al revisar su propio entregable 3 y al construir el modelo original.</p></li>
+</ol>
+<p>Si llega la retroalimentación del docente, se agrega una fila por observación con origen «Docente, E3».</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">display</span>
+
+<span class="c1"># El libro se ejecuta desde la raiz del repositorio (entregable3); no se usan rutas absolutas.</span>
+<span class="n">RAIZ</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span>
+<span class="k">assert</span> <span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;experiments&quot;</span> <span class="o">/</span> <span class="s2">&quot;protocolo.md&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">(),</span> <span class="s2">&quot;Ejecute este cuaderno desde la raiz del repositorio&quot;</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Raiz del proyecto:&quot;</span><span class="p">,</span> <span class="n">RAIZ</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Raiz del proyecto: entregable3
+</pre></div>
+</div>
+</div>
+</div>
+<section id="tabla-de-trazabilidad">
+<h2>1.1 Tabla de trazabilidad<a class="headerlink" href="#tabla-de-trazabilidad" title="Link to this heading">#</a></h2>
+<p>Columnas pedidas por la guía: observación, acción realizada, ubicación en el libro y evidencia. La tabla se guarda también como
+<code class="docutils literal notranslate"><span class="pre">resultados_e4/trazabilidad_correcciones.csv</span></code> para la tabla maestra.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">filas</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="c1"># --- Docente, E1 (correcciones.txt) ---</span>
+    <span class="p">(</span><span class="s2">&quot;Docente, E1&quot;</span><span class="p">,</span> <span class="s2">&quot;Un output marcado como ejecucion 67 en una celda que hoy ocupa la posicion 55: no se puede certificar que las cifras salgan del codigo tal como esta.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Todos los cuadernos se ejecutan de corrido en un kernel nuevo con un script (correr_capitulos.py, nbclient); ninguna cifra se escribe a mano.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 1, sec. 1.3&quot;</span><span class="p">,</span> <span class="s2">&quot;Auditoria automatica: contador de ejecucion 1, 2, ..., n en cada cuaderno (tabla 1.2).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Docente, E1&quot;</span><span class="p">,</span> <span class="s2">&quot;El cuaderno nunca se ejecuto de corrido en una sola sesion.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Igual que la fila anterior; los calculos costosos se hacen con scripts versionados (experiments/) y los cuadernos leen sus resultados guardados.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 1, sec. 1.3; Anexo de reproducibilidad&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 1.2; resultados_e4/*.json con fecha y versiones.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Docente, E1&quot;</span><span class="p">,</span> <span class="s2">&quot;Rutas absolutas de al menos dos computadores distintos.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Todas las rutas son relativas a la raiz del repositorio (Path.cwd() o config.RAIZ); en las salidas solo se imprime RAIZ.name.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 1, sec. 1.3&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 1.2: conteo de rutas absolutas en codigo y salidas = 0.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Docente, E1&quot;</span><span class="p">,</span> <span class="s2">&quot;Una celda cuyo output no corresponde al codigo mostrado.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Ejecucion completa en kernel nuevo antes de compilar el libro; el libro no se compila con salidas viejas.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 1, sec. 1.3&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 1.2 (orden de ejecucion consecutivo).&quot;</span><span class="p">),</span>
+    <span class="c1"># --- Guia E4, sec. 3 ---</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;ETL: transformaciones con parametros aprendidos ajustadas solo dentro de cada pliegue de entrenamiento.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;El preprocesador (imputacion, escala, one-hot) se construye sin ajustar y se ajusta con el entrenamiento de cada pliegue; la variable de vecindario usa codificacion fuera de pliegue.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 2, sec. 2.5 (auditoria de fuga)&quot;</span><span class="p">,</span> <span class="s2">&quot;Prueba ejecutable F3 y F4 del cap. 2; tests/test_ingenieria_variables.py (59 pruebas).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;EDA: interpretacion de cada figura y declaracion de los datos (procedencia, licencia, sesgos).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Nuevo cap. 2 con declaracion de datos tipo datasheet y una lectura debajo de cada figura.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 2, secs. 2.1 y 2.4&quot;</span><span class="p">,</span> <span class="s2">&quot;Figuras 2.1 a 2.4 con lectura.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Auditoria explicita de fuga de informacion (preprocesamiento, variables que codifican la respuesta, duplicados, mezcla temporal).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Seis pruebas ejecutables antes de congelar resultados.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 2, sec. 2.5&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 2.3 (resumen de la auditoria).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Validacion anidada.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;E3: CV anidada 5 x 3 en las 140 combinaciones. E4: mismos 5 pliegues externos para los 10 modelos; conjuntos adicionales con 5 x 2 externos y 3 pliegues internos para todos (nunca 80/20).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 3, sec. 3.2; Cap. 7; protocolo 8.2 y 8.6&quot;</span><span class="p">,</span> <span class="s2">&quot;resultados/tabla_maestra.csv; resultados_e4/f5_adicionales/.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Implementacion de las tecnicas de optimizacion.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;E3: 4 optimizadores con el mismo presupuesto (20 evaluaciones). E4: TPE con 20 evaluaciones para los 10 modelos en los conjuntos adicionales; presupuesto 0 para todos en Home Credit.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 3, sec. 3.4&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 3.4 (presupuesto por modelo).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Comparacion estadistica.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;SPA, Reality Check y Diebold-Mariano son pruebas de series de tiempo: no se usan para R3. Se usan DeLong, Nadeau-Bengio, Wilcoxon por bloques, Friedman + Nemenyi/Holm, BCa, Cliff, McNemar y bayesiana.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 6; protocolo 8.4&quot;</span><span class="p">,</span> <span class="s2">&quot;resultados_e4/e10_igualdad/pruebas_elar.json; resultados_e4/f7_estadistica/.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Guia E4, sec. 3&quot;</span><span class="p">,</span> <span class="s2">&quot;Interpretabilidad.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;El modelo original es aditivo en el logit (cada vista es interpretable); la interpretacion de XGBoost (SHAP) del E3 se mantiene.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 5 (Persona 1)&quot;</span><span class="p">,</span> <span class="s2">&quot;MODEL_CARD.md; cap. 5.&quot;</span><span class="p">),</span>
+    <span class="c1"># --- Autoauditoria ---</span>
+    <span class="p">(</span><span class="s2">&quot;Autoauditoria&quot;</span><span class="p">,</span> <span class="s2">&quot;El embudo de variables del E3 excluyo EXT_SOURCE_1, EXT_SOURCE_3 y credit_card_balance por cobertura &lt; 85 %, aunque son muy predictivas.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Enmienda E1 del protocolo: 83 variables nuevas (recuperadas y agregados nuevos), declaradas antes de correr.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 2, sec. 2.3; protocolo 6.2&quot;</span><span class="p">,</span> <span class="s2">&quot;evidencia_ingenieria_variables/catalogo_variables.csv (AUC univariado de EXT_SOURCE_1/3 = 0.67).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Autoauditoria&quot;</span><span class="p">,</span> <span class="s2">&quot;Fuga minima en IV_VECINOS_MORA_500: el suavizado usaba la tasa global, que incluye la etiqueta de la propia fila (peso ~1e-7).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;El suavizado pasa a usar la tasa de los otros pliegues; se verifica por fuerza bruta.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 2, sec. 2.5 (prueba F4); protocolo 6.2&quot;</span><span class="p">,</span> <span class="s2">&quot;tests/test_ingenieria_variables.py; prueba F4 del cap. 2.&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Autoauditoria&quot;</span><span class="p">,</span> <span class="s2">&quot;Comparacion desigual: ELAR-R con 83 variables nuevas contra el XGBoost del E3 sin ellas (la ventaja era de las variables, no del algoritmo).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Enmiendas E2 y E3: los 8 y luego 10 modelos con las mismas 528 entradas, los mismos pliegues y la misma prueba. El ranking cambio y se reporta.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 1, sec. 1.2; Cap. 3, sec. 3.6; Cap. 6&quot;</span><span class="p">,</span> <span class="s2">&quot;Tabla 1.1 (ranking antes y despues).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Autoauditoria&quot;</span><span class="p">,</span> <span class="s2">&quot;En el E3 la estimacion previa de computo fue 5.1 veces menor que el real (87.8 h vs 444.5 h).&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;En el E4 se mide el ajuste de los modelos lentos antes de estimar y las corridas largas son reanudables por unidad.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Protocolo 8.2; Anexo de reproducibilidad&quot;</span><span class="p">,</span> <span class="s2">&quot;resultados_e4/f6_robustez/reentreno.csv (segundos por ajuste).&quot;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;Autoauditoria&quot;</span><span class="p">,</span> <span class="s2">&quot;El dashboard no debe reentrenar ni optimizar.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Artefactos serializados (preprocesador + modelo) con metadata.json y prueba de ida y vuelta.&quot;</span><span class="p">,</span>
+     <span class="s2">&quot;Cap. 3, sec. 3.5&quot;</span><span class="p">,</span> <span class="s2">&quot;artifacts/metadata.json; tests/test_artefactos.py (9 pruebas).&quot;</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">traza</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">filas</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;origen&quot;</span><span class="p">,</span> <span class="s2">&quot;observacion&quot;</span><span class="p">,</span> <span class="s2">&quot;accion_realizada&quot;</span><span class="p">,</span> <span class="s2">&quot;ubicacion_en_el_libro&quot;</span><span class="p">,</span> <span class="s2">&quot;evidencia&quot;</span><span class="p">])</span>
+<span class="n">traza</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">RangeIndex</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">traza</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;n&quot;</span><span class="p">)</span>
+<span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">traza</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;trazabilidad_correcciones.csv&quot;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">traza</span><span class="p">[</span><span class="s2">&quot;origen&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+<span class="n">traza</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>origen
+Guia E4, sec. 3    7
+Autoauditoria      5
+Docente, E1        4
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>origen</th>
+      <th>observacion</th>
+      <th>accion_realizada</th>
+      <th>ubicacion_en_el_libro</th>
+      <th>evidencia</th>
+    </tr>
+    <tr>
+      <th>n</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1</th>
+      <td>Docente, E1</td>
+      <td>Un output marcado como ejecucion 67 en una celda que hoy ocupa la posicion 55: no se puede certificar que las cifras salgan del codigo tal como esta.</td>
+      <td>Todos los cuadernos se ejecutan de corrido en un kernel nuevo con un script (correr_capitulos.py, nbclient); ninguna cifra se escribe a mano.</td>
+      <td>Cap. 1, sec. 1.3</td>
+      <td>Auditoria automatica: contador de ejecucion 1, 2, ..., n en cada cuaderno (tabla 1.2).</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Docente, E1</td>
+      <td>El cuaderno nunca se ejecuto de corrido en una sola sesion.</td>
+      <td>Igual que la fila anterior; los calculos costosos se hacen con scripts versionados (experiments/) y los cuadernos leen sus resultados guardados.</td>
+      <td>Cap. 1, sec. 1.3; Anexo de reproducibilidad</td>
+      <td>Tabla 1.2; resultados_e4/*.json con fecha y versiones.</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Docente, E1</td>
+      <td>Rutas absolutas de al menos dos computadores distintos.</td>
+      <td>Todas las rutas son relativas a la raiz del repositorio (Path.cwd() o config.RAIZ); en las salidas solo se imprime RAIZ.name.</td>
+      <td>Cap. 1, sec. 1.3</td>
+      <td>Tabla 1.2: conteo de rutas absolutas en codigo y salidas = 0.</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Docente, E1</td>
+      <td>Una celda cuyo output no corresponde al codigo mostrado.</td>
+      <td>Ejecucion completa en kernel nuevo antes de compilar el libro; el libro no se compila con salidas viejas.</td>
+      <td>Cap. 1, sec. 1.3</td>
+      <td>Tabla 1.2 (orden de ejecucion consecutivo).</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>Guia E4, sec. 3</td>
+      <td>ETL: transformaciones con parametros aprendidos ajustadas solo dentro de cada pliegue de entrenamiento.</td>
+      <td>El preprocesador (imputacion, escala, one-hot) se construye sin ajustar y se ajusta con el entrenamiento de cada pliegue; la variable de vecindario usa codificacion fuera de pliegue.</td>
+      <td>Cap. 2, sec. 2.5 (auditoria de fuga)</td>
+      <td>Prueba ejecutable F3 y F4 del cap. 2; tests/test_ingenieria_variables.py (59 pruebas).</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>Guia E4, sec. 3</td>
+      <td>EDA: interpretacion de cada figura y declaracion de los datos (procedencia, licencia, sesgos).</td>
+      <td>Nuevo cap. 2 con declaracion de datos tipo datasheet y una lectura debajo de cada figura.</td>
+      <td>Cap. 2, secs. 2.1 y 2.4</td>
+      <td>Figuras 2.1 a 2.4 con lectura.</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>Guia E4, sec. 3</td>
+      <td>Auditoria explicita de fuga de informacion (preprocesamiento, variables que codifican la respuesta, duplicados, mezcla temporal).</td>
+      <td>Seis pruebas ejecutables antes de congelar resultados.</td>
+      <td>Cap. 2, sec. 2.5</td>
+      <td>Tabla 2.3 (resumen de la auditoria).</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>Guia E4, sec. 3</td>
+      <td>Validacion anidada.</td>
+      <td>E3: CV anidada 5 x 3 en las 140 combinaciones. E4: mismos 5 pliegues externos para los 10 modelos; conjuntos adicionales con 5 x 2 externos y 3 pliegues internos para todos (nunca 80/20).</td>
+      <td>Cap. 3, sec. 3.2; Cap. 7; protocolo 8.2 y 8.6</td>
+      <td>resultados/tabla_maestra.csv; resultados_e4/f5_adicionales/.</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>Guia E4, sec. 3</td>
+      <td>Implementacion de las tecnicas de optimizacion.</td>
+      <td>E3: 4 optimizadores con el mismo presupuesto (20 evaluaciones). E4: TPE con 20 evaluaciones para los 10 modelos en los conjuntos adicionales; presupuesto 0 para todos en Home Credit.</td>
+      <td>Cap. 3, sec. 3.4</td>
+      <td>Tabla 3.4 (presupuesto por modelo).</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>Guia E4, sec. 3</td>
+      <td>Comparacion estadistica.</td>
+      <td>SPA, Reality Check y Diebold-Mariano son pruebas de series de tiempo: no se usan para R3. Se usan DeLong, Nadeau-Bengio, Wilcoxon por bloques, Friedman + Nemenyi/Holm, BCa, Cliff, McNemar y bayesi...</td>
+      <td>Cap. 6; protocolo 8.4</td>
+      <td>resultados_e4/e10_igualdad/pruebas_elar.json; resultados_e4/f7_estadistica/.</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>Guia E4, sec. 3</td>
+      <td>Interpretabilidad.</td>
+      <td>El modelo original es aditivo en el logit (cada vista es interpretable); la interpretacion de XGBoost (SHAP) del E3 se mantiene.</td>
+      <td>Cap. 5 (Persona 1)</td>
+      <td>MODEL_CARD.md; cap. 5.</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>Autoauditoria</td>
+      <td>El embudo de variables del E3 excluyo EXT_SOURCE_1, EXT_SOURCE_3 y credit_card_balance por cobertura &lt; 85 %, aunque son muy predictivas.</td>
+      <td>Enmienda E1 del protocolo: 83 variables nuevas (recuperadas y agregados nuevos), declaradas antes de correr.</td>
+      <td>Cap. 2, sec. 2.3; protocolo 6.2</td>
+      <td>evidencia_ingenieria_variables/catalogo_variables.csv (AUC univariado de EXT_SOURCE_1/3 = 0.67).</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>Autoauditoria</td>
+      <td>Fuga minima en IV_VECINOS_MORA_500: el suavizado usaba la tasa global, que incluye la etiqueta de la propia fila (peso ~1e-7).</td>
+      <td>El suavizado pasa a usar la tasa de los otros pliegues; se verifica por fuerza bruta.</td>
+      <td>Cap. 2, sec. 2.5 (prueba F4); protocolo 6.2</td>
+      <td>tests/test_ingenieria_variables.py; prueba F4 del cap. 2.</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>Autoauditoria</td>
+      <td>Comparacion desigual: ELAR-R con 83 variables nuevas contra el XGBoost del E3 sin ellas (la ventaja era de las variables, no del algoritmo).</td>
+      <td>Enmiendas E2 y E3: los 8 y luego 10 modelos con las mismas 528 entradas, los mismos pliegues y la misma prueba. El ranking cambio y se reporta.</td>
+      <td>Cap. 1, sec. 1.2; Cap. 3, sec. 3.6; Cap. 6</td>
+      <td>Tabla 1.1 (ranking antes y despues).</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>Autoauditoria</td>
+      <td>En el E3 la estimacion previa de computo fue 5.1 veces menor que el real (87.8 h vs 444.5 h).</td>
+      <td>En el E4 se mide el ajuste de los modelos lentos antes de estimar y las corridas largas son reanudables por unidad.</td>
+      <td>Protocolo 8.2; Anexo de reproducibilidad</td>
+      <td>resultados_e4/f6_robustez/reentreno.csv (segundos por ajuste).</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>Autoauditoria</td>
+      <td>El dashboard no debe reentrenar ni optimizar.</td>
+      <td>Artefactos serializados (preprocesador + modelo) con metadata.json y prueba de ida y vuelta.</td>
+      <td>Cap. 3, sec. 3.5</td>
+      <td>artifacts/metadata.json; tests/test_artefactos.py (9 pruebas).</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="resultados-recalculados-y-cambio-de-ranking">
+<h2>1.2 Resultados recalculados y cambio de ranking<a class="headerlink" href="#resultados-recalculados-y-cambio-de-ranking" title="Link to this heading">#</a></h2>
+<p>La guía exige reportar si el ranking cambia tras las correcciones. Cambió. En el E3 cada modelo usó sus propias entradas (las del embudo
+del E3). Con la enmienda E1, ELAR-R con las 83 variables nuevas superaba al XGBoost del E3 (0.7899 frente a 0.7754 en la prueba). Esa
+comparación era desigual. Al darles a todos las mismas 528 entradas (enmienda E3, sec. 6.5 del protocolo) XGBoost vuelve a ganar y ELAR-R
+queda tercero de 10. La tabla 1.1 pone los dos rankings lado a lado; todas las tablas y pruebas de los capítulos 3, 6 y 7 usan la versión corregida.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tabla 1.1: ranking del E3 (AUC externo medio de la mejor combinacion de cada familia, entradas del E3)</span>
+<span class="c1"># frente al ranking corregido del E4 (10 modelos, mismas 528 entradas, AUC fuera de muestra con las 5 validaciones externas unidas).</span>
+<span class="n">e3</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;evidencia_ingenieria_variables&quot;</span> <span class="o">/</span> <span class="s2">&quot;ganadores_por_familia.csv&quot;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8-sig&quot;</span><span class="p">)</span>
+<span class="n">e3</span> <span class="o">=</span> <span class="n">e3</span><span class="p">[</span><span class="n">e3</span><span class="p">[</span><span class="s2">&quot;tarea&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;clasificacion&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;familia&quot;</span><span class="p">)[</span><span class="s2">&quot;auc_externo_media&quot;</span><span class="p">]</span>
+<span class="n">e4</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">((</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;e10_igualdad&quot;</span> <span class="o">/</span> <span class="s2">&quot;pruebas_elar.json&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span>
+<span class="n">nombre</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;elar&quot;</span><span class="p">:</span> <span class="s2">&quot;ELAR-R (original)&quot;</span><span class="p">,</span> <span class="s2">&quot;xgboost&quot;</span><span class="p">:</span> <span class="s2">&quot;XGBoost&quot;</span><span class="p">,</span> <span class="s2">&quot;catboost&quot;</span><span class="p">:</span> <span class="s2">&quot;CatBoost&quot;</span><span class="p">,</span> <span class="s2">&quot;lightgbm&quot;</span><span class="p">:</span> <span class="s2">&quot;LightGBM&quot;</span><span class="p">,</span>
+          <span class="s2">&quot;logistica&quot;</span><span class="p">:</span> <span class="s2">&quot;Regresion logistica&quot;</span><span class="p">,</span> <span class="s2">&quot;svm&quot;</span><span class="p">:</span> <span class="s2">&quot;SVM&quot;</span><span class="p">,</span> <span class="s2">&quot;random_forest&quot;</span><span class="p">:</span> <span class="s2">&quot;Random forest&quot;</span><span class="p">,</span> <span class="s2">&quot;arbol&quot;</span><span class="p">:</span> <span class="s2">&quot;Arbol&quot;</span><span class="p">,</span>
+          <span class="s2">&quot;knn&quot;</span><span class="p">:</span> <span class="s2">&quot;KNN&quot;</span><span class="p">,</span> <span class="s2">&quot;naive_bayes&quot;</span><span class="p">:</span> <span class="s2">&quot;Naive Bayes&quot;</span><span class="p">}</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;AUC E3 (entradas propias)&quot;</span><span class="p">:</span> <span class="n">e3</span><span class="p">,</span> <span class="s2">&quot;AUC E4 igualdad (OOF)&quot;</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">e4</span><span class="p">[</span><span class="s2">&quot;auc_oof&quot;</span><span class="p">]),</span>
+                  <span class="s2">&quot;AUC E4 igualdad (prueba)&quot;</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">e4</span><span class="p">[</span><span class="s2">&quot;auc_prueba_final&quot;</span><span class="p">])})</span>
+<span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">&quot;elar&quot;</span><span class="p">,</span> <span class="s2">&quot;AUC E3 (entradas propias)&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>          <span class="c1"># ELAR-R no existia en el E3</span>
+<span class="n">t</span><span class="p">[</span><span class="s2">&quot;puesto E3&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">t</span><span class="p">[</span><span class="s2">&quot;AUC E3 (entradas propias)&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">&quot;Int64&quot;</span><span class="p">)</span>
+<span class="n">t</span><span class="p">[</span><span class="s2">&quot;puesto E4&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">t</span><span class="p">[</span><span class="s2">&quot;AUC E4 igualdad (OOF)&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">&quot;puesto E4&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="n">nombre</span><span class="p">)</span>
+<span class="n">t</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>AUC E3 (entradas propias)</th>
+      <th>AUC E4 igualdad (OOF)</th>
+      <th>AUC E4 igualdad (prueba)</th>
+      <th>puesto E3</th>
+      <th>puesto E4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>XGBoost</th>
+      <td>0.7721</td>
+      <td>0.7877</td>
+      <td>0.7902</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <th>CatBoost</th>
+      <td>NaN</td>
+      <td>0.7843</td>
+      <td>0.7898</td>
+      <td>&lt;NA&gt;</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <th>ELAR-R (original)</th>
+      <td>NaN</td>
+      <td>0.7838</td>
+      <td>0.7871</td>
+      <td>&lt;NA&gt;</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>LightGBM</th>
+      <td>NaN</td>
+      <td>0.7835</td>
+      <td>0.7867</td>
+      <td>&lt;NA&gt;</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <th>Regresion logistica</th>
+      <td>0.7576</td>
+      <td>0.7738</td>
+      <td>0.7765</td>
+      <td>3</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>SVM</th>
+      <td>0.7578</td>
+      <td>0.7725</td>
+      <td>0.7753</td>
+      <td>2</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <th>Random forest</th>
+      <td>0.7497</td>
+      <td>0.7656</td>
+      <td>0.7694</td>
+      <td>4</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <th>Arbol</th>
+      <td>0.6965</td>
+      <td>0.7197</td>
+      <td>0.7253</td>
+      <td>5</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th>KNN</th>
+      <td>0.6887</td>
+      <td>0.6992</td>
+      <td>0.7045</td>
+      <td>6</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <th>Naive Bayes</th>
+      <td>0.6464</td>
+      <td>0.6585</td>
+      <td>0.6579</td>
+      <td>7</td>
+      <td>10</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 1.1.</strong> Con las mismas entradas todos los modelos suben respecto al E3 (las variables recuperadas ayudan a todos),
+y el orden de los siete ganadores de familia del E3 se conserva salvo un intercambio: XGBoost primero; luego SVM y logística, que estaban
+empatados en el E3 (0.7578 y 0.7576) y en el E4 cambian de lugar; después random forest, árbol, KNN y Naive Bayes. ELAR-R entra tercero, detrás de XGBoost y CatBoost y prácticamente empatado con LightGBM. Este es el resultado desfavorable que la
+guía pide no ocultar: la ventaja que mostraba ELAR-R en la enmienda E1 venía de la ingeniería de variables y no del algoritmo.</p>
+</section>
+<section id="auditoria-automatica-de-los-cuadernos">
+<h2>1.3 Auditoría automática de los cuadernos<a class="headerlink" href="#auditoria-automatica-de-los-cuadernos" title="Link to this heading">#</a></h2>
+<p>La celda siguiente revisa todos los cuadernos del libro (<code class="docutils literal notranslate"><span class="pre">*.ipynb</span></code> en la raíz) y comprueba, a partir del propio JSON de cada uno,
+lo que observó el docente en el E1:</p>
+<ul class="simple">
+<li><p><strong>orden de ejecución:</strong> los contadores de las celdas de código ejecutadas deben ser 1, 2, …, n, en el orden en que aparecen;</p></li>
+<li><p><strong>celdas sin ejecutar:</strong> ninguna celda de código con contenido puede quedar sin contador;</p></li>
+<li><p><strong>rutas absolutas:</strong> se buscan patrones como <code class="docutils literal notranslate"><span class="pre">C:\Users</span></code>, <code class="docutils literal notranslate"><span class="pre">/home/&lt;usuario&gt;</span></code> o <code class="docutils literal notranslate"><span class="pre">/Users/&lt;usuario&gt;</span></code> en el código y en las salidas.</p></li>
+</ul>
+<p>Este cuaderno se excluye a sí mismo (se está ejecutando mientras se audita) y por eso se ejecuta el último en <code class="docutils literal notranslate"><span class="pre">correr_capitulos.py</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">PATRON_ABS</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;([A-Za-z]:</span><span class="se">\\\\</span><span class="s2">?Users</span><span class="se">\\\\</span><span class="s2">?|/home/[a-z_][\w-]*/|/Users/[\w.-]+/|/mnt/user-data/)&quot;</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">texto_salidas</span><span class="p">(</span><span class="n">celda</span><span class="p">):</span>
+    <span class="c1"># Une el texto de todas las salidas de una celda (las imagenes no se revisan).</span>
+    <span class="n">partes</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">celda</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;outputs&quot;</span><span class="p">,</span> <span class="p">[]):</span>
+        <span class="n">partes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;text&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)))</span>
+        <span class="k">for</span> <span class="n">clave</span><span class="p">,</span> <span class="n">valor</span> <span class="ow">in</span> <span class="n">o</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;data&quot;</span><span class="p">,</span> <span class="p">{})</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">clave</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;text/&quot;</span><span class="p">):</span>
+                <span class="n">partes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">valor</span><span class="p">)</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">valor</span><span class="p">,</span> <span class="nb">list</span><span class="p">)</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">valor</span><span class="p">))</span>
+        <span class="n">partes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;traceback&quot;</span><span class="p">,</span> <span class="p">[])))</span>
+    <span class="k">return</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">partes</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">auditar</span><span class="p">(</span><span class="n">ruta</span><span class="p">):</span>
+    <span class="n">nb</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">ruta</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span>
+    <span class="n">codigo</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">nb</span><span class="p">[</span><span class="s2">&quot;cells&quot;</span><span class="p">]</span> <span class="k">if</span> <span class="n">c</span><span class="p">[</span><span class="s2">&quot;cell_type&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;code&quot;</span> <span class="ow">and</span> <span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">&quot;source&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">strip</span><span class="p">()]</span>
+    <span class="n">cont</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;execution_count&quot;</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">codigo</span><span class="p">]</span>
+    <span class="n">ejecutadas</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">cont</span> <span class="k">if</span> <span class="n">x</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+    <span class="n">abs_codigo</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">PATRON_ABS</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">&quot;source&quot;</span><span class="p">])))</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">codigo</span><span class="p">)</span>
+    <span class="n">abs_salida</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">PATRON_ABS</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">texto_salidas</span><span class="p">(</span><span class="n">c</span><span class="p">)))</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">codigo</span><span class="p">)</span>
+    <span class="n">errores</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;output_type&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;error&quot;</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">codigo</span> <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">c</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;outputs&quot;</span><span class="p">,</span> <span class="p">[]))</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;cuaderno&quot;</span><span class="p">:</span> <span class="n">ruta</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="s2">&quot;celdas_codigo&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">codigo</span><span class="p">),</span> <span class="s2">&quot;sin_ejecutar&quot;</span><span class="p">:</span> <span class="n">cont</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="kc">None</span><span class="p">),</span>
+            <span class="s2">&quot;orden_1_a_n&quot;</span><span class="p">:</span> <span class="n">ejecutadas</span> <span class="o">==</span> <span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">ejecutadas</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">ejecutadas</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span>
+            <span class="s2">&quot;rutas_abs_codigo&quot;</span><span class="p">:</span> <span class="n">abs_codigo</span><span class="p">,</span> <span class="s2">&quot;rutas_abs_salidas&quot;</span><span class="p">:</span> <span class="n">abs_salida</span><span class="p">,</span> <span class="s2">&quot;celdas_con_error&quot;</span><span class="p">:</span> <span class="n">errores</span><span class="p">}</span>
+
+
+<span class="n">propio</span> <span class="o">=</span> <span class="s2">&quot;01_correcciones.ipynb&quot;</span>
+<span class="n">COLS</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;cuaderno&quot;</span><span class="p">,</span> <span class="s2">&quot;celdas_codigo&quot;</span><span class="p">,</span> <span class="s2">&quot;sin_ejecutar&quot;</span><span class="p">,</span> <span class="s2">&quot;orden_1_a_n&quot;</span><span class="p">,</span> <span class="s2">&quot;rutas_abs_codigo&quot;</span><span class="p">,</span> <span class="s2">&quot;rutas_abs_salidas&quot;</span><span class="p">,</span> <span class="s2">&quot;celdas_con_error&quot;</span><span class="p">]</span>
+<span class="n">auditoria</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span><span class="n">auditar</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">RAIZ</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">&quot;*.ipynb&quot;</span><span class="p">))</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">name</span> <span class="o">!=</span> <span class="n">propio</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="n">COLS</span><span class="p">)</span>
+<span class="n">auditoria</span><span class="p">[</span><span class="s2">&quot;cumple&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="s2">&quot;sin_ejecutar&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">auditoria</span><span class="p">[</span><span class="s2">&quot;orden_1_a_n&quot;</span><span class="p">]</span>
+                       <span class="o">&amp;</span> <span class="n">auditoria</span><span class="p">[[</span><span class="s2">&quot;rutas_abs_codigo&quot;</span><span class="p">,</span> <span class="s2">&quot;rutas_abs_salidas&quot;</span><span class="p">,</span> <span class="s2">&quot;celdas_con_error&quot;</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+<span class="n">auditoria</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s2">&quot;resultados_e4&quot;</span> <span class="o">/</span> <span class="s2">&quot;auditoria_cuadernos.csv&quot;</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Cuadernos auditados: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">auditoria</span><span class="p">)</span><span class="si">}</span><span class="s2">; cumplen: </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">auditoria</span><span class="p">[</span><span class="s1">&#39;cumple&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">auditoria</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Cuadernos auditados: 15; cumplen: 15
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>cuaderno</th>
+      <th>celdas_codigo</th>
+      <th>sin_ejecutar</th>
+      <th>orden_1_a_n</th>
+      <th>rutas_abs_codigo</th>
+      <th>rutas_abs_salidas</th>
+      <th>celdas_con_error</th>
+      <th>cumple</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>01_datos_y_linea_base.ipynb</td>
+      <td>77</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>02_clasificacion.ipynb</td>
+      <td>17</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>02_datos.ipynb</td>
+      <td>13</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>03_benchmarks.ipynb</td>
+      <td>9</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>03_regresion.ipynb</td>
+      <td>14</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>04_optimizacion_hiperparametros.ipynb</td>
+      <td>14</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>05_optimizacion_computacional.ipynb</td>
+      <td>14</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>06_evaluacion_clasificacion.ipynb</td>
+      <td>10</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>06_validacion.ipynb</td>
+      <td>8</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>07_evaluacion_ampliada.ipynb</td>
+      <td>14</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>07_evaluacion_regresion.ipynb</td>
+      <td>6</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>08_interpretabilidad.ipynb</td>
+      <td>6</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>09_comparacion_estadistica.ipynb</td>
+      <td>14</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>10_reproducibilidad.ipynb</td>
+      <td>8</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>A1_ejecucion_del_estudio.ipynb</td>
+      <td>7</td>
+      <td>0</td>
+      <td>True</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Lectura de la tabla 1.2.</strong> Un cuaderno cumple si todas sus celdas de código se ejecutaron en orden consecutivo, ninguna quedó con error
+y no aparece ninguna ruta absoluta ni en el código ni en las salidas. La tabla se genera al compilar el libro, de modo que refleja el
+estado real de los archivos entregados y no una afirmación del equipo. Si alguna fila aparece con <code class="docutils literal notranslate"><span class="pre">cumple</span> <span class="pre">=</span> <span class="pre">False</span></code>, el cuaderno se vuelve a
+ejecutar con <code class="docutils literal notranslate"><span class="pre">correr_capitulos.py</span></code> antes de entregar.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="intro.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="02_datos.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">2. Datos: ETL, EDA y auditoría de fuga</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tabla-de-trazabilidad">1.1 Tabla de trazabilidad</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resultados-recalculados-y-cambio-de-ranking">1.2 Resultados recalculados y cambio de ranking</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#auditoria-automatica-de-los-cuadernos">1.3 Auditoría automática de los cuadernos</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

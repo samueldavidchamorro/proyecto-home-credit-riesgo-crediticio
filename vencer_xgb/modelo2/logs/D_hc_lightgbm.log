@@ -1,0 +1,35 @@
+2026-11-25 20:25:07   trial 0: AUC 0.77171 it=194 47s {'learning_rate': 0.05, 'num_leaves': 31, 'min_child_samples': 20, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_lambda': 0.001}
+2026-11-25 20:26:17   trial 1: AUC 0.76963 it=95 69s {'learning_rate': 0.0646642271741456, 'num_leaves': 94, 'min_child_samples': 44, 'subsample': 0.7724415914984484, 'colsample_bytree': 0.5389238394711238, 'reg_lambda': 1.6961746387290997}
+2026-11-25 20:28:03   trial 2: AUC 0.76759 it=93 107s {'learning_rate': 0.04429649570464297, 'num_leaves': 175, 'min_child_samples': 175, 'subsample': 0.6917207594128889, 'colsample_bytree': 0.8333800304661316, 'reg_lambda': 0.44103656679709863}
+2026-11-25 20:29:17   trial 3: AUC 0.76500 it=83 73s {'learning_rate': 0.06903521707993515, 'num_leaves': 197, 'min_child_samples': 6, 'subsample': 0.5435646498507704, 'colsample_bytree': 0.2161747179522606, 'reg_lambda': 14.557916623227781}
+2026-11-25 20:30:43   trial 4: AUC 0.75483 it=30 86s {'learning_rate': 0.1410690937355148, 'num_leaves': 162, 'min_child_samples': 185, 'subsample': 0.8995792821083618, 'colsample_bytree': 0.5691834898023456, 'reg_lambda': 7.991823454611503}
+2026-11-25 20:34:10   trial 5: AUC 0.77641 it=549 208s {'learning_rate': 0.014952219652829973, 'num_leaves': 72, 'min_child_samples': 8, 'subsample': 0.972334458524792, 'colsample_bytree': 0.6174786574000574, 'reg_lambda': 0.11838854959491774}
+2026-11-25 20:36:14   trial 6: AUC 0.76992 it=326 124s {'learning_rate': 0.024591256383397347, 'num_leaves': 116, 'min_child_samples': 25, 'subsample': 0.7842169744343243, 'colsample_bytree': 0.21503184034908412, 'reg_lambda': 1.225116771800308}
+2026-11-25 20:37:23   trial 7: AUC 0.76821 it=70 69s {'learning_rate': 0.0801935800522185, 'num_leaves': 66, 'min_child_samples': 162, 'subsample': 0.8409101495517417, 'colsample_bytree': 0.48760632045902885, 'reg_lambda': 0.15316508243748708}
+2026-11-25 20:38:39   trial 8: AUC 0.77439 it=229 76s {'learning_rate': 0.10727187395229411, 'num_leaves': 9, 'min_child_samples': 57, 'subsample': 0.8353189348090797, 'colsample_bytree': 0.36830604885907275, 'reg_lambda': 0.00441195920676439}
+2026-11-25 20:40:19   trial 9: AUC 0.77760 it=378 100s {'learning_rate': 0.029236536416560464, 'num_leaves': 27, 'min_child_samples': 39, 'subsample': 0.7193007567311602, 'colsample_bytree': 0.990699070447381, 'reg_lambda': 0.0032376064287452746}
+2026-11-25 20:41:14   trial 10: AUC 0.76752 it=120 56s {'learning_rate': 0.07787093704754143, 'num_leaves': 33, 'min_child_samples': 35, 'subsample': 0.6991703419024962, 'colsample_bytree': 0.9614131536433498, 'reg_lambda': 0.353805546071625}
+2026-11-25 20:43:29   trial 11: AUC 0.77747 it=510 135s {'learning_rate': 0.018212059147590796, 'num_leaves': 39, 'min_child_samples': 167, 'subsample': 0.5974261674467076, 'colsample_bytree': 0.9955444647933073, 'reg_lambda': 0.002155010591292752}
+2026-11-25 20:47:32   trial 12: AUC 0.77584 it=737 242s {'learning_rate': 0.011319868188909961, 'num_leaves': 63, 'min_child_samples': 32, 'subsample': 0.6027638949860072, 'colsample_bytree': 0.928394055330599, 'reg_lambda': 0.005243111372001109}
+2026-11-25 20:49:12   trial 13: AUC 0.77445 it=394 101s {'learning_rate': 0.02034685531260396, 'num_leaves': 38, 'min_child_samples': 101, 'subsample': 0.5492479996462184, 'colsample_bytree': 0.7813038527749829, 'reg_lambda': 0.0019226245980124366}
+2026-11-25 20:53:12   trial 14: AUC 0.77660 it=915 240s {'learning_rate': 0.010980911414642733, 'num_leaves': 34, 'min_child_samples': 158, 'subsample': 0.7845735185791018, 'colsample_bytree': 0.8413486455631526, 'reg_lambda': 0.0035654796927201476}
+2026-11-25 20:56:12   trial 15: AUC 0.77733 it=827 180s {'learning_rate': 0.017991973771419856, 'num_leaves': 28, 'min_child_samples': 11, 'subsample': 0.6905110138119035, 'colsample_bytree': 0.9430723789516492, 'reg_lambda': 0.015356609063663226}
+2026-11-25 20:57:33   trial 16: AUC 0.77585 it=282 81s {'learning_rate': 0.033871019841942455, 'num_leaves': 36, 'min_child_samples': 96, 'subsample': 0.7851090308678029, 'colsample_bytree': 0.7564328724173237, 'reg_lambda': 0.024473380101864402}
+2026-11-25 20:58:47   trial 17: AUC 0.77722 it=526 74s {'learning_rate': 0.02083676504080433, 'num_leaves': 14, 'min_child_samples': 170, 'subsample': 0.6469207413132277, 'colsample_bytree': 0.9528463906770313, 'reg_lambda': 0.0015453571052123684}
+2026-11-25 20:59:29   trial 18: AUC 0.76831 it=147 43s {'learning_rate': 0.05753471401552829, 'num_leaves': 46, 'min_child_samples': 20, 'subsample': 0.533440923350915, 'colsample_bytree': 0.9359702621820973, 'reg_lambda': 0.025830143066508257}
+2026-11-25 21:00:43   trial 19: AUC 0.77035 it=185 74s {'learning_rate': 0.03349228124998771, 'num_leaves': 87, 'min_child_samples': 86, 'subsample': 0.5675843159423145, 'colsample_bytree': 0.9761157164132527, 'reg_lambda': 0.0010016629518156022}
+2026-11-25 21:00:43 ajuste lightgbm: AUC diseño 0.77760 it=378 (36.4 min)
+2026-11-25 21:03:47 lightgbm rep 0 pliegue 0: AUC 0.77703 (177s + 7s)
+2026-11-25 21:06:37 lightgbm rep 0 pliegue 1: AUC 0.78617 (165s + 4s)
+2026-11-25 21:09:09 lightgbm rep 0 pliegue 2: AUC 0.78778 (147s + 5s)
+2026-11-25 21:12:36 lightgbm rep 0 pliegue 3: AUC 0.78340 (201s + 7s)
+2026-11-25 21:16:35 lightgbm rep 0 pliegue 4: AUC 0.79392 (232s + 7s)
+2026-11-25 21:20:27 lightgbm rep 1 pliegue 0: AUC 0.78460 (229s + 3s)
+2026-11-25 21:24:24 lightgbm rep 1 pliegue 1: AUC 0.78494 (234s + 2s)
+2026-11-25 21:27:15 lightgbm rep 1 pliegue 2: AUC 0.78535 (169s + 2s)
+2026-11-25 21:30:01 lightgbm rep 1 pliegue 3: AUC 0.78465 (164s + 2s)
+2026-11-25 21:33:02 lightgbm rep 1 pliegue 4: AUC 0.78874 (178s + 2s)
+2026-11-25 21:33:02 lightgbm: AUC media pliegues 0.78566; prueba 0.78883
+2026-11-25 21:33:06 lightgbm: AUC media pliegues 0.78566; prueba 0.78883
+2026-11-25 22:46:06 lightgbm: AUC media pliegues 0.78566; prueba 0.78883
+2026-11-25 23:06:25 lightgbm: AUC media pliegues 0.78566; prueba 0.78883

@@ -1,0 +1,25 @@
+11:17:21 === candidato #5: Stacking que maximiza la AUC (pares) ===
+11:17:22 humo #5: auc 0.8044 repro 0.8044 clone 0.8044 proba_ok=(2000, 2) t=0.5s -> OK
+11:17:28   optuna: mejor AUC interna 0.79168 con {'M': 500000, 'lam_w': 94.40590084218685}
+11:17:29 [#5] rep 0 pliegue 0 auc 0.78372 hp={'M': 500000, 'lam_w': 94.40590084218685}
+11:17:34   optuna: mejor AUC interna 0.80011 con {'M': 500000, 'lam_w': 0.017319272554950485}
+11:17:34 [#5] rep 0 pliegue 1 auc 0.79129 hp={'M': 500000, 'lam_w': 0.017319272554950485}
+11:17:40   optuna: mejor AUC interna 0.78908 con {'M': 1000000, 'lam_w': 92.73254822119304}
+11:17:41 [#5] rep 0 pliegue 2 auc 0.79490 hp={'M': 1000000, 'lam_w': 92.73254822119304}
+11:17:46   optuna: mejor AUC interna 0.78825 con {'M': 500000, 'lam_w': 0.017319272554950485}
+11:17:46 [#5] rep 0 pliegue 3 auc 0.78775 hp={'M': 500000, 'lam_w': 0.017319272554950485}
+11:17:51   optuna: mejor AUC interna 0.78281 con {'M': 200000, 'lam_w': 88.52131130818792}
+11:17:51 [#5] rep 0 pliegue 4 auc 0.79977 hp={'M': 200000, 'lam_w': 88.52131130818792}
+11:17:57   optuna: mejor AUC interna 0.79002 con {'M': 500000, 'lam_w': 60.07249475906205}
+11:17:57 [#5] rep 1 pliegue 0 auc 0.79121 hp={'M': 500000, 'lam_w': 60.07249475906205}
+11:18:03   optuna: mejor AUC interna 0.78776 con {'M': 1000000, 'lam_w': 94.75340751670483}
+11:18:04 [#5] rep 1 pliegue 1 auc 0.78988 hp={'M': 1000000, 'lam_w': 94.75340751670483}
+11:18:10   optuna: mejor AUC interna 0.78803 con {'M': 1000000, 'lam_w': 92.73254822119304}
+11:18:10 [#5] rep 1 pliegue 2 auc 0.79175 hp={'M': 1000000, 'lam_w': 92.73254822119304}
+11:18:15   optuna: mejor AUC interna 0.79479 con {'M': 200000, 'lam_w': 96.90912545065643}
+11:18:15 [#5] rep 1 pliegue 3 auc 0.79258 hp={'M': 200000, 'lam_w': 96.90912545065643}
+11:18:21   optuna: mejor AUC interna 0.79460 con {'M': 200000, 'lam_w': 96.91175074032623}
+11:18:21 [#5] rep 1 pliegue 4 auc 0.79294 hp={'M': 200000, 'lam_w': 96.91175074032623}
+11:18:28   optuna: mejor AUC interna 0.78973 con {'M': 1000000, 'lam_w': 95.27809908305504}
+11:19:58 #5: OOF 0.79158±0.00423 prueba 0.79469 p_holm=[0.0, 0.0, 0.0059, 0.0039] cliff=0.280 BCa=[+0.00098,+0.00249] -> VENCE (2.6 min)
+11:19:58 #5 frente a bstacking: Δ OOF -0.00003 Δ prueba +0.00013 p_holm=[0.5524, 0.074, 0.6445, 0.6445] cliff=-0.020 -> no supera a bstacking

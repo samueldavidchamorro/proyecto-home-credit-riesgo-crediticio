@@ -1,0 +1,13 @@
+{
+  "auc_test": 0.7945850751678254,
+  "auc_test_guardado": 0.7945850751678254,
+  "auc_oof_media": 0.7916414664975463,
+  "auc_oof_media_guardado": 0.7916414664975463,
+  "auc_oof0_pooled": 0.7914459954119126,
+  "max_abs_dif_oof0": 5.823569404483919e-10,
+  "max_abs_dif_test": 1.8878099083963207e-10,
+  "max_abs_dif_auc_pliegues": 0.0,
+  "motor": "numpy",
+  "segundos": 21.1932692527771,
+  "reproduce": true
+}

@@ -1,0 +1,13 @@
+RF TERMINADO Thu Nov 26 07:57:41 -05 2026
+2026-11-26 08:55:01 random_forest rep 0 pliegue 0: AUC 0.75380 (963s + 8s)
+2026-11-26 09:13:06 random_forest rep 0 pliegue 1: AUC 0.76315 (1076s + 9s)
+2026-11-26 09:29:43 random_forest rep 0 pliegue 2: AUC 0.76418 (991s + 7s)
+2026-11-26 09:44:35 random_forest rep 0 pliegue 3: AUC 0.75930 (885s + 6s)
+2026-11-26 09:58:59 random_forest rep 0 pliegue 4: AUC 0.77043 (859s + 6s)
+2026-11-26 10:13:17 random_forest rep 1 pliegue 0: AUC 0.76088 (855s + 3s)
+2026-11-26 10:28:04 random_forest rep 1 pliegue 1: AUC 0.76408 (884s + 3s)
+2026-11-26 10:43:21 random_forest rep 1 pliegue 2: AUC 0.76262 (914s + 3s)
+2026-11-26 10:59:04 random_forest rep 1 pliegue 3: AUC 0.76028 (940s + 3s)
+2026-11-26 11:15:44 random_forest rep 1 pliegue 4: AUC 0.76308 (997s + 3s)
+2026-11-26 11:15:44 random_forest: AUC media pliegues 0.76218; prueba 0.76175
+RF TERMINADO Thu Nov 26 11:15:44 -05 2026

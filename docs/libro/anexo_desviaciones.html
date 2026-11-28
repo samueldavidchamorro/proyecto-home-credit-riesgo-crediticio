@@ -1,0 +1,731 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Desviaciones del protocolo (todas las sesiones) &#8212; Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
+    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'anexo_desviaciones';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
+    <link rel="next" title="Ficha del modelo (model card): #2 StackingDesacuerdo" href="anexo_model_card.html" />
+    <link rel="prev" title="11. Intento de superar a XGBoost con algoritmos originales (Top 30)" href="anexo_busqueda_xgboost.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Riesgo crediticio Home Credit: modelo original y evaluación rigurosa</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Riesgo crediticio Home Credit: modelo original y evaluación rigurosa
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Capítulos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_correcciones.html">1. Trazabilidad de correcciones</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_datos.html">2. Datos: ETL, EDA y auditoría de fuga</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_benchmarks.html">3. Modelos benchmark</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_literatura.html">4. Revisión de literatura y declaración de novedad (modelo #2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_modelo_original.html">5. Modelo original: stacking ponderado por desacuerdo (#2)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_validacion.html">6. Protocolo y validación estadística del #2 en Home Credit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion_ampliada.html">7. Evaluación ampliada y robustez del #2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_dashboard.html">8. Dashboard: implementación ejecutada</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">9. Conclusiones del modelo #2, limitaciones y declaración de uso de IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="10_reproducibilidad.html">10. Reproducibilidad y bibliografía</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Anexos</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="anexo_busqueda_xgboost.html">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Desviaciones del protocolo (todas las sesiones)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="anexo_model_card.html">Ficha del modelo (model card): #2 StackingDesacuerdo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bibliografia.html">Bibliografía complementaria</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/samueldavidchamorro/proyecto-home-credit-riesgo-crediticio" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Repositorio de origen"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/anexo_desviaciones.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Desviaciones del protocolo (todas las sesiones)</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-sesiones-anteriores-21-al-23-de-noviembre-de-2026">A. Sesiones anteriores (21 al 23 de noviembre de 2026)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#b-esta-sesion-25-de-noviembre-de-2026">B. Esta sesión (25 de noviembre de 2026)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#justificacion-de-d21-por-que-no-se-ejecuto-svm-en-home-credit">Justificación de D21: por qué no se ejecutó SVM en Home Credit</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="desviaciones-del-protocolo-todas-las-sesiones">
+<h1>Desviaciones del protocolo (todas las sesiones)<a class="headerlink" href="#desviaciones-del-protocolo-todas-las-sesiones" title="Link to this heading">#</a></h1>
+<p>Cada desviación tiene fecha, qué pasó, por qué y qué efecto puede tener en las conclusiones. El protocolo vigente del #2 es <code class="docutils literal notranslate"><span class="pre">experiments/protocolo.md</span></code>, fijado el 2026-11-25 a las 20:20 (sha256 en <code class="docutils literal notranslate"><span class="pre">resultados/protocolo_sha256.txt</span></code>).</p>
+<section id="a-sesiones-anteriores-21-al-23-de-noviembre-de-2026">
+<h2>A. Sesiones anteriores (21 al 23 de noviembre de 2026)<a class="headerlink" href="#a-sesiones-anteriores-21-al-23-de-noviembre-de-2026" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Desviación</p></th>
+<th class="head"><p>Efecto</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>P1</p></td>
+<td><p><strong>Se evaluaron 10 candidatos</strong> derivados de <code class="docutils literal notranslate"><span class="pre">bstacking</span></code> y se reportan todos (<code class="docutils literal notranslate"><span class="pre">derivados_bstacking/resultados/tabla_candidatos.md</span></code>). El #2 se eligió <strong>después</strong> de ver los 10.</p></td>
+<td><p>Es un caso de selección entre 10 iteraciones de diseño, que la guía permite si se informa (Figura 2). Con Holm acumulado sobre las 40 comparaciones contra XGBoost, el #2 conserva p &lt; 0,05 en las 4 pruebas (<code class="docutils literal notranslate"><span class="pre">cand_2.json</span></code>, <code class="docutils literal notranslate"><span class="pre">p_holm_acumulado</span></code>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>P2</p></td>
+<td><p><strong>La regla de victoria cambió de «4 de 4 pruebas» a «3 de 4» después de correr</strong> (<code class="docutils literal notranslate"><span class="pre">derivados_bstacking/documentar.py</span></code>, <code class="docutils literal notranslate"><span class="pre">superior</span> <span class="pre">=</span> <span class="pre">n_sig</span> <span class="pre">&gt;=</span> <span class="pre">3</span></code>).</p></td>
+<td><p>Es un cambio posterior a ver resultados y por eso se declara. En esta sesión el criterio de 3 de 4 está fijado en el protocolo antes de los experimentos definitivos. Además, el #2 cumple 4 de 4 frente a XGBoost-20 y XGBoost-500, así que el cambio no altera su veredicto en Home Credit</p></td>
+</tr>
+<tr class="row-even"><td><p>P3</p></td>
+<td><p><strong>El estudio original de Optuna de XGBoost (20 trials) no se guardó</strong> (solo <code class="docutils literal notranslate"><span class="pre">xgb_ajuste.json</span></code>). XGBoost-500 lo reconstruyó con la misma semilla (<code class="docutils literal notranslate"><span class="pre">xgb_500/historial_20.csv</span></code>).</p></td>
+<td><p>No se puede auditar trial a trial el XGBoost-20 original. Que el TPE con semilla 0 reproduzca los mismos 20 trials iniciales mitiga el problema</p></td>
+</tr>
+<tr class="row-odd"><td><p>P4</p></td>
+<td><p><strong>XGBoost-500 rindió peor que XGBoost-20</strong> (AUC media OOF −0,00110; prueba −0,00167) por sobreajuste de la búsqueda a la partición de diseño.</p></td>
+<td><p>El benchmark con presupuesto equivalente (620 trials) es más débil que el de 20. El #2 se compara contra los dos, y el «mejor benchmark» de H1 es el de mayor AUC media</p></td>
+</tr>
+<tr class="row-even"><td><p>P5</p></td>
+<td><p><strong>Fase 2 sin regla de parada</strong> (<code class="docutils literal notranslate"><span class="pre">derivados_bstacking/DESVIACIONES.md</span></code>). Tras el #1 se corrieron los candidatos #2 a #10 para contrastar contra <code class="docutils literal notranslate"><span class="pre">bstacking</span></code>.</p></td>
+<td><p>Ver P1</p></td>
+</tr>
+<tr class="row-odd"><td><p>P6</p></td>
+<td><p>En <code class="docutils literal notranslate"><span class="pre">derivados_bstacking</span></code> la <strong>estandarización de los márgenes</strong> (μ, s) se calculaba con todo el OOF de la repetición, incluidas las filas del pliegue que se predice. Es una fuga mínima, idéntica a la de <code class="docutils literal notranslate"><span class="pre">bstacking</span></code>.</p></td>
+<td><p><strong>Se corrige en esta sesión.</strong> <code class="docutils literal notranslate"><span class="pre">StackingDesacuerdo</span></code> estandariza solo con las filas de entrenamiento del pliegue. El AUC media pasa de 0,79164 a 0,79159 y el de prueba se mantiene en 0,79459</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="b-esta-sesion-25-de-noviembre-de-2026">
+<h2>B. Esta sesión (25 de noviembre de 2026)<a class="headerlink" href="#b-esta-sesion-25-de-noviembre-de-2026" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Desviación</p></th>
+<th class="head"><p>Motivo</p></th>
+<th class="head"><p>Efecto</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>D0</p></td>
+<td><p><strong>Entorno:</strong> la sesión no tuvo shell en el PC del equipo, solo copia de archivos. Todo se ejecutó en un entorno Linux en la nube con 2 núcleos de CPU, 7 GB de RAM y <strong>sin GPU</strong>.</p></td>
+<td><p>La herramienta de shell remota no estaba disponible</p></td>
+<td><p><strong>CuPy no se probó.</strong> La prueba NumPy = CuPy queda con <code class="docutils literal notranslate"><span class="pre">pytest.skip</span></code> y hay que correrla en el PC con la RTX 3050. Las fases se escalaron al cómputo disponible (D6–D9)</p></td>
+</tr>
+<tr class="row-odd"><td><p>D0b</p></td>
+<td><p><strong>No se hizo el commit ni el tag del protocolo.</strong></p></td>
+<td><p>Sin shell en el PC no se puede ejecutar git. Escribir <code class="docutils literal notranslate"><span class="pre">.git/</span></code> a mano sería arriesgado</p></td>
+<td><p>El protocolo se escribió en el PC a las 20:20, antes de cualquier experimento definitivo; su sha256 está en <code class="docutils literal notranslate"><span class="pre">resultados/protocolo_sha256.txt</span></code>. <strong>Resuelto el 2026-11-28 12:22 (−05:00):</strong> commit <code class="docutils literal notranslate"><span class="pre">d62cbc3</span></code> en la rama <code class="docutils literal notranslate"><span class="pre">entregable4-modelo2</span></code> y tag anotado <code class="docutils literal notranslate"><span class="pre">protocolo-modelo2</span></code>, con el sha256 verificado sobre el contenido guardado en git. La fecha del commit y del tag es posterior a la de fijación (2026-11-25 20:20): se declara aquí</p></td>
+</tr>
+<tr class="row-even"><td><p>D0c</p></td>
+<td><p><strong>El workflow de CI no pudo escribirse en <code class="docutils literal notranslate"><span class="pre">.github/workflows/</span></code></strong>, una ruta protegida para escritura remota.</p></td>
+<td><p>Restricción del canal de copia</p></td>
+<td><p>Se dejó en <code class="docutils literal notranslate"><span class="pre">vencer_xgb/modelo2/ci/pytest.yml</span></code>. Hay que copiarlo a <code class="docutils literal notranslate"><span class="pre">.github/workflows/pytest.yml</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>D1</p></td>
+<td><p><strong>Las particiones del Entregable 2/4</strong> (5 externos × 3 internos de ELAR-R) <strong>no existen</strong> en la carpeta, y la matriz de ELAR-R (528 entradas) es otra.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">resultados/</span></code>, <code class="docutils literal notranslate"><span class="pre">resultados_e4/</span></code> y <code class="docutils literal notranslate"><span class="pre">experiments/</span></code> no están</p></td>
+<td><p>Se usa la validación de <code class="docutils literal notranslate"><span class="pre">PROTOCOLO.md</span></code>: 5×2 + prueba del 20 %. No hay comparación directa con las cifras de ELAR-R</p></td>
+</tr>
+<tr class="row-even"><td><p>D2</p></td>
+<td><p><strong>No hay hiperparámetros finales del E3</strong> para los 7 modelos base.</p></td>
+<td><p>Faltan <code class="docutils literal notranslate"><span class="pre">resultados/</span></code> y <code class="docutils literal notranslate"><span class="pre">artifacts/</span></code></p></td>
+<td><p>Cada benchmark de HC recibe 20 trials TPE en la partición de diseño, como XGBoost-20 (protocolo §6)</p></td>
+</tr>
+<tr class="row-odd"><td><p>D3</p></td>
+<td><p><strong>Las particiones de los conjuntos adicionales se reconstruyeron</strong> desde la descripción de ELAR-R (5 repeticiones × 2 pliegues, semillas 0–4), porque <code class="docutils literal notranslate"><span class="pre">e13_datasets_adicionales.py</span></code> no está.</p></td>
+<td><p>Falta el script</p></td>
+<td><p>Son las mismas en número y semillas; no se verificó fila a fila que coincidan con las de ELAR-R</p></td>
+</tr>
+<tr class="row-even"><td><p>D4</p></td>
+<td><p><strong>Datos adicionales:</strong> la descarga desde OpenML y UCI fue rechazada por el proxy del entorno (HTTP 403). Se copiaron los ARFF de la caché de OpenML de scikit-learn del PC (<code class="docutils literal notranslate"><span class="pre">C:\Users\USUARIO\scikit_learn_data\openml\...</span></code>, fuera de <code class="docutils literal notranslate"><span class="pre">XGBOOST_SUPERADO</span></code>).</p></td>
+<td><p>La regla 0.1 pedía no buscar fuera de la carpeta; la fase E pedía descargarlos</p></td>
+<td><p>Son los archivos públicos de OpenML 31, 42477 y 1461, la misma fuente que ELAR-R. Ahora están en <code class="docutils literal notranslate"><span class="pre">datos/adicionales/</span></code> (sha256 en <code class="docutils literal notranslate"><span class="pre">RESUMEN.md</span></code>)</p></td>
+</tr>
+<tr class="row-odd"><td><p>D5</p></td>
+<td><p><strong><code class="docutils literal notranslate"><span class="pre">X.npy</span></code> se reconstruyó</strong> con <code class="docutils literal notranslate"><span class="pre">vencer_xgb/features.py</span></code> sin modificarlo, a partir de los parquet de <code class="docutils literal notranslate"><span class="pre">datos/cache/</span></code>.</p></td>
+<td><p>X.npy (968 MB) supera el límite de copia (400 MB)</p></td>
+<td><p>Se verificó que <code class="docutils literal notranslate"><span class="pre">y</span></code>, <code class="docutils literal notranslate"><span class="pre">ids</span></code>, las 787 columnas y las 6 variables laterales coinciden exactamente (<code class="docutils literal notranslate"><span class="pre">resultados/f0_reconstruccion_X.json</span></code>)</p></td>
+</tr>
+<tr class="row-even"><td><p>D6</p></td>
+<td><p><strong>Validación interna 80/20</strong> (una partición, semilla 0) para todo ajuste de hiperparámetros en los adicionales, en vez de 3 pliegues internos como ELAR-R.</p></td>
+<td><p>Cómputo</p></td>
+<td><p>Es igual para el #2 y los 9 benchmarks. Aumenta la varianza del ajuste para todos por igual</p></td>
+</tr>
+<tr class="row-odd"><td><p>D7</p></td>
+<td><p><strong>Robustez con reentrenamiento</strong> (semillas, ruido, desbalance, curva de aprendizaje, SHAP por variables) con el <strong>pipeline completo en Taiwan default</strong>, no en HC. En HC solo se hicieron los estudios que no reentrenan miembros.</p></td>
+<td><p>Reentrenar los 24 miembros en HC exige GPU</p></td>
+<td><p>Los resultados de robustez del #2 son de Taiwan y no se extrapolan a HC</p></td>
+</tr>
+<tr class="row-even"><td><p>D8</p></td>
+<td><p><strong>Miembros en los adicionales:</strong> usan los hiperparámetros de HC con una regla uniforme de cómputo (tasa × 5, rondas fijas ÷ 5, k_vec de DES limitado) y 0 trials. Con 400 filas, <code class="docutils literal notranslate"><span class="pre">dart</span></code> y <code class="docutils literal notranslate"><span class="pre">rgf</span></code> degeneran en constantes por su <code class="docutils literal notranslate"><span class="pre">min_hess</span></code> y reciben z = 0.</p></td>
+<td><p>Cómputo en CPU</p></td>
+<td><p>El #2 gasta 20 trials y cada benchmark 20: el presupuesto es igual. Los miembros quedan <strong>menos ajustados</strong> que los benchmarks, lo que juega en contra del #2</p></td>
+</tr>
+<tr class="row-odd"><td><p>D9</p></td>
+<td><p><strong>Dos procesos en paralelo</strong> (cola E y cola D), cada uno con 1 hilo.</p></td>
+<td><p>Sin GPU; 2 núcleos</p></td>
+<td><p>No cambia resultados. Los tiempos son de 1 hilo y no son comparables con los de la GPU</p></td>
+</tr>
+<tr class="row-even"><td><p>D10</p></td>
+<td><p>En HC, LightGBM, CatBoost y los 6 modelos base reciben <strong>20 trials frente a 620 del #2</strong>.</p></td>
+<td><p>Ya declarado en el protocolo §6</p></td>
+<td><p>Favorece al #2. La comparación con presupuesto equivalente es XGBoost-620</p></td>
+</tr>
+<tr class="row-odd"><td><p>D11</p></td>
+<td><p><strong>«Ding et al. (2025)»</strong>, de la búsqueda del 23-11-2026, no se pudo identificar.</p></td>
+<td><p>Sin acceso al registro de Scopus</p></td>
+<td><p>Queda en <code class="docutils literal notranslate"><span class="pre">NOVEDAD.md</span></code> como no verificado</p></td>
+</tr>
+<tr class="row-even"><td><p>D12</p></td>
+<td><p><strong>El buscador y la API de arXiv</strong> rechazaron la consulta automática (<code class="docutils literal notranslate"><span class="pre">robots.txt</span></code>). Se usó un buscador web restringido a <code class="docutils literal notranslate"><span class="pre">arxiv.org</span></code>, con los 10 primeros resultados por cadena.</p></td>
+<td><p>Restricción del sitio</p></td>
+<td><p>No hay totales de resultados de arXiv. Conviene repetir las 6 cadenas a mano</p></td>
+</tr>
+<tr class="row-odd"><td><p>D13</p></td>
+<td><p><strong>La tercera prueba de H3 en los adicionales</strong> se concretó como DeLong de la repetición 0 (junto a NB y Wilcoxon) al escribir <code class="docutils literal notranslate"><span class="pre">e_analisis.py</span></code> (20:31). Para entonces ya se habían visto en el log las AUC de A2 y A4 de los pliegues 0 y 1 de German.</p></td>
+<td><p>El protocolo decía «DeLong por repetición» sin precisar cuál entra en la regla de 2 pruebas</p></td>
+<td><p>Se reportan las 5 repeticiones; la regla usa la repetición 0, la misma del IC BCa de ELAR-R</p></td>
+</tr>
+<tr class="row-even"><td><p>D14</p></td>
+<td><p><strong>La prueba bayesiana de rangos con signo</strong> de ELAR-R se omite.</p></td>
+<td><p>Su código no está en <code class="docutils literal notranslate"><span class="pre">src/</span></code></p></td>
+<td><p>La consistencia se juzga con NB, Wilcoxon y DeLong, como ELAR-R</p></td>
+</tr>
+<tr class="row-odd"><td><p>D15</p></td>
+<td><p><strong>McNemar</strong> con umbral de coste no se calculó.</p></td>
+<td><p>Prioridad de cómputo</p></td>
+<td><p>Las 4 pruebas de AUC cubren el mínimo de 3 del Cuadro 3</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>| D16 | <strong>2026-11-25 22:40–22:47.</strong> Los procesos de logística, árbol y Naive Bayes de HC se detuvieron sin traza tras su primer pliegue. La causa probable es que el sistema los terminó por memoria: las copias en float64 de 197k × 787 de <code class="docutils literal notranslate"><span class="pre">SimpleImputer</span></code> y <code class="docutils literal notranslate"><span class="pre">StandardScaler</span></code> coincidían con otros 3 procesos. | Se reemplazó el preprocesamiento por una versión equivalente en float32 y por bloques (<code class="docutils literal notranslate"><span class="pre">MedianaEstandar</span></code>; diferencia máxima frente a scikit-learn = 0,0 en una prueba sintética). Las corridas se reanudaron desde el pliegue guardado | El primer pliegue de esos 3 modelos se calculó con la versión de scikit-learn. Los resultados son los mismos salvo redondeo |
+| D17 | <strong>CatBoost corre en un proceso aparte</strong> (<code class="docutils literal notranslate"><span class="pre">cola_D_catboost.sh</span></code>), en paralelo con la cola de HC. | Con 1 hilo de CPU, cada trial tarda unos 9 minutos | No cambia resultados |
+| D18 | <strong>2026-11-26 02:18–03:40. Random forest y SVM de HC quedan pendientes.</strong> RF terminó su ajuste (20 trials, AUC de diseño 0,7538) y su proceso se detuvo sin traza al empezar el pliegue 0, probablemente por memoria. Luego, el primer trial de SVM (LinearSVC sobre 787 variables) tardó 69 minutos, unas 23 horas para los 20, y se detuvo. | Cómputo con 1 hilo de CPU | Hay que correr en el PC <code class="docutils literal notranslate"><span class="pre">d_benchmarks_hc.py</span> <span class="pre">random_forest</span></code>, que reutiliza el ajuste guardado (XGBRF con GPU), y <code class="docutils literal notranslate"><span class="pre">d_benchmarks_hc.py</span> <span class="pre">svm</span></code>. Mientras tanto, la condición «mejor que cada modelo base» queda sin verificar para RF y SVM. En el E3, RF y SVM quedaron 0,014–0,022 por debajo de XGBoost, y aquí la AUC de diseño de RF es 0,754 |
+| D19 | <strong>2026-11-26 03:46 y 04:23.</strong> (a) KNN de HC se detuvo por memoria tras el pliegue 1 (el registro del sistema muestra <code class="docutils literal notranslate"><span class="pre">oom-kill</span></code> sobre un proceso de 4,1 GB) mientras CatBoost corría en paralelo. (b) El pliegue 0 de CatBoost tardó 2220 s con 1 hilo; desde el pliegue 1 de la repetición 0 se usan 2 hilos (<code class="docutils literal notranslate"><span class="pre">M2_HILOS=2</span></code>). | Memoria y tiempo de cómputo en una máquina de 2 núcleos | KNN se reanuda desde el pliegue guardado, después de CatBoost (<code class="docutils literal notranslate"><span class="pre">cola_final.sh</span></code>); no cambian el ajuste ni las particiones. El número de hilos de CatBoost solo puede alterar el redondeo y no se eligió mirando los resultados del #2 |
+| D20 | <strong>2026-11-26 07:57–08:20. Random forest de HC: memoria.</strong> El proceso volvió a detenerse por memoria (<code class="docutils literal notranslate"><span class="pre">oom-kill</span></code>, 6,3 GB) al entrenar el pliegue 0: la caché de histogramas de XGBRF crece con el número de filas (197k frente a 64k en el ajuste). Se añadió <code class="docutils literal notranslate"><span class="pre">max_cached_hist_node=64</span></code> a XGBRF. | Límite de unos 8 GB de la máquina | Solo cambia la memoria: en una prueba con 40k filas las predicciones con caché por defecto, 64 y 16 nodos coinciden exactamente (diferencia máxima 0,0); el pico bajó de 2,34 a 1,65 GB. No cambian los hiperparámetros, las semillas ni las particiones |
+| D21 | <strong>2026-11-26 08:20. SVM de HC no se ejecuta (decisión del equipo).</strong> Con LinearSVC (un solo hilo, la GPU no ayuda), un trial lineal tardó 69 min sobre 64k filas; los 20 trials y los 10 pliegues de 197k filas tomarían de 1 a 2 días de CPU. | Cómputo | La condición «mejor que cada modelo base» se cubre para SVM solo <strong>por transitividad</strong>, no con una prueba formal: el #2 supera a XGBoost-20 con 4 de 4 pruebas, y en el E3 SVM quedó 0,014–0,022 por debajo de XGBoost. El trial 0 de SVM dio AUC de diseño 0,760, frente a 0,7795 de XGBoost. Se puede completar en el PC con <code class="docutils literal notranslate"><span class="pre">d_benchmarks_hc.py</span> <span class="pre">svm</span></code> |</p>
+</section>
+<section id="justificacion-de-d21-por-que-no-se-ejecuto-svm-en-home-credit">
+<h2>Justificación de D21: por qué no se ejecutó SVM en Home Credit<a class="headerlink" href="#justificacion-de-d21-por-que-no-se-ejecuto-svm-en-home-credit" title="Link to this heading">#</a></h2>
+<p><strong>Decisión:</strong> SVM no se reentrena en Home Credit con el protocolo del #2. La comparación con SVM se apoya en <strong>transitividad</strong> y en evidencia indirecta, no en una prueba formal. Se declara como desviación y no se presenta como resultado confirmatorio.</p>
+<p><strong>Evidencia de que SVM no tiene opción realista de superar al #2:</strong></p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Evidencia</p></th>
+<th class="head"><p>SVM</p></th>
+<th class="head"><p>Referencia</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Diferencia de AUC con XGBoost en Home Credit (Entregable 3)</p></td>
+<td><p>entre 0,014 y 0,022 por debajo</p></td>
+<td><p>el #2 está +0,0016 por encima de XGBoost-20 (4 de 4 pruebas, p de Holm ≤ 0,020)</p></td>
+</tr>
+<tr class="row-odd"><td><p>AUC en la partición de ajuste de diseño (trial 0)</p></td>
+<td><p>0,760</p></td>
+<td><p>XGBoost: 0,7795</p></td>
+</tr>
+<tr class="row-even"><td><p>Random forest, que en el Entregable 3 rindió a la par de SVM</p></td>
+<td><p>—</p></td>
+<td><p>el #2 le gana por +0,029 en AUC media (+0,033 en prueba), con 4 de 4 pruebas significativas y δ de Cliff = +1,00</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Razonamiento:</strong></p>
+<ol class="arabic simple">
+<li><p>Para superar al #2, SVM tendría que ganar entre <strong>0,016 y 0,024 de AUC</strong> frente a lo que obtuvo en el Entregable 3.</p></li>
+<li><p>Más ajuste no produce mejoras de ese tamaño. Con 31 veces más trials (620 frente a 20), XGBoost no mejoró: su AUC de prueba bajó 0,0017 (<code class="docutils literal notranslate"><span class="pre">vencer_xgb/xgb_500/INFORME_XGB500.md</span></code>).</p></li>
+<li><p>En Home Credit (unas 197 000 filas de entrenamiento), el SVM necesita aproximaciones lineales o de Nystroem, que pierden capacidad frente a los modelos de árboles.</p></li>
+<li><p><strong>Excepción conocida:</strong> en German Credit (1 000 filas), SVM sí fue el mejor benchmark (0,7862 frente a 0,7819 del #2). Esa diferencia no es significativa (p de Holm = 1,0) y ya está reportada en el análisis de los conjuntos adicionales. No contradice lo anterior: en conjuntos pequeños los modelos simples rinden bien.</p></li>
+</ol>
+<p><strong>Costo que se evitó:</strong> con LinearSVC (un solo hilo, sin aceleración por GPU), un trial tardó 69 minutos sobre 64 000 filas. Los 20 trials y los 10 pliegues tomarían de 1 a 2 días de CPU.</p>
+<p><strong>Efectos sobre el análisis:</strong></p>
+<ul class="simple">
+<li><p>La condición «mejor que la mejor combinación de cada modelo base» (6.4.1) queda cubierta para SVM solo por transitividad.</p></li>
+<li><p>Home Credit no entra en el Friedman entre conjuntos, que se calcula solo con los 3 adicionales (N = 3).</p></li>
+<li><p>Con SVM, el Nemenyi de Home Credit tendría 11 modelos y una diferencia crítica de unos 2,1, mayor que la actual (1,92). La conclusión sobre Nemenyi no cambiaría.</p></li>
+</ul>
+<p><strong>Cómo completarlo si se dispone de cómputo:</strong> <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-W</span> <span class="pre">ignore</span> <span class="pre">vencer_xgb/modelo2/experiments/d_benchmarks_hc.py</span> <span class="pre">svm</span></code> (reanudable) y después <code class="docutils literal notranslate"><span class="pre">d_analisis_hc.py</span></code>, <code class="docutils literal notranslate"><span class="pre">e_analisis.py</span></code> y <code class="docutils literal notranslate"><span class="pre">book/construir_book.py</span></code>.</p>
+<p>Las desviaciones que aparezcan al terminar las corridas se añaden al final con fecha y hora.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="anexo_busqueda_xgboost.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">11. Intento de superar a XGBoost con algoritmos originales (Top 30)</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="anexo_model_card.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">Ficha del modelo (model card): #2 StackingDesacuerdo</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-sesiones-anteriores-21-al-23-de-noviembre-de-2026">A. Sesiones anteriores (21 al 23 de noviembre de 2026)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#b-esta-sesion-25-de-noviembre-de-2026">B. Esta sesión (25 de noviembre de 2026)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#justificacion-de-d21-por-que-no-se-ejecuto-svm-en-home-credit">Justificación de D21: por qué no se ejecutó SVM en Home Credit</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Jacobo Londoño, Samuel Chamorro y Jesús David Barrios Valdés
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
